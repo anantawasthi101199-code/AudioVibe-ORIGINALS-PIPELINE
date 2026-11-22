@@ -48,6 +48,37 @@ export interface ReleasePlan {
   held: HeldBack[];
 }
 
+const RETRY_AFTER_MS = 60 * 60 * 1000;
+
+/**
+ * Whether a run's last refused publish keeps it off this tick.
+ *
+ * EVERY ATTEMPT UPLOADS THE WHOLE AUDIO, and Railway bills every byte out. In
+ * Nov 2026 two runs refused with 409 OWN_DUPLICATE were retried every 5 minutes
+ * for weeks: ~120 GB of egress, a third of the month's bill, for nothing.
+ *
+ * A 4xx is the platform saying no, and the same file will get the same answer,
+ * so the run waits for a person: approving its date again (a newer
+ * releaseApprovedAt) is the retry. Anything else (5xx, network, a lost cover)
+ * may pass later, so it is tried again after an hour, not every tick.
+ */
+export const refusalHold = (
+  m: { lastFailure?: { at: string; message: string; stage: string | null }; releaseApprovedAt?: string },
+  now: Date
+): string | null => {
+  const f = m.lastFailure;
+  if (!f || f.stage !== 'publish') return null;
+  if (m.releaseApprovedAt && Date.parse(f.at) < Date.parse(m.releaseApprovedAt)) return null;
+
+  // PublishError puts the status in its message: "publish failed (409): ...".
+  const status = Number(/\((\d{3})\)/.exec(f.message)?.[1]);
+  if (status >= 400 && status < 500 && status !== 408 && status !== 429) {
+    return `refused by the platform (${status}); fix the cause, then approve its date again to retry`;
+  }
+  if (now.getTime() - Date.parse(f.at) < RETRY_AFTER_MS) return 'last attempt failed; retrying an hour after it';
+  return null;
+};
+
 /**
  * What is due to go out now, and what is being held back and why.
  *
@@ -68,6 +99,12 @@ export const dueForRelease = (now = new Date()): ReleasePlan => {
     if (!m.releaseAt || !m.releaseApprovedAt) continue;
     if (run.isComplete('publish')) continue;
     if (Date.parse(m.releaseAt) > now.getTime()) continue;
+
+    const refused = refusalHold(m, now);
+    if (refused) {
+      held.push({ runId: id, reason: refused });
+      continue;
+    }
 
     if (!run.hasArtifact('script')) {
       held.push({ runId: id, reason: 'has no script' });

@@ -53,3 +53,27 @@ it('skips a refused run, notes why on it, and releases the next one', async () =
   expect(runs.a!.noteFailure).toHaveBeenCalledWith(expect.stringContaining('OWN_DUPLICATE'), 'publish');
   expect(publishRun).toHaveBeenCalledTimes(2);
 });
+
+describe('refusalHold: a refused publish is not re-uploaded every tick', () => {
+  const { refusalHold } = jest.requireActual('../release') as typeof import('../release');
+  const now = new Date('2026-11-22T12:00:00Z');
+  const fail = (message: string, at = '2026-11-22T11:55:00Z') => ({ at, message, stage: 'publish' });
+  const approved = '2026-11-01T00:00:00Z';
+
+  it('holds a 4xx refusal until the date is approved again', () => {
+    const m = { lastFailure: fail('scheduled release refused: publish failed (409): OWN_DUPLICATE', '2026-11-10T00:00:00Z'), releaseApprovedAt: approved };
+    expect(refusalHold(m, now)).toContain('409');
+    expect(refusalHold({ ...m, releaseApprovedAt: '2026-11-21T00:00:00Z' }, now)).toBeNull();
+  });
+
+  it('retries other failures only after an hour', () => {
+    const m = { lastFailure: fail('publish failed (502): bad gateway'), releaseApprovedAt: approved };
+    expect(refusalHold(m, now)).not.toBeNull();
+    expect(refusalHold(m, new Date('2026-11-22T13:00:00Z'))).toBeNull();
+    expect(refusalHold({ ...m, lastFailure: fail('publish failed (429): slow down') }, now)).toContain('hour');
+  });
+
+  it('ignores failures from other stages', () => {
+    expect(refusalHold({ lastFailure: { ...fail('(409)'), stage: 'voice' }, releaseApprovedAt: approved }, now)).toBeNull();
+  });
+});
