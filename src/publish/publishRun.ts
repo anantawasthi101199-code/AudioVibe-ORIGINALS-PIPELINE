@@ -13,6 +13,7 @@
  * say so explicitly, in both front ends, because that flag means a person was
  * asked a question no arithmetic settles.
  */
+import fs from 'fs';
 import os from 'os';
 import path from 'path';
 import { z } from 'zod';
@@ -275,15 +276,28 @@ export const publishRun = async (
     coverPath,
   });
 
+  // RECORDED THE MOMENT IT IS LIVE, before anything else can fail. Until
+  // 2026-11-22 the record was written only after up to 3 minutes of cover
+  // checks, so a restart or a thrown check in that window left the audio live
+  // and the run "unpublished": every release tick re-uploaded it, got 409
+  // OWN_DUPLICATE, and burned ~120 GB of Railway egress. The record is undone
+  // below only once the audio is actually gone again.
+  const record = run.writeArtifact('publish', { ...result, publishedAt: new Date().toISOString(), url: platform.url });
+  run.markComplete('publish');
+
   // NOTHING GOES LIVE WITHOUT ITS PICTURE (owner, 2026-11-07). The platform
   // swallows a failed cover upload and publishes anyway: an R2 blip on
   // 2026-11-07 put The Glowing Screen live with no image and a 201. So read
-  // back what it kept, and take the audio down if the picture was lost. With
-  // no publish artifact the run stays due and the next release tick retries.
+  // back what it kept, and take the audio down if the picture was lost.
+  // A FAILED READ IS "UNCHECKED", NOT A FAILED PUBLISH: the audio is live.
   let cover: string | null | undefined;
   for (let i = 0; i < COVER_CHECKS && cover === undefined; i++) {
     if (i) await new Promise((done) => setTimeout(done, coverCheckGapMs()));
-    cover = await client.coverOf(result.audioId);
+    try {
+      cover = await client.coverOf(result.audioId);
+    } catch (err) {
+      run.journal({ stage: 'publish', event: `cover check of ${result.audioId} failed: ${(err as Error).message}` });
+    }
   }
   if (cover === null) {
     run.journal({ stage: 'publish', event: `the platform lost the cover of ${result.audioId}, taking it down` });
@@ -294,14 +308,15 @@ export const publishRun = async (
       await api.signInAsChannel(account.email, account.password);
       await api.deleteAudio(result.audioId);
     } catch (err) {
-      // Still live, so the run must say so: forgetting it would publish twice.
-      run.writeArtifact('publish', { ...result, publishedAt: new Date().toISOString(), url: platform.url });
-      run.markComplete('publish');
+      // Still live and still recorded, so it is never published twice.
       throw new PublishRefused(
         `audio ${result.audioId} IS LIVE WITHOUT ITS COVER and could not be taken down: ${(err as Error).message}`,
         'Unpublish this run, then publish it again.'
       );
     }
+    // Gone again, so the run is due again and the next release tick retries.
+    run.uncomplete('publish');
+    fs.rmSync(record, { force: true });
     throw new PublishRefused(
       'the platform lost the cover, so the audio was taken down again',
       'Nothing to do: the next release tick retries it.'
@@ -310,12 +325,6 @@ export const publishRun = async (
   // ponytail: a very long processing queue passes unchecked; the API's own refusal covers it once released.
   if (cover === undefined) run.journal({ stage: 'publish', event: `cover of ${result.audioId} not readable yet, unchecked` });
 
-  run.writeArtifact('publish', {
-    ...result,
-    publishedAt: new Date().toISOString(),
-    url: platform.url,
-  });
-  run.markComplete('publish');
   run.journal({ stage: 'publish', event: `published: audio ${result.audioId} on ${platform.url}` });
 
   say(`published: audio ${result.audioId} (${result.status})`);

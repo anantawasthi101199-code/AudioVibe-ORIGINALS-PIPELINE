@@ -92,6 +92,28 @@ describe('publishing an episode into its series', () => {
     expect(fs.existsSync(path.join(run.dir, 'publish.json'))).toBe(false);
   });
 
+  it('stays published when the cover check itself fails after a good upload', async () => {
+    // 2026-11: a live audio left unrecorded was re-uploaded every 5 minutes for weeks.
+    process.env.FOUNDRY_COVER_CHECK_MS = '1';
+    coverOf.mockRejectedValueOnce(new Error('publish failed (502): bad gateway'));
+    const run = episode('e005-20261009-api-blip');
+    await expect(publishRun(run, gate, { confirmed: true })).resolves.toBeTruthy();
+    expect(run.isComplete('publish')).toBe(true);
+    expect(fs.existsSync(path.join(run.dir, 'publish.json'))).toBe(true);
+    expect(deleteAudio).not.toHaveBeenCalled();
+  });
+
+  it('records the audio before the cover checks start, so a restart cannot forget it', async () => {
+    let completeWhileChecking: boolean | null = null;
+    const run = episode('e006-20261010-restart');
+    coverOf.mockImplementationOnce(async () => {
+      completeWhileChecking = Run.open(run.id, { root }).isComplete('publish');
+      return 'https://cdn.example.com/c.webp';
+    });
+    await publishRun(run, gate, { confirmed: true });
+    expect(completeWhileChecking).toBe(true);
+  });
+
   it('waits out a queued upload, then publishes', async () => {
     process.env.FOUNDRY_COVER_CHECK_MS = '1';
     coverOf.mockResolvedValueOnce(undefined);
