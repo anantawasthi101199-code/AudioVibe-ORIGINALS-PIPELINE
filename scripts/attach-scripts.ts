@@ -107,7 +107,12 @@ const episodes = (channelId: string, count: number) => {
   for (let round = 1; picks.length < count; round++) {
     const open = queues.filter((q) => q.todo.length);
     if (!open.length) break;
-    const q = open.reduce((best, x) => (x.served < best.served ? x : best));
+    // MAPS TAKE TURNS FIRST (owner, 2026-11-26): Hindu Mythology has a dozen
+    // never-written series, so series-only rotation sent every pick there and
+    // Norse waited months. A map's turn = when ANY of its series was last served.
+    const mapServed = (m: MapFile) => Math.max(...queues.filter((x) => x.m === m).map((x) => x.served));
+    const m = [...new Set(open.map((x) => x.m))].reduce((best, x) => (mapServed(x) < mapServed(best) ? x : best));
+    const q = open.filter((x) => x.m === m).reduce((best, x) => (x.served < best.served ? x : best));
     picks.push({ m: q.m, s: q.s, i: q.todo.shift()! });
     // Served by this batch: after everything already in git, in pick order.
     q.served = Date.now() / 1000 + round;

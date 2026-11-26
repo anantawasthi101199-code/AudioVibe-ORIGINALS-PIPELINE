@@ -540,6 +540,11 @@ export const verifyPublished = async (runId: string) => {
         reason: 'the platform has no such audio',
       };
     }
+    // A MATURE audio answers 403 to an anonymous reader: it exists, it is
+    // just gated (every Crime Files item reported "not live" until 2026-11-26).
+    if (res.status === 403 && (body as { code?: string } | null)?.code === 'mature_content_blocked') {
+      return { published: true as const, checked: true as const, live: true as const, audioId: artifact.audioId, mature: true };
+    }
     if (!res.ok) {
       return {
         published: true as const,
