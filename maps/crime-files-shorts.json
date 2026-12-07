@@ -217,7 +217,8 @@
         "file": "CONTENT/True-Crime/Scripts/Shorts/018-the-st-valentines-day-massacre.txt",
         "title": "The St Valentine's Day Massacre",
         "description": "Chicago, 1929. Men in police uniforms lined seven gangsters against a garage wall. Nobody was ever convicted, and the city turned on the gangs."
-      }
+      },
+      "image": "CONTENT/True-Crime/Images/Shorts/018.jpg"
     },
     {
       "number": 19,
@@ -228,7 +229,8 @@
         "file": "CONTENT/True-Crime/Scripts/Shorts/019-klaus-fuchs-the-atomic-spy.txt",
         "title": "Klaus Fuchs: The Atomic Spy",
         "description": "He helped design the first atomic bomb at Los Alamos, and passed its secrets to Moscow. In 1950 he confessed, to a man he trusted."
-      }
+      },
+      "image": "CONTENT/True-Crime/Images/Shorts/019.jpg"
     },
     {
       "number": 20,
@@ -239,7 +241,8 @@
         "file": "CONTENT/True-Crime/Scripts/Shorts/020-oscar-slater-eighteen-years-for-nothing.txt",
         "title": "Oscar Slater: Eighteen Years for Nothing",
         "description": "A wealthy old woman was murdered in Glasgow. The man convicted was in the wrong place, with the wrong evidence. The creator of Sherlock Holmes spent years proving it."
-      }
+      },
+      "image": "CONTENT/True-Crime/Images/Shorts/020.jpg"
     },
     {
       "number": 21,

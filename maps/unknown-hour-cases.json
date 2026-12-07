@@ -42,7 +42,8 @@
             "file": "CONTENT/Unknown-Hour/Scripts/Unknown-Hour-Cases/03-the-flannan-isles-lighthouse-keepers.txt",
             "title": "The Flannan Isles Keepers",
             "description": "In December 1900 a relief boat reached a lighthouse in the far Atlantic and found the three keepers gone. One set of oilskins was still on its hook."
-          }
+          },
+          "image": "CONTENT/Unknown-Hour/Images/Unknown-Hour-Cases/03.jpg"
         },
         {
           "number": 4,
@@ -85,7 +86,8 @@
             "file": "CONTENT/Unknown-Hour/Scripts/Unknown-Hour-Cases/07-the-dancing-plague-of-1518.txt",
             "title": "The Dancing Plague of 1518",
             "description": "In July 1518, a woman in Strasbourg began to dance in the street and could not stop. Within weeks, dozens had joined her. And the city hired musicians to keep them going."
-          }
+          },
+          "image": "CONTENT/Unknown-Hour/Images/Unknown-Hour-Cases/07.jpg"
         },
         {
           "number": 8,

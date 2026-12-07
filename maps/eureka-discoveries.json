@@ -172,7 +172,8 @@
             "file": "CONTENT/Eureka-Tales/Scripts/Discoveries/14-volta-builds-the-first-battery.txt",
             "title": "Volta Builds the First Battery",
             "description": "An argument over twitching frogs' legs led an Italian professor to stack coins and wet cardboard, and make the first steady electric current in history."
-          }
+          },
+          "image": "CONTENT/Eureka-Tales/Images/Discoveries/14.jpg"
         },
         {
           "number": 15,
@@ -227,7 +228,8 @@
             "file": "CONTENT/Eureka-Tales/Scripts/Discoveries/20-rutherford-finds-the-nucleus.txt",
             "title": "Rutherford Finds the Nucleus",
             "description": "In 1909 a student fired tiny particles at gold foil, and a few bounced straight back. Ernest Rutherford said it was like a shell bouncing off tissue paper."
-          }
+          },
+          "image": "CONTENT/Eureka-Tales/Images/Discoveries/20.jpg"
         },
         {
           "number": 21,

@@ -42,7 +42,8 @@
             "file": "CONTENT/Hidden-History/Scripts/Hidden-History/03-tenochtitlan-fall-of-the-aztec-capital.txt",
             "title": "Tenochtitlan: The Fall of the Aztec Capital",
             "description": "A floating city of two hundred thousand people, a few hundred Spaniards and thousands of furious allies, and a disease nobody had seen before. How Tenochtitlan fell."
-          }
+          },
+          "image": "CONTENT/Hidden-History/Images/Hidden-History/03.jpg"
         },
         {
           "number": 4,
@@ -85,7 +86,8 @@
             "file": "CONTENT/Hidden-History/Scripts/Hidden-History/07-zheng-he-and-the-treasure-fleet.txt",
             "title": "Zheng He and the Treasure Fleet",
             "description": "A hundred years before Columbus, a Chinese admiral led hundreds of giant ships to Arabia and Africa. Then China burned the fleet's memory and turned away from the sea."
-          }
+          },
+          "image": "CONTENT/Hidden-History/Images/Hidden-History/07.jpg"
         },
         {
           "number": 8,

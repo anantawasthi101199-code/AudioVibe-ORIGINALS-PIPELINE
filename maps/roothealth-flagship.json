@@ -190,7 +190,8 @@
             "file": "CONTENT/The-Root-Helath/Scripts/RootHealth-Flagship/14-your-hormones-the-bodys-messengers.txt",
             "title": "Your Hormones: The Body's Messengers",
             "description": "Hormones are not just a women's thing, and every up and down is not a problem. How your body's chemical messages really work, from the brain to the gut."
-          }
+          },
+          "image": "CONTENT/The-Root-Helath/Images/RootHealth-Flagship/14.jpg"
         },
         {
           "number": 15,
@@ -228,7 +229,8 @@
           "covers": "What changes when ovarian hormone production declines, and what can help? Explain perimenopause, menopause, hot flushes, sleep and mood changes, genitourinary symptoms, bone health and treatment options. Misconception to correct: Menopause does not affect everyone in the same way, and hormone therapy is neither universally necessary nor universally unsuitable. Safety: Unexplained bleeding, particularly bleeding after menopause, needs medical assessment.",
           "source": "Current NICE menopause recommendations and evidence on the benefits and risks of treatments."
         }
-      ]
+      ],
+      "cover": "CONTENT/The-Root-Helath/Images/RootHealth-Flagship/series-03.jpg"
     },
     {
       "number": 4,

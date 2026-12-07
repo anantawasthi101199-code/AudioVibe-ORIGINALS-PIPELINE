@@ -85,7 +85,8 @@
         "file": "CONTENT/Spellbound/Scripts/Three-Minute-Spells/007-the-lifeguard-who-never-swims.txt",
         "title": "The Lifeguard Who Never Swims",
         "description": "The whole beach town laughs at the lifeguard who never goes in the sea. Then a child is swept out, and Nia dives."
-      }
+      },
+      "image": "CONTENT/Spellbound/Images/Three-Minute-Spells/007.jpg"
     },
     {
       "number": 8,
@@ -96,7 +97,8 @@
         "file": "CONTENT/Spellbound/Scripts/Three-Minute-Spells/008-the-ghost-who-paid-rent.txt",
         "title": "The Ghost Who Paid Rent",
         "description": "The flat was cheap because it was haunted. The ghost left rent money on the table every month. Then Jess worked out where he really was."
-      }
+      },
+      "image": "CONTENT/Spellbound/Images/Three-Minute-Spells/008.jpg"
     },
     {
       "number": 9,
@@ -107,7 +109,8 @@
         "file": "CONTENT/Spellbound/Scripts/Three-Minute-Spells/009-the-love-potion.txt",
         "title": "The Love Potion",
         "description": "For two years, Leo was too shy to speak to the woman at the bookshop. Then he bought a love potion from a market stall, and it worked."
-      }
+      },
+      "image": "CONTENT/Spellbound/Images/Three-Minute-Spells/009.jpg"
     },
     {
       "number": 10,

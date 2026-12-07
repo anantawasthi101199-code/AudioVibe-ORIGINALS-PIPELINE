@@ -42,7 +42,8 @@
             "file": "CONTENT/Spellbound/Scripts/Spellbound-Serials/03-full-moon.txt",
             "title": "Full Moon",
             "description": "Kael told her to lock the door, whatever she heard. Then a child started crying in the courtyard, and Mira had to choose."
-          }
+          },
+          "image": "CONTENT/Spellbound/Images/Spellbound-Serials/03.jpg"
         },
         {
           "number": 4,
@@ -127,7 +128,8 @@
             "file": "CONTENT/Spellbound/Scripts/Spellbound-Serials/13-the-mayors-smile.txt",
             "title": "The Mayor's Smile",
             "description": "A government agent at the counter. A handsome new mayor with an offer too good to be true. And a pie he never seems to eat."
-          }
+          },
+          "image": "CONTENT/Spellbound/Images/Spellbound-Serials/13.jpg"
         },
         {
           "number": 14,

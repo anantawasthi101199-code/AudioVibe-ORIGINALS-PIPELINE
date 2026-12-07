@@ -85,7 +85,8 @@
         "file": "CONTENT/Unknown-Hour/Scripts/Still-Unexplained/007-the-phaistos-disc.txt",
         "title": "The Phaistos Disc",
         "description": "A clay disc from ancient Crete, stamped in a spiral with forty-five symbols found nowhere else on Earth. More than a century later, nobody can read it."
-      }
+      },
+      "image": "CONTENT/Unknown-Hour/Images/Still-Unexplained/007.jpg"
     },
     {
       "number": 8,
@@ -96,7 +97,8 @@
         "file": "CONTENT/Unknown-Hour/Scripts/Still-Unexplained/008-the-shugborough-inscription.txt",
         "title": "The Shugborough Inscription",
         "description": "Ten letters carved on a monument in an English garden in the 1700s. Codebreakers, scholars and treasure hunters have tried. Nobody can say what they mean."
-      }
+      },
+      "image": "CONTENT/Unknown-Hour/Images/Still-Unexplained/008.jpg"
     },
     {
       "number": 9,
@@ -107,7 +109,8 @@
         "file": "CONTENT/Unknown-Hour/Scripts/Still-Unexplained/009-the-oak-island-money-pit.txt",
         "title": "The Oak Island Money Pit",
         "description": "In 1795 a teenager found a dip in the ground under an old oak on a Canadian island. People have been digging there ever since. Six have died."
-      }
+      },
+      "image": "CONTENT/Unknown-Hour/Images/Still-Unexplained/009.jpg"
     },
     {
       "number": 10,

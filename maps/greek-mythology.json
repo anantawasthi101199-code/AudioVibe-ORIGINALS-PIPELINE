@@ -18,7 +18,8 @@
             "file": "CONTENT/Mythic-Archives/Scripts/Greek-Mythology/01-before-the-gods-chaos.txt",
             "title": "Before the Gods: The Great Gap",
             "description": "Before the gods, before the earth and sky, there was only a gap. How the Greeks said everything began, and the first powers that came out of nothing."
-          }
+          },
+          "image": "CONTENT/Mythic-Archives/Images/Greek-Mythology/01.jpg"
         },
         {
           "number": 2,
@@ -74,7 +75,8 @@
           "covers": "The Olympians on Mount Olympus against the Titans on Mount Othrys, and ten years of war that neither side can win. Ends on the stalemate, the cliffhanger the next series opens on.",
           "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
         }
-      ]
+      ],
+      "cover": "CONTENT/Mythic-Archives/Images/Greek-Mythology/series-01.jpg"
     },
     {
       "number": 2,

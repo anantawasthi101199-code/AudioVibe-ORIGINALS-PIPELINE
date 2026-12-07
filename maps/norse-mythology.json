@@ -92,7 +92,8 @@
             "file": "CONTENT/Mythic-Archives/Scripts/Norse-Mythology/11-asgard-fortress-of-the-gods.txt",
             "title": "Asgard: The Fortress of the Gods",
             "description": "High above the world of humans, the Norse gods built a shining fortress, a hall of golden seats, and a bridge of fire to reach it. This is Asgard."
-          }
+          },
+          "image": "CONTENT/Mythic-Archives/Images/Norse-Mythology/11.jpg"
         },
         {
           "number": 12,
@@ -148,7 +149,8 @@
           "covers": "Revisit the gods' defences, their enemies, and the growing awareness that their security is temporary.",
           "source": "The Poetic Edda (Henry Adams Bellows translation, 1923) and Snorri Sturluson's Prose Edda (Arthur Gilchrist Brodeur translation, 1916)"
         }
-      ]
+      ],
+      "cover": "CONTENT/Mythic-Archives/Images/Norse-Mythology/series-02.jpg"
     },
     {
       "number": 3,
