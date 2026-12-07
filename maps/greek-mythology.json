@@ -1,0 +1,678 @@
+{
+  "id": "greek-mythology",
+  "channelId": "mythic-archives",
+  "title": "Greek Mythology",
+  "formatId": "myth-story",
+  "series": [
+    {
+      "number": 1,
+      "title": "The Beginning of Everything",
+      "note": "Greek Mythology from creation to the meaning of the myths, as a learning sequence. Tell every myth from inside, as true (channel rule). Greek myths have more than one ancient teller: where the card names a variant, credit it to its teller once, in plain words ('in Hesiod's telling', 'Ovid, a Roman poet, told it another way'), never 'versions differ' or 'legend has it'. Who's who for every family. Pronunciation entries with Ancient Greek /IPA/ for every Greek name.",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Before the Gods: What Existed Before the Universe?",
+          "covers": "Chaos, the primordial beings, and the opening of Hesiod's creation account.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 2,
+          "title": "Gaia and Uranus: The Birth of the First Divine Family",
+          "covers": "Earth, Sky, the early divine generations, and the birth of the Titans.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 3,
+          "title": "The Birth of the Titans: The Children Who Challenged Their Father",
+          "covers": "The Titans, Cyclopes, and Hundred-Handed Ones, and Uranus's fear of his children.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 4,
+          "title": "Cronus and the Sickle: The First Great Overthrow",
+          "covers": "Cronus's rebellion against Uranus and the consequences of seizing power.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 5,
+          "title": "The Birth of Aphrodite: The Goddess Who Emerged from the Sea",
+          "covers": "Aphrodite's unusual birth in Hesiod's account and the different traditions about her origins.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 6,
+          "title": "The Children of Night: The Gods of Death, Sleep, and Fate",
+          "covers": "Nyx, Hypnos, Thanatos, the Fates, and other primordial figures.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 7,
+          "title": "Prometheus: The Titan Who Defied Zeus",
+          "covers": "Prometheus's cleverness, his conflict with Zeus, and the punishment that followed.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 8,
+          "title": "Pandora: The Woman Whose Jar Changed Humanity",
+          "covers": "Pandora's creation, the opening of the jar, and the presence of suffering and hope in the human world.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 9,
+          "title": "The Five Ages of Humanity",
+          "covers": "Hesiod's Golden, Silver, Bronze, Heroic, and Iron Ages, and what their decline represents.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 10,
+          "title": "Deucalion and the Flood: The Two Who Remade Humanity",
+          "covers": "Zeus floods the world of the Bronze Age; Deucalion, son of Prometheus, and his wife Pyrrha survive in a chest, and remake people from stones thrown over their shoulders.",
+          "source": "Ovid's Metamorphoses (Brookes More translation, 1922), a Roman telling, and Apollodorus's Library (James George Frazer translation, 1921)"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "The Rise of the Olympian Gods",
+      "note": "Greek Mythology from creation to the meaning of the myths, as a learning sequence. Tell every myth from inside, as true (channel rule). Greek myths have more than one ancient teller: where the card names a variant, credit it to its teller once, in plain words ('in Hesiod's telling', 'Ovid, a Roman poet, told it another way'), never 'versions differ' or 'legend has it'. Who's who for every family. Pronunciation entries with Ancient Greek /IPA/ for every Greek name.",
+      "episodes": [
+        {
+          "number": 11,
+          "title": "Cronus's Terrifying Prophecy: Why He Swallowed His Children",
+          "covers": "Cronus's fear of being overthrown and Rhea's desperate attempt to save her youngest child.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 12,
+          "title": "Zeus's Secret Childhood",
+          "covers": "Zeus's survival, his upbringing in hiding, and the different traditions about his protectors.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 13,
+          "title": "Zeus Returns: How the Olympians Began Their Rebellion",
+          "covers": "Zeus's confrontation with Cronus and the plan to free his swallowed siblings.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 14,
+          "title": "The Titanomachy: Ten Years of War for the Universe",
+          "covers": "The Olympians on Mount Olympus against the Titans on Mount Othrys, and ten years of war that neither side can win. Ends on the stalemate; the weapons and allies that break it are the next two episodes.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 15,
+          "title": "The Cyclopes and the Weapons of the Gods",
+          "covers": "The gifts of thunderbolt, trident, and helmet in the war against the Titans.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 16,
+          "title": "The Hundred-Handed Giants: The Prisoners Who Helped Save Olympus",
+          "covers": "The role of the Hundred-Handed Ones and the fate of the defeated Titans.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 17,
+          "title": "Zeus, Poseidon, and Hades: The Division of the Universe",
+          "covers": "How the three brothers divide their realms and establish their different powers.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 18,
+          "title": "The Olympians Take Their Places",
+          "covers": "The major gods, their relationships, and how the Olympian family becomes established.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 19,
+          "title": "The Gigantomachy: When the Giants Tried to Destroy Olympus",
+          "covers": "The Giants' revolt, the involvement of the gods and heroes, and the defence of divine rule. Told after the Titans' fall, as Apollodorus tells it.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 20,
+          "title": "Typhon: The Monster Who Nearly Overthrew Zeus",
+          "covers": "Gaia's last and most terrible child after the Giants' defeat, his battle with Zeus, the stolen sinews, and the mountain that pins him down.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "The Gods of Olympus",
+      "note": "Greek Mythology from creation to the meaning of the myths, as a learning sequence. Tell every myth from inside, as true (channel rule). Greek myths have more than one ancient teller: where the card names a variant, credit it to its teller once, in plain words ('in Hesiod's telling', 'Ovid, a Roman poet, told it another way'), never 'versions differ' or 'legend has it'. Who's who for every family. Pronunciation entries with Ancient Greek /IPA/ for every Greek name.",
+      "episodes": [
+        {
+          "number": 21,
+          "title": "Zeus: The King Who Could Not Escape His Own Desires",
+          "covers": "Zeus's kingship, famous affairs, transformations, and the consequences of his actions.",
+          "source": "The Homeric Hymns (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 22,
+          "title": "Hera: The Queen of Olympus and Her Endless Rivalries",
+          "covers": "Hera's marriage, status, anger, and her complicated relationships with Zeus's lovers and children.",
+          "source": "The Homeric Hymns (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 23,
+          "title": "Poseidon: The God Who Ruled the Sea and Shook the Earth",
+          "covers": "Poseidon's domain, his rivalry with Athena, and his volatile role in heroic legends.",
+          "source": "The Homeric Hymns (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 24,
+          "title": "Hades: The God Everyone Feared but Few Understood",
+          "covers": "Hades's realm, his role among the dead, and the difference between Hades the god and the Underworld itself.",
+          "source": "The Homeric Hymns (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 25,
+          "title": "Athena: The Goddess Who Was Born from Zeus's Head",
+          "covers": "Athena's extraordinary birth, her wisdom and warfare, and her relationship with Athens and its heroes.",
+          "source": "The Homeric Hymns (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 26,
+          "title": "Apollo and Artemis: The Divine Twins",
+          "covers": "Their birth, shared family history, distinct powers, and stories involving Niobe and other mortals.",
+          "source": "Ovid's Metamorphoses (Brookes More translation, 1922), a Roman telling, and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 27,
+          "title": "Aphrodite and Ares: Love, War, and the Gods' Most Scandalous Affair",
+          "covers": "Their relationship, the trap set by Hephaestus, and the complicated nature of divine desire.",
+          "source": "The Homeric Hymns (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 28,
+          "title": "Hermes: The Trickster Who Stole Apollo's Cattle",
+          "covers": "Hermes's birth, his first theft, his ingenuity, and his emergence as messenger and guide.",
+          "source": "The Homeric Hymns (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 29,
+          "title": "Hephaestus: The Rejected God Who Forged the Weapons of Olympus",
+          "covers": "His birth and rejection in different traditions, his craftsmanship, and his creations for gods and heroes.",
+          "source": "The Homeric Hymns (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 30,
+          "title": "Dionysus: The God Who Drove Kings Mad",
+          "covers": "Dionysus's unusual birth, his arrival in Thebes, and the terrible fate of Pentheus.",
+          "source": "Euripides's Bacchae (Gilbert Murray translation, 1902) and Apollodorus's Library (James George Frazer translation, 1921)"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Monsters, Curses, and the Underworld",
+      "note": "Greek Mythology from creation to the meaning of the myths, as a learning sequence. Tell every myth from inside, as true (channel rule). Greek myths have more than one ancient teller: where the card names a variant, credit it to its teller once, in plain words ('in Hesiod's telling', 'Ovid, a Roman poet, told it another way'), never 'versions differ' or 'legend has it'. Who's who for every family. Pronunciation entries with Ancient Greek /IPA/ for every Greek name.",
+      "episodes": [
+        {
+          "number": 31,
+          "title": "Medusa: The Woman Whose Gaze Turned People to Stone",
+          "covers": "Medusa and her Gorgon sisters, where they live, and the ancient accounts of how she came to be what she was. Ends as Perseus is sent for her head; the quest itself is episode 41.",
+          "source": "Ovid's Metamorphoses (Brookes More translation, 1922), a Roman telling, and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 32,
+          "title": "The Minotaur: The Monster Hidden Beneath the Palace",
+          "covers": "Pasiphae, the birth of the Minotaur, Daedalus's Labyrinth, and Athens' tribute of young people to Crete. Ends as Theseus volunteers; his fight is episode 48.",
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 33,
+          "title": "Persephone: The Girl Who Became Queen of the Dead",
+          "covers": "Hades takes Persephone, Demeter's grief freezes the world, the pomegranate seeds, and why the seasons turn.",
+          "source": "The Homeric Hymns (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 34,
+          "title": "Cerberus: The Three-Headed Guardian of the Dead",
+          "covers": "The hound of Hades, the boundaries of the Underworld, and the heroes who encountered him.",
+          "source": "The Homeric Hymns (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 35,
+          "title": "Ixion: The King Bound to a Burning Wheel",
+          "covers": "The first man to kill a kinsman, forgiven by Zeus, who then betrays his host on Olympus and is bound to a fiery wheel forever.",
+          "source": "Pindar's Pythian Ode 2 and Apollodorus's Library, Epitome (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 36,
+          "title": "Charon and the River Styx: The Journey into the Underworld",
+          "covers": "The ferryman, the rivers of the dead, burial customs in myth, and the boundaries between worlds.",
+          "source": "Homer's Odyssey (Samuel Butler translation, 1900)"
+        },
+        {
+          "number": 37,
+          "title": "Tantalus: The King Who Was Punished with Eternal Hunger",
+          "covers": "Tantalus's offence, the punishment that bears his name, and the wider curse on his family.",
+          "source": "Pindar's Olympian Ode 1 and Apollodorus's Library, Epitome (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 38,
+          "title": "Sisyphus: The Man Condemned to Push a Boulder Forever",
+          "covers": "Sisyphus's deceptions, his confrontations with death, and his endless punishment.",
+          "source": "Homer's Odyssey, book 11 (Samuel Butler translation, 1900) and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 39,
+          "title": "Actaeon: The Hunter Who Saw a Goddess",
+          "covers": "A young hunter stumbles on Artemis bathing, is turned into a stag, and is hunted down by his own hounds.",
+          "source": "Ovid's Metamorphoses (Brookes More translation, 1922), a Roman telling, and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 40,
+          "title": "Arachne: The Weaver Who Challenged Athena",
+          "covers": "A Lydian weaver claims she is better than the goddess, the weaving contest, the tapestry of the gods' crimes, and the spider.",
+          "source": "Ovid's Metamorphoses (Brookes More translation, 1922), a Roman telling, and Apollodorus's Library (James George Frazer translation, 1921)"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "The Great Heroes and Their Quests",
+      "note": "Greek Mythology from creation to the meaning of the myths, as a learning sequence. Tell every myth from inside, as true (channel rule). Greek myths have more than one ancient teller: where the card names a variant, credit it to its teller once, in plain words ('in Hesiod's telling', 'Ovid, a Roman poet, told it another way'), never 'versions differ' or 'legend has it'. Who's who for every family. Pronunciation entries with Ancient Greek /IPA/ for every Greek name.",
+      "episodes": [
+        {
+          "number": 41,
+          "title": "Perseus: The Boy Sent to Kill Medusa",
+          "covers": "His prophecy, miraculous escape as a child, the quest for Medusa's head, and the rescue of Andromeda.",
+          "source": "Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 42,
+          "title": "Heracles: The Hero Who Was Driven to Madness",
+          "covers": "Heracles's divine parentage, Hera's hostility, and the tragedy that leads to his labours.",
+          "source": "Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 43,
+          "title": "The Twelve Labours of Heracles, Part One",
+          "covers": "The Nemean Lion, Lernaean Hydra, Ceryneian Hind, Erymanthian Boar, Augean stables, and Stymphalian Birds.",
+          "source": "Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 44,
+          "title": "The Twelve Labours of Heracles, Part Two",
+          "covers": "The Cretan Bull, the mares of Diomedes, Hippolyta's belt, Geryon's cattle, the apples of the Hesperides, and Cerberus.",
+          "source": "Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 45,
+          "title": "Heracles's Final Trial: The Hero Who Could Not Escape Suffering",
+          "covers": "Deianira, the poisoned garment, Heracles's death, and his eventual divine status in the traditional account.",
+          "source": "Apollodorus's Library (James George Frazer translation, 1921) and Sophocles's Women of Trachis (R. C. Jebb translation)"
+        },
+        {
+          "number": 46,
+          "title": "Jason and the Golden Fleece",
+          "covers": "The quest, the Argo, the Argonauts, and the mission to reclaim a kingdom.",
+          "source": "Apollonius of Rhodes's Argonautica (R. C. Seaton translation, 1912)"
+        },
+        {
+          "number": 47,
+          "title": "Medea: The Sorceress Who Sacrificed Everything for Jason",
+          "covers": "Medea's magic, her betrayal of her family, and the consequences of her love for Jason.",
+          "source": "Euripides's Medea (E. P. Coleridge translation, 1891) and Apollonius of Rhodes's Argonautica (R. C. Seaton translation, 1912)"
+        },
+        {
+          "number": 48,
+          "title": "Theseus: The Prince Who Entered the Labyrinth",
+          "covers": "Theseus's journey to Athens, the tribute to Crete, the Minotaur, and Ariadne's help.",
+          "source": "Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 49,
+          "title": "Bellerophon: The Hero Who Tried to Ride to Olympus",
+          "covers": "Pegasus, the Chimera, the hero's victories, and the fatal consequences of challenging the gods.",
+          "source": "Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 50,
+          "title": "Atalanta: The Huntress Who Refused to Be Defeated",
+          "covers": "Atalanta's upbringing, the Calydonian Boar Hunt, and the race that determined her marriage in one famous version.",
+          "source": "Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 51,
+          "title": "Orpheus and Eurydice: The Musician Who Tried to Defeat Death",
+          "covers": "Their love, Orpheus's journey into the Underworld, and the fatal backward glance.",
+          "source": "Ovid's Metamorphoses (Brookes More translation, 1922), a Roman telling, and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 52,
+          "title": "Daedalus and Icarus: The Inventor Whose Son Flew Too Close to the Sun",
+          "covers": "The Labyrinth's architect, the escape from Crete, and the dangers of ambition and disobedience.",
+          "source": "Ovid's Metamorphoses (Brookes More translation, 1922), a Roman telling, and Apollodorus's Library (James George Frazer translation, 1921)"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "The Cursed House of Thebes",
+      "note": "Greek Mythology from creation to the meaning of the myths, as a learning sequence. Tell every myth from inside, as true (channel rule). Greek myths have more than one ancient teller: where the card names a variant, credit it to its teller once, in plain words ('in Hesiod's telling', 'Ovid, a Roman poet, told it another way'), never 'versions differ' or 'legend has it'. Who's who for every family. Pronunciation entries with Ancient Greek /IPA/ for every Greek name.",
+      "episodes": [
+        {
+          "number": 53,
+          "title": "Cadmus: The Prince Who Founded Thebes",
+          "covers": "Cadmus's search for Europa, the sacred cow, the dragon, and the origins of the Theban royal line.",
+          "source": "Ovid's Metamorphoses (Brookes More translation, 1922), a Roman telling, and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 54,
+          "title": "The Birth of Oedipus: The Prophecy His Parents Tried to Escape",
+          "covers": "Laius and Jocasta, the prophecy, the abandoned infant, and the chain of events that follows.",
+          "source": "Sophocles's Theban plays (R. C. Jebb translations) and Aeschylus's Seven Against Thebes (Herbert Weir Smyth translation, 1926)"
+        },
+        {
+          "number": 55,
+          "title": "Oedipus and the Sphinx: The Riddle That Changed His Life",
+          "covers": "Oedipus's journey to Thebes, his answer to the Sphinx, and his rise to kingship.",
+          "source": "Sophocles's Theban plays (R. C. Jebb translations) and Aeschylus's Seven Against Thebes (Herbert Weir Smyth translation, 1926)"
+        },
+        {
+          "number": 56,
+          "title": "Oedipus Rex: The Truth That Destroyed a King",
+          "covers": "The investigation into Thebes's plague, the discovery of Oedipus's identity, and the tragic revelation.",
+          "source": "Sophocles's Theban plays (R. C. Jebb translations) and Aeschylus's Seven Against Thebes (Herbert Weir Smyth translation, 1926)"
+        },
+        {
+          "number": 57,
+          "title": "Antigone: The Girl Who Defied a King",
+          "covers": "Antigone's decision to bury her brother, Creon's decree, and the collision between family duty and state authority.",
+          "source": "Sophocles's Theban plays (R. C. Jebb translations) and Aeschylus's Seven Against Thebes (Herbert Weir Smyth translation, 1926)"
+        },
+        {
+          "number": 58,
+          "title": "The Seven Against Thebes",
+          "covers": "The war between Eteocles and Polynices and the disastrous fulfilment of the family curse.",
+          "source": "Sophocles's Theban plays (R. C. Jebb translations) and Aeschylus's Seven Against Thebes (Herbert Weir Smyth translation, 1926)"
+        },
+        {
+          "number": 59,
+          "title": "The Epigoni: The Children Who Returned to Finish the War",
+          "covers": "The next generation's campaign against Thebes and the continuation of the Theban cycle.",
+          "source": "Sophocles's Theban plays (R. C. Jebb translations) and Aeschylus's Seven Against Thebes (Herbert Weir Smyth translation, 1926)"
+        },
+        {
+          "number": 60,
+          "title": "The House of Thebes: Could Anyone Escape the Family Curse?",
+          "covers": "A concluding episode connecting the major generations, their prophecies, and the competing interpretations of fate.",
+          "source": "Sophocles's Theban plays (R. C. Jebb translations) and Aeschylus's Seven Against Thebes (Herbert Weir Smyth translation, 1926)"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "The Trojan War",
+      "note": "Greek Mythology from creation to the meaning of the myths, as a learning sequence. Tell every myth from inside, as true (channel rule). Greek myths have more than one ancient teller: where the card names a variant, credit it to its teller once, in plain words ('in Hesiod's telling', 'Ovid, a Roman poet, told it another way'), never 'versions differ' or 'legend has it'. Who's who for every family. Pronunciation entries with Ancient Greek /IPA/ for every Greek name.",
+      "episodes": [
+        {
+          "number": 61,
+          "title": "The Golden Apple: The Wedding That Started a War",
+          "covers": "The wedding of Peleus and Thetis, Eris's arrival, and the apple marked for the fairest goddess.",
+          "source": "Homer's Iliad (Samuel Butler translation, 1898) and Apollodorus's Library, Epitome (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 62,
+          "title": "The Judgement of Paris: Three Goddesses, One Impossible Choice",
+          "covers": "Hera, Athena, and Aphrodite offer their rewards, and Paris makes the decision that changes the fate of Troy.",
+          "source": "Homer's Iliad (Samuel Butler translation, 1898) and Apollodorus's Library, Epitome (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 63,
+          "title": "Helen of Troy: The Woman Whose Beauty Launched a Thousand Ships",
+          "covers": "Helen's background, her marriage to Menelaus, and the events that lead to her departure for Troy.",
+          "source": "Homer's Iliad (Samuel Butler translation, 1898) and Apollodorus's Library, Epitome (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 64,
+          "title": "The Gathering of the Greek Armies",
+          "covers": "The oath of Helen's suitors, the assembly of the Greek leaders, and the challenge of bringing them together.",
+          "source": "Homer's Iliad (Samuel Butler translation, 1898) and Apollodorus's Library, Epitome (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 65,
+          "title": "Achilles: The Greatest Warrior of the Greek Army",
+          "covers": "Achilles's origins, his mother Thetis, his extraordinary abilities, and the traditions surrounding his vulnerability.",
+          "source": "Homer's Iliad (Samuel Butler translation, 1898) and Apollodorus's Library, Epitome (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 66,
+          "title": "The Sacrifice of Iphigenia: What Agamemnon Did to Sail for Troy",
+          "covers": "The stalled fleet, the demand for sacrifice, and the different accounts of Iphigenia's fate.",
+          "source": "Euripides's Iphigenia at Aulis (E. P. Coleridge translation, 1891) and Apollodorus's Library, Epitome (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 67,
+          "title": "The First Battles: The Greeks Arrive at Troy",
+          "covers": "The arrival, the early fighting, and the struggle to establish a foothold near the city.",
+          "source": "Homer's Iliad (Samuel Butler translation, 1898) and Apollodorus's Library, Epitome (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 68,
+          "title": "The Wrath of Achilles: Why the Greatest Warrior Refused to Fight",
+          "covers": "Agamemnon takes Briseis, Achilles withdraws, and the conflict between honour and military duty escalates.",
+          "source": "Homer's Iliad (Samuel Butler translation, 1898) and Apollodorus's Library, Epitome (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 69,
+          "title": "The Death of Patroclus: The Friend Achilles Could Not Save",
+          "covers": "Patroclus's decision to enter battle, his death, and the grief that transforms Achilles.",
+          "source": "Homer's Iliad (Samuel Butler translation, 1898) and Apollodorus's Library, Epitome (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 70,
+          "title": "Hector and Achilles: The Duel That Decided Troy's Fate",
+          "covers": "Achilles returns to battle to avenge Patroclus, Hector alone outside the walls, the duel, and Priam's night visit to ransom his son's body.",
+          "source": "Homer's Iliad (Samuel Butler translation, 1898) and Apollodorus's Library, Epitome (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 71,
+          "title": "The Fall of Achilles and the Last Defenders of Troy",
+          "covers": "The traditions of Achilles's death, the fighting over his body, and the final generation of Trojan defenders.",
+          "source": "Homer's Iliad (Samuel Butler translation, 1898) and Apollodorus's Library, Epitome (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 72,
+          "title": "The Trojan Horse: How the Greeks Finally Took the City",
+          "covers": "The wooden horse, the debate over accepting it, the destruction of Troy, and the stories of the city's fall.",
+          "source": "Homer's Iliad (Samuel Butler translation, 1898) and Apollodorus's Library, Epitome (James George Frazer translation, 1921)"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "The Odyssey: The Long Road Home",
+      "note": "Greek Mythology from creation to the meaning of the myths, as a learning sequence. Tell every myth from inside, as true (channel rule). Greek myths have more than one ancient teller: where the card names a variant, credit it to its teller once, in plain words ('in Hesiod's telling', 'Ovid, a Roman poet, told it another way'), never 'versions differ' or 'legend has it'. Who's who for every family. Pronunciation entries with Ancient Greek /IPA/ for every Greek name.",
+      "episodes": [
+        {
+          "number": 73,
+          "title": "Odysseus Sets Sail: Why the Journey Home Took Ten Years",
+          "covers": "The aftermath of Troy, the gods' hostility, and the obstacles that keep Odysseus from Ithaca.",
+          "source": "Homer's Odyssey (Samuel Butler translation, 1900)"
+        },
+        {
+          "number": 74,
+          "title": "The Lotus-Eaters: The Island Where Men Forgot Their Homes",
+          "covers": "The strange fruit, the loss of desire to return, and Odysseus's struggle to keep his crew moving.",
+          "source": "Homer's Odyssey (Samuel Butler translation, 1900)"
+        },
+        {
+          "number": 75,
+          "title": "The Cyclops: How Odysseus Outsmarted Polyphemus",
+          "covers": "The cave, the escape plan, the blinding of Polyphemus, and Odysseus's disastrous decision to reveal his name.",
+          "source": "Homer's Odyssey (Samuel Butler translation, 1900)"
+        },
+        {
+          "number": 76,
+          "title": "Aeolus and the Bag of Winds",
+          "covers": "The gift meant to help Odysseus home, his crew's curiosity, and the journey thrown off course.",
+          "source": "Homer's Odyssey (Samuel Butler translation, 1900)"
+        },
+        {
+          "number": 77,
+          "title": "Circe: The Enchantress Who Turned Men into Pigs",
+          "covers": "The transformation of Odysseus's crew, Hermes's intervention, and Circe's eventual assistance.",
+          "source": "Homer's Odyssey (Samuel Butler translation, 1900)"
+        },
+        {
+          "number": 78,
+          "title": "Odysseus Visits the Land of the Dead",
+          "covers": "The encounter with Tiresias, the dead heroes, and the knowledge Odysseus needs to continue.",
+          "source": "Homer's Odyssey (Samuel Butler translation, 1900)"
+        },
+        {
+          "number": 79,
+          "title": "The Sirens, Scylla, and Charybdis",
+          "covers": "The deadly passage, Odysseus's preparations, and the price of surviving between two dangers.",
+          "source": "Homer's Odyssey (Samuel Butler translation, 1900)"
+        },
+        {
+          "number": 80,
+          "title": "Calypso: The Goddess Who Offered Odysseus Immortality",
+          "covers": "Odysseus's long captivity, Calypso's offer, and his longing to return to mortal life in Ithaca.",
+          "source": "Homer's Odyssey (Samuel Butler translation, 1900)"
+        },
+        {
+          "number": 81,
+          "title": "The Return to Ithaca: A King Comes Home in Disguise",
+          "covers": "The Phaeacians, Athena's help, Penelope's suitors, and Odysseus's hidden identity.",
+          "source": "Homer's Odyssey (Samuel Butler translation, 1900)"
+        },
+        {
+          "number": 82,
+          "title": "The Final Test: Odysseus Reclaims His Kingdom",
+          "covers": "The bow contest, the confrontation with the suitors, the reunion with Penelope, and the resolution of the conflict.",
+          "source": "Homer's Odyssey (Samuel Butler translation, 1900)"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "The Heroes After Troy",
+      "note": "Greek Mythology from creation to the meaning of the myths, as a learning sequence. Tell every myth from inside, as true (channel rule). Greek myths have more than one ancient teller: where the card names a variant, credit it to its teller once, in plain words ('in Hesiod's telling', 'Ovid, a Roman poet, told it another way'), never 'versions differ' or 'legend has it'. Who's who for every family. Pronunciation entries with Ancient Greek /IPA/ for every Greek name.",
+      "episodes": [
+        {
+          "number": 83,
+          "title": "Ajax: The Warrior Destroyed by Humiliation",
+          "covers": "Ajax's dispute over Achilles's armour, his madness, and the tragedy of a hero unable to accept defeat. These happen before Troy falls; told here as the cost the war took on its own heroes.",
+          "source": "Sophocles's Ajax (R. C. Jebb translation)"
+        },
+        {
+          "number": 84,
+          "title": "Philoctetes: The Wounded Archer the Greeks Could Not Win Without",
+          "covers": "Abandonment on Lemnos, the prophecy that Troy cannot fall without Philoctetes, and the struggle to regain his trust.",
+          "source": "Sophocles's Philoctetes (R. C. Jebb translation)"
+        },
+        {
+          "number": 85,
+          "title": "Clytemnestra: The Queen Who Took Revenge on Her Husband",
+          "covers": "Iphigenia's sacrifice, Clytemnestra's motives, and the different interpretations of her actions.",
+          "source": "Aeschylus's Oresteia (Herbert Weir Smyth translation, 1926) and Sophocles's Electra (R. C. Jebb translation)"
+        },
+        {
+          "number": 86,
+          "title": "Agamemnon Returns Home: The King Who Walked into a Trap",
+          "covers": "Agamemnon's return, Clytemnestra's plans, and the murder that begins another cycle of revenge.",
+          "source": "Aeschylus's Oresteia (Herbert Weir Smyth translation, 1926) and Sophocles's Electra (R. C. Jebb translation)"
+        },
+        {
+          "number": 87,
+          "title": "Electra and Orestes: The Children Who Had to Avenge Their Father",
+          "covers": "The siblings' reunion, their plans, and the terrible decision to kill their own mother.",
+          "source": "Aeschylus's Oresteia (Herbert Weir Smyth translation, 1926) and Sophocles's Electra (R. C. Jebb translation)"
+        },
+        {
+          "number": 88,
+          "title": "The Furies Pursue Orestes",
+          "covers": "The Erinyes' pursuit, Orestes's search for protection, and the conflict between vengeance and justice.",
+          "source": "Aeschylus's Oresteia (Herbert Weir Smyth translation, 1926) and Sophocles's Electra (R. C. Jebb translation)"
+        },
+        {
+          "number": 89,
+          "title": "The Trial of Orestes: Can Justice End an Endless Cycle of Revenge?",
+          "covers": "Athena's intervention, the trial, and the transformation of vengeance into a legal process in Aeschylus's Oresteia.",
+          "source": "Aeschylus's Oresteia (Herbert Weir Smyth translation, 1926) and Sophocles's Electra (R. C. Jebb translation)"
+        },
+        {
+          "number": 90,
+          "title": "Aeneas: The Trojan Hero Who Escaped the Burning City",
+          "covers": "Aeneas's escape from Troy and his later journey in Roman tradition, clearly distinguished from the core Greek epic cycle.",
+          "source": "Virgil's Aeneid (John Dryden translation, 1697), a Roman epic"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "The Meaning of Greek Mythology",
+      "note": "Greek Mythology from creation to the meaning of the myths, as a learning sequence. Tell every myth from inside, as true (channel rule). Greek myths have more than one ancient teller: where the card names a variant, credit it to its teller once, in plain words ('in Hesiod's telling', 'Ovid, a Roman poet, told it another way'), never 'versions differ' or 'legend has it'. Who's who for every family. Pronunciation entries with Ancient Greek /IPA/ for every Greek name.",
+      "episodes": [
+        {
+          "number": 91,
+          "title": "The Fates: Were Even the Gods Powerless Against Destiny?",
+          "covers": "The Moirai, prophecy, divine power, and the tension between fate and choice.",
+          "source": "Hesiod, Homer, the Homeric Hymns and Pausanias's Description of Greece (W. H. S. Jones translation, 1918)"
+        },
+        {
+          "number": 92,
+          "title": "The Oracle of Delphi: Why Kings Went Looking for Prophecies",
+          "covers": "Apollo's sanctuary, the Pythia, and famous stories of people who misunderstood predictions.",
+          "source": "Hesiod, Homer, the Homeric Hymns and Pausanias's Description of Greece (W. H. S. Jones translation, 1918)"
+        },
+        {
+          "number": 93,
+          "title": "The Underworld: What Did the Greeks Believe Happened After Death?",
+          "covers": "The geography of Hades, the ordinary dead, Elysium, Tartarus, and variations in beliefs about the afterlife.",
+          "source": "Hesiod, Homer, the Homeric Hymns and Pausanias's Description of Greece (W. H. S. Jones translation, 1918)"
+        },
+        {
+          "number": 94,
+          "title": "Hubris: Why Did the Gods Punish Mortals for Their Pride?",
+          "covers": "Niobe, Salmoneus, Phaethon and other stories about overconfidence and divine boundaries (Arachne has her own episode, 40).",
+          "source": "Ovid's Metamorphoses (Brookes More translation, 1922), a Roman telling, and Apollodorus's Library (James George Frazer translation, 1921)"
+        },
+        {
+          "number": 95,
+          "title": "Greek Monsters and the Meaning of the Unknown",
+          "covers": "How monsters embody danger, wilderness, the limits of human control, and the unfamiliar.",
+          "source": "Hesiod, Homer, the Homeric Hymns and Pausanias's Description of Greece (W. H. S. Jones translation, 1918)"
+        },
+        {
+          "number": 96,
+          "title": "Love and Revenge: Why Greek Myths So Often End in Tragedy",
+          "covers": "Echo and Narcissus, Pyramus and Thisbe, and other stories of desire, loss, and consequences.",
+          "source": "Hesiod, Homer, the Homeric Hymns and Pausanias's Description of Greece (W. H. S. Jones translation, 1918)"
+        },
+        {
+          "number": 97,
+          "title": "Sacred Animals, Symbols, and Objects of the Gods",
+          "covers": "The owl of Athena, Apollo's lyre, Hermes's staff, Zeus's thunderbolt, and the meaning of divine attributes.",
+          "source": "Hesiod, Homer, the Homeric Hymns and Pausanias's Description of Greece (W. H. S. Jones translation, 1918)"
+        },
+        {
+          "number": 98,
+          "title": "How the Greeks Worshipped Their Gods",
+          "covers": "Temples, offerings, sacrifices, festivals, household worship, and the relationship between myth and ancient religious practice.",
+          "source": "Hesiod, Homer, the Homeric Hymns and Pausanias's Description of Greece (W. H. S. Jones translation, 1918)"
+        },
+        {
+          "number": 99,
+          "title": "Homer, Hesiod, and the Greek Tragedians: Who Told These Stories?",
+          "covers": "The surviving sources, oral traditions, epic poetry, dramatic retellings, and why versions differ.",
+          "source": "Hesiod, Homer, the Homeric Hymns and Pausanias's Description of Greece (W. H. S. Jones translation, 1918)"
+        },
+        {
+          "number": 100,
+          "title": "From Ancient Greece to Modern Culture: Why These Myths Still Matter",
+          "covers": "The continuing influence of Greek mythology in literature, art, psychology, film, and popular storytelling.",
+          "source": "Hesiod, Homer, the Homeric Hymns and Pausanias's Description of Greece (W. H. S. Jones translation, 1918)"
+        }
+      ]
+    }
+  ]
+}

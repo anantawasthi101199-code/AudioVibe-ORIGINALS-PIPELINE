@@ -7,7 +7,7 @@
     {
       "number": 1,
       "title": "Israel and Palestine: The Long Road",
-      "note": "The conflict from the end of the Ottoman Empire to the war in Gaza, in time order. FAIRNESS RULES (persona canon): Israeli and Palestinian accounts each in their own terms and at the same length; 'says' for both; casualty figures attributed with source and date; Hamas introduced with the governments that designate it a terrorist organisation; both names for disputed places. The last episode is dated and must be checked against current reporting on the day it is written.",
+      "note": "The conflict from the end of the Ottoman Empire to the war in Gaza, in time order. FAIRNESS RULES (persona canon): Israeli and Palestinian accounts each in their own terms and at the same length; 'says' for both; casualty figures attributed with source and date; Hamas introduced with the governments that designate it a terrorist organisation; both names for disputed places. TIME-AGNOSTIC (owner, 2026-12-07): every episode is a finished chapter with a fixed end point; no 'as of', no current status, no running figures.",
       "episodes": [
         {
           "number": 1,
@@ -47,9 +47,9 @@
         },
         {
           "number": 6,
-          "title": "October 7 and the War in Gaza",
-          "covers": "The Hamas-led attack on Israel on 7 October 2023, in which about 1,200 people were killed and some 250 taken hostage (Israeli figures), and the war in Gaza that followed, with the Gaza health ministry's death toll, the humanitarian crisis, the ICJ case and the hostage and ceasefire deals. Where it stands as of the date of writing. CHECK ALL CURRENT FACTS ON THE DAY.",
-          "source": "Reporting from multiple outlets on the day of writing, UN OCHA, the ICJ case documents, Israeli government and Gaza health ministry figures, each attributed"
+          "title": "October 7 and the War That Followed",
+          "covers": "The Hamas-led attack on Israel on 7 October 2023, in which about 1,200 people were killed and some 250 taken hostage (Israeli government figures), and the opening months of the war in Gaza that followed: Israel's stated aims, the ground invasion, the humanitarian crisis, the hostage-and-prisoner exchange of November 2023, and South Africa's genocide case at the ICJ with its provisional measures order of January 2024 (what the court ordered and what it did not decide). Casualty figures only as historical figures for that period, each attributed with source and date. END POINT: early 2024. Close on the questions each side says any settlement must answer (security, statehood, Gaza's future), attributed, never the host's view. Time-agnostic: no current status, no 'as of'. LEGAL: 'alleged' and attribution for every disputed act; the ICJ order described exactly, never as a ruling on genocide.",
+          "source": "Israeli government and Gaza health ministry figures for the period, each attributed, UN OCHA reports from late 2023 and early 2024, and the ICJ order of 26 January 2024"
         }
       ],
       "cover": "CONTENT/Global-Thread/Images/The-World-Explained/series-01.jpg"
@@ -57,7 +57,7 @@
     {
       "number": 2,
       "title": "Russia and Ukraine: Brothers at War",
-      "note": "From Kyivan Rus to the war, in time order. Moscow's and Kyiv's accounts each in their own terms. The last episode is dated and checked on the day.",
+      "note": "From Kyivan Rus to the war, in time order. Moscow's and Kyiv's accounts each in their own terms. TIME-AGNOSTIC (owner, 2026-12-07): every episode is a finished chapter with a fixed end point; no 'as of', no current status, no running figures.",
       "episodes": [
         {
           "number": 7,
@@ -97,9 +97,9 @@
         },
         {
           "number": 12,
-          "title": "A War of Attrition and the Search for a Deal",
-          "covers": "The front lines since 2023, drones and the cost in lives on both sides (estimates attributed), Western aid and sanctions, the energy war, and the negotiations and ceasefire talks. Where it stands as of the date of writing. CHECK ALL CURRENT FACTS ON THE DAY.",
-          "source": "Reporting from multiple outlets on the day of writing, government statements from both sides, and UN figures, each attributed"
+          "title": "Drones, Trenches and the Long War",
+          "covers": "How the war changed after the failed Ukrainian counter-offensive of summer 2023: the long battles for towns such as Bakhmut and Avdiivka, drones turning into the defining weapon of the war, the energy war against power grids, Western aid and sanctions, and the attempts at talks. Told as history with a year at every step and casualty estimates attributed with who made them and when. Close on the questions each side says any settlement must answer (territory, security guarantees, sanctions), in their own words, echoing the Budapest Memorandum from episode 8. Time-agnostic: no current front line, no 'as of', no latest talks.",
+          "source": "Standard reporting and think-tank analyses of 2023 and 2024 (e.g. ISW, RUSI), government statements from both sides, and UN human rights monitoring mission reports, each attributed"
         }
       ],
       "cover": "CONTENT/Global-Thread/Images/The-World-Explained/series-02.jpg"
@@ -107,7 +107,7 @@
     {
       "number": 3,
       "title": "The Sanctions Weapon",
-      "note": "How economic sanctions work and whether they do, one country at a time. Explainer series; each episode stands alone.",
+      "note": "How economic sanctions work and whether they do, one country at a time. Explainer series; each episode stands alone. TIME-AGNOSTIC (owner, 2026-12-07): every episode is a finished chapter with a fixed end point; no 'as of', no current status, no running figures.",
       "episodes": [
         {
           "number": 13,
@@ -157,7 +157,7 @@
     {
       "number": 4,
       "title": "India and China: The Roof of the World",
-      "note": "The world's two most populous countries and their disputed Himalayan border, in time order. New Delhi's and Beijing's accounts each in their own terms.",
+      "note": "The world's two most populous countries and their disputed Himalayan border, in time order. New Delhi's and Beijing's accounts each in their own terms. TIME-AGNOSTIC (owner, 2026-12-07): every episode is a finished chapter with a fixed end point; no 'as of', no current status, no running figures.",
       "episodes": [
         {
           "number": 19,
@@ -198,8 +198,8 @@
         {
           "number": 24,
           "title": "Rivals and Trading Partners",
-          "covers": "How India and China compete and depend on each other at once: trade, apps banned after Galwan, the Brahmaputra and its dams, BRICS and the Shanghai Cooperation Organisation, and the border talks. Where it stands as of the date of writing. CHECK ALL CURRENT FACTS ON THE DAY.",
-          "source": "Reporting from multiple outlets on the day of writing, Indian and Chinese government statements, and trade data"
+          "covers": "How India and China compete and depend on each other at once, as a lasting pattern: the trade that grew after the 1988 Rajiv Gandhi visit, the Chinese apps India banned after Galwan in 2020, the Brahmaputra and China's dams upstream, the two countries side by side in BRICS and the Shanghai Cooperation Organisation, and the cycle of border talks since 1993. Close on what each government says it wants from the relationship, attributed. Time-agnostic: no current status, no 'as of', no latest trade figures (figures only with their year).",
+          "source": "Indian and Chinese government statements, the 1993 and 1996 border agreements, and trade data cited with its year"
         }
       ],
       "cover": "CONTENT/Global-Thread/Images/The-World-Explained/series-04.jpg"

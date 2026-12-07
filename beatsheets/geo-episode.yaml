@@ -3,7 +3,7 @@
 #
 # WHAT THIS IS. A long conflict or power struggle explained so somebody who has
 # only seen headlines understands it: where it started, how each side tells it,
-# the turning points, and where it stands now. Episodes come in series (one
+# the turning points, and what it left behind. Episodes come in series (one
 # conflict per series, in time order), so an episode can go deep on one period.
 #
 # FAIRNESS IS STRUCTURAL, NOT A TONE. The `sides` part exists so each party's
@@ -11,8 +11,11 @@
 # Casualty figures are always attributed with their source and date. The host
 # has no side and makes no prediction.
 #
-# DATED. "Where it stands now" goes stale; the episode says the month and year
-# it describes ("as of October 2026"). Check current facts before writing it.
+# TIME-AGNOSTIC (owner, 2026-12-07). No current news, ever. Every episode is a
+# finished chapter of history with a fixed end point, so it sounds as true in
+# five years as on the day it is published. No "as of", no "today", no "still",
+# no "currently", no latest figures. The last part keeps the id `now` (parts are
+# matched by id) but its job is what the chapter LEFT BEHIND.
 
 id: geo-episode
 name: Geopolitics, in depth
@@ -23,7 +26,7 @@ kind: long
 intent: >
   One chapter of a long geopolitical story, explained plainly and fairly: the
   roots, how each side sees it, the turning points of this chapter, where it
-  stands now with the date, and what to watch.
+  ended and what it left behind, with no current news.
 
 targetSeconds: [600, 1140]
 
@@ -97,16 +100,19 @@ beats:
     type: payoff
     seconds: [120, 240]
     function: >
-      Where it stands as of the date given, and what the listener should watch,
-      in the words of named people, never the host's prediction.
+      What this chapter left behind: how it ended, what it changed, and the
+      questions each side says it left open, in their words, never the host's.
     closes: [the_situation]
     constraints:
       - >
-        SAY THE MONTH AND YEAR: "As of October 2026...". Only facts current at
-        that date.
+        TIME-AGNOSTIC. The chapter's end point, with its year, and its
+        consequences told as history. Never "as of", "today", "currently",
+        "still", "so far", "the latest", a running death toll or a talks
+        schedule. Nothing that could go out of date.
       - >
-        WHAT TO WATCH, attributed: talks scheduled, a deadline, a vote. Never
-        "only time will tell", never a forecast in the host's voice.
+        THE OPEN QUESTIONS, attributed: what each side says must be settled
+        ("Israel's government says any deal must...; Palestinian leaders say...").
+        Never "only time will tell", never a forecast in the host's voice.
       - >
         END ON ONE CONCRETE PERSON OR PLACE from earlier in the episode, not on
         a slogan.

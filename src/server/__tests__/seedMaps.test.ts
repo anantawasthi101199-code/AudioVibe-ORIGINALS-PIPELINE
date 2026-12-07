@@ -48,7 +48,7 @@ describe('seeding runs from a map', () => {
     expect(seedPreparedRuns()).toEqual([]);
 
     const made = runs({ channelId: 'mythic-archives' });
-    const view = viewOf(loadMaps('mythic-archives')[0]!, made);
+    const view = viewOf(loadMaps('mythic-archives').find((m) => m.id === 'hindu-mythology')!, made);
     for (const key of scriptedKeys().filter((k) => k.startsWith('hindu-mythology/'))) {
       expect(view.items.find((i) => i.key === key)!.state).toBe('scripted');
     }
