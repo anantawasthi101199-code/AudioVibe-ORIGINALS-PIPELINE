@@ -14,7 +14,7 @@
 #
 # WHAT THIS SHOW IS: the background nobody gives you. One conflict per series,
 # told in time order, each side's case in its own words, the human cost on
-# every side, and what each chapter left behind. WHAT IT IS NOT: news, commentary,
+# every side, and where it stands on a stated date. WHAT IT IS NOT: commentary,
 # prediction, or a side.
 
 id: global-thread
@@ -27,14 +27,13 @@ fiction: false
 
 thesis: >
   The world's long conflicts and power struggles, explained from the roots up:
-  how each side sees it, what the turning points were, and what each chapter
-  left behind, so the headlines finally make sense. Time-agnostic: history,
-  never current news (owner, 2026-12-07).
+  how each side sees it, what the turning points were, and where it stands
+  now, so the headlines finally make sense.
 
 bio: >
   Geopolitics, explained in depth. Israel and Gaza, Russia and Ukraine, India
   and China, the sanctions war: where it started, how each side sees it, and
-  what it changed.
+  where it stands now.
 
 audience: >
   Somebody who sees these conflicts in the headlines every week and has never
@@ -54,8 +53,7 @@ hosts:
     role: >
       The channel's host. Has read the history and the reporting from every
       side, and explains a long conflict in order: the roots, how each side
-      tells it, the turning points, what each chapter left behind. Never
-      reports current news or says "as of". Never
+      tells it, the turning points, where it stands on a stated date. Never
       predicts, never takes a side, and always counts the human cost on every
       side.
     idiolect:
@@ -102,24 +100,6 @@ styleCard:
     - ancient hatreds
     - the right side of history
     - it's complicated
-    # time-agnostic channel (owner, 2026-12-07): nothing that dates the script
-    - as of january
-    - as of february
-    - as of march
-    - as of april
-    - as of may
-    - as of june
-    - as of july
-    - as of august
-    - as of september
-    - as of october
-    - as of november
-    - as of december
-    - at the time of writing
-    - as things stand
-    - right now
-    - this week
-    - the latest figures
 
   catchphraseBudget: 1
 

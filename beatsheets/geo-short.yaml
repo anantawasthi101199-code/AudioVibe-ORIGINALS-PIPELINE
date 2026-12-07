@@ -2,9 +2,8 @@
 #
 # The short explains ONE thing people hear in the news and never get explained:
 # why a strait matters, what Article 5 does, why one river can start a crisis.
-# TIME-AGNOSTIC (owner, 2026-12-07): evergreen always. Past events carry their
-# year; nothing describes the present ("as of", "today", "currently", "still",
-# "back in the news", latest figures).
+# Evergreen where possible, so it does not go stale in a week; anything
+# time-bound says the month and year.
 
 id: geo-short
 name: Geopolitics in three minutes
@@ -15,7 +14,7 @@ kind: short
 intent: >
   One geopolitical idea, place or flashpoint explained in under three minutes:
   a concrete hook, the explanation with one everyday comparison, and why it
-  matters, fairly to every side, with no current news.
+  matters now, fairly to every side.
 
 targetSeconds: [140, 180]
 
@@ -55,10 +54,10 @@ beats:
     type: payoff
     seconds: [30, 45]
     function: >
-      Why it matters, concrete and evergreen. The channel's outro follows.
+      Why it matters now, dated, concrete. The channel's outro follows.
     closes: [the_idea]
     constraints:
-      - One concrete, lasting consequence (a price, a route, a vote), with its year. Never "as of", "today", "currently" or "still".
+      - One concrete consequence (a price, a route, a vote). Month and year if time-bound.
       - No prediction, no slogan. No goodbye; the outro follows.
 
 tensionCurve: [0.7, 1.0, 0.5]
