@@ -167,7 +167,12 @@
           "number": 14,
           "title": "Volta Builds the First Battery",
           "covers": "A quarrel over twitching frogs' legs led Alessandro Volta to stack metal discs and soaked card in 1800, and make the first steady electric current.",
-          "source": "Volta's 1800 letter to the Royal Society and histories of Galvani and Volta"
+          "source": "Volta's 1800 letter to the Royal Society and histories of Galvani and Volta",
+          "script": {
+            "file": "CONTENT/Eureka-Tales/Scripts/Discoveries/14-volta-builds-the-first-battery.txt",
+            "title": "Volta Builds the First Battery",
+            "description": "An argument over twitching frogs' legs led an Italian professor to stack coins and wet cardboard, and make the first steady electric current in history."
+          }
         },
         {
           "number": 15,
@@ -217,7 +222,12 @@
           "number": 20,
           "title": "Rutherford Finds the Nucleus",
           "covers": "In 1909 Ernest Rutherford's team fired tiny particles at gold foil, and a few bounced straight back. It was like a shell bouncing off tissue paper.",
-          "source": "Rutherford's 1911 paper and histories of the Geiger-Marsden experiment"
+          "source": "Rutherford's 1911 paper and histories of the Geiger-Marsden experiment",
+          "script": {
+            "file": "CONTENT/Eureka-Tales/Scripts/Discoveries/20-rutherford-finds-the-nucleus.txt",
+            "title": "Rutherford Finds the Nucleus",
+            "description": "In 1909 a student fired tiny particles at gold foil, and a few bounced straight back. Ernest Rutherford said it was like a shell bouncing off tissue paper."
+          }
         },
         {
           "number": 21,

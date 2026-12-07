@@ -22,3 +22,16 @@ Map `psyche-mind-basics`, format `psych-episode`. Attached with `scripts/attach-
 - 8: Bushman 2002, 600 students; the 2024 review of anger-calming methods (not named).
 - Willis and Todorov 2006; liking gap (Boothby 2018); Lally 2010 figures; Maltz 1960.
 - Stress (25) and Fear (9): general NHS guidance only; the 4-in, 6-out breathing count is a common suggestion, not an NHS prescription; Samaritans 116 123; NHS Talking Therapies self-referral (England).
+
+
+## Written 2026-12-07
+
+| Map item | Title | File | Words (spoken) |
+|---|---|---|---|
+| psyche-mind-basics/14 | Going Along With the Group | 14-going-along-with-the-group.txt | 1094 |
+| psyche-mind-basics/20 | Dopamine Is Not the Pleasure Chemical | 20-dopamine-is-not-the-pleasure-chemical.txt | 974 |
+
+### Facts: check before publishing
+
+- Asch: early 1950s Swarthmore; about three quarters conformed at least once, about a third of answers overall; one ally and written answers cut conformity sharply; brain scanning error-signal finding (Klucharev 2009).
+- Dopamine: Berridge's dopamine-depleted rats still showed liking reactions; extra dopamine raised wanting not liking; monkey dopamine cells firing at cues and most under uncertainty (Schultz, Fiorillo).

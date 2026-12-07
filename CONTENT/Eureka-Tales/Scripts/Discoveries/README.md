@@ -23,3 +23,16 @@ Map `eureka-discoveries`, format `told-story`. Attached with `scripts/attach-scr
 - Franklin: exact date of the kite is unknown; Priestley account. Curie: quantities of ore, notebooks handling rules, one million soldiers estimate.
 - Mary Anning: lightning (1800), Joseph's skull 1811 and the body about 1812, sale price about 23 pounds, Birch sale 1820, plesiosaur December 1823 and Cuvier's doubt, pterosaur 1828, Tray 1833, death 1847, Geological Society women from 1919, statue 2022.
 - Kepler: the eight-day bet, the two-minute model and the eight-minute gap, egg shape, ellipse 1605, Astronomia Nova 1609, third law 1619, mother's trial 1615-1621, death in Regensburg 1630, epitaph wording (paraphrased).
+
+
+## Written 2026-12-07
+
+| Map item | Title | File | Words (spoken) |
+|---|---|---|---|
+| eureka-discoveries/14 | Volta Builds the First Battery | 14-volta-builds-the-first-battery.txt | 1188 |
+| eureka-discoveries/20 | Rutherford Finds the Nucleus | 20-rutherford-finds-the-nucleus.txt | 1149 |
+
+### Facts: check before publishing
+
+- Volta: Galvani's 1791 paper; Volta's tongue test and 1792 change of mind; Galvani's 1794 no-metal experiment; Galvani refused the oath (1797), died December 1798; pile 1799; letter 20 March 1800 to Banks; Nicholson and Carlisle electrolysis 1800; Davy 1807; Napoleon 1801 and count title; volt named 1881 in Paris.
+- Rutherford: Nobel chemistry 1908 and the 'transformations' quip; gold foil about 400 atoms thick; about 1 in 8,000 bounced back; the 15-inch shell quote (1936 lecture); 1911 paper; Geiger-Marsden 1913; Bohr 1913; nitrogen 1917-19; proton named 1920; Marsden to New Zealand.

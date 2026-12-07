@@ -920,6 +920,39 @@ channels:
       with names and dates; the wonder is in what happened, not in the voice
       performing it.
     pronounce:
+      - word: Alessandro
+        sayAs: ah-leh-SAHN-droh
+        ipa: /alesˈsandro/
+      - word: Volta
+        sayAs: VOHL-tah
+        ipa: /ˈvɔlta/
+      - word: Luigi
+        sayAs: loo-EE-jee
+        ipa: /luˈiːdʒi/
+      - word: Galvani
+        sayAs: gahl-VAH-nee
+        ipa: /ɡalˈvaːni/
+      - word: Bologna
+        sayAs: boh-LOHN-yah
+        ipa: /boˈloɲɲa/
+      - word: Pavia
+        sayAs: pah-VEE-ah
+        ipa: /paˈviːa/
+      - word: Giovanni
+        sayAs: joh-VAHN-nee
+        ipa: /dʒoˈvanni/
+      - word: Aldini
+        sayAs: ahl-DEE-nee
+        ipa: /alˈdiːni/
+      - word: Geiger
+        sayAs: GY-ger
+        ipa: /ˈɡaɪ̯ɡɐ/
+      - word: Niels
+        sayAs: NEELS
+        ipa: /niːls/
+      - word: Bohr
+        sayAs: BOR
+        ipa: /boːɐ̯/
       - word: Antikythera
         sayAs: an-tee-KEE-theh-rah
         ipa: /an.diˈci.θi.ra/
@@ -1567,6 +1600,9 @@ channels:
       builds suspense, never dramatises, never softens. Warm in manner, exact in
       substance; the trust comes from precision.
     pronounce:
+      - word: Berthold
+        sayAs: BAIR-tolt
+        ipa: /ˈbɛʁtɔlt/
       # Original-language sounds (2026-10-16), every map script so far.
       - word: Nikolai Anichkov
         sayAs: nee-kah-LAI ah-NEECH-kof
@@ -2279,6 +2315,93 @@ channels:
       after a beat of silence. Tells it from inside the world of the story,
       never amused by the people who told it and never a movie-trailer voice.
     pronounce:
+      - word: Aegean
+        sayAs: ih-JEE-un
+        ipa: /ɪˈdʒiːən/
+      - word: Zeus
+        sayAs: ZOOS
+        ipa: /zeu̯s/
+      - word: Athena
+        sayAs: uh-THEE-nuh
+        ipa: /a.tʰɛː.naː/
+      - word: Poseidon
+        sayAs: puh-SY-dun
+        ipa: /po.sei̯.dɔːn/
+      - word: Hades
+        sayAs: HAY-deez
+        ipa: /ˈhaː.dɛːs/
+      - word: Gaia
+        sayAs: GY-uh
+        ipa: /ˈɡai̯.a/
+      - word: Eros
+        sayAs: EER-os
+        ipa: /ˈe.rɔːs/
+      - word: Tartarus
+        sayAs: TAR-tuh-rus
+        ipa: /ˈtar.ta.ros/
+      - word: Erebus
+        sayAs: ERR-uh-bus
+        ipa: /ˈe.re.bos/
+      - word: Nyx
+        sayAs: NIKS
+        ipa: /nyks/
+      - word: Aether
+        sayAs: EE-ther
+        ipa: /ˈai̯.tʰɛːr/
+      - word: Hemera
+        sayAs: HEM-uh-ruh
+        ipa: /hɛː.ˈme.raː/
+      - word: Ouranos
+        sayAs: OO-ruh-nos
+        ipa: /ˈuː.ra.nos/
+      - word: Pontus
+        sayAs: PON-tus
+        ipa: /ˈpon.tos/
+      - word: Gjallarhorn
+        sayAs: GYAH-lar-horn
+        ipa: /ˈɡjɑlːɑrˌhorn/
+      - word: Hlidskjalf
+        sayAs: HLITH-skyalv
+        ipa: /ˈhliðˌskjɑlv/
+      - word: Bilskirnir
+        sayAs: BIL-skeer-neer
+        ipa: /ˈbilˌskirnir/
+      - word: Breidablik
+        sayAs: BRAY-thah-blik
+        ipa: /ˈbrei̯ðɑˌblik/
+      - word: Gladsheim
+        sayAs: GLAHTHS-haym
+        ipa: /ˈɡlɑðsˌhei̯m/
+      - word: Yggdrasil
+        sayAs: IG-drah-sil
+        ipa: /ˈyɡːˌdrɑsilː/
+      - word: Heimdall
+        sayAs: HAYM-dahl
+        ipa: /ˈhei̯mˌdɑlː/
+      - word: Idavoll
+        sayAs: ITH-ah-vol
+        ipa: /ˈiðɑˌvɔlː/
+      - word: Vingolf
+        sayAs: VING-golf
+        ipa: /ˈviŋˌɡolf/
+      - word: Midgard
+        sayAs: MITH-gard
+        ipa: /ˈmiðˌɡɑrð/
+      - word: Asgard
+        sayAs: AHS-gard
+        ipa: /ˈɑːsˌɡɑrð/
+      - word: Bifrost
+        sayAs: BIV-rost
+        ipa: /ˈbiˌfrɔst/
+      - word: Baldr
+        sayAs: BAHL-dur
+        ipa: /ˈbɑldr/
+      - word: Idun
+        sayAs: EE-thoon
+        ipa: /ˈiðun/
+      - word: Urd
+        sayAs: OORTH
+        ipa: /urð/
       - word: Vetala
         sayAs: vay-TAH-lah
       - word: vetala
@@ -3444,6 +3567,15 @@ channels:
       hard. Kind without pity: the steadiness of the voice is part of what
       helps.
     pronounce:
+      - word: Asch
+        sayAs: ASH
+        ipa: /æʃ/
+      - word: Swarthmore
+        sayAs: SWORTH-mor
+        ipa: /ˈswɔːθmɔːr/
+      - word: Berridge
+        sayAs: BERR-ij
+        ipa: /ˈbɛrɪdʒ/
       # Original-language sounds (2026-10-16), every map script so far.
       - word: Hermann Ebbinghaus
         sayAs: HAIR-mahn EB-bing-hows

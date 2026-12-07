@@ -13,7 +13,12 @@
           "number": 1,
           "title": "Before the Gods: What Existed Before the Universe?",
           "covers": "Chaos, the primordial beings, and the opening of Hesiod's creation account.",
-          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)",
+          "script": {
+            "file": "CONTENT/Mythic-Archives/Scripts/Greek-Mythology/01-before-the-gods-chaos.txt",
+            "title": "Before the Gods: The Great Gap",
+            "description": "Before the gods, before the earth and sky, there was only a gap. How the Greeks said everything began, and the first powers that came out of nothing."
+          }
         },
         {
           "number": 2,

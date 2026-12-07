@@ -167,7 +167,12 @@
           "number": 14,
           "title": "Going Along With the Group",
           "covers": "In the 1950s Solomon Asch asked people to match lines, and many gave an obviously wrong answer because everyone else had. Why we conform.",
-          "source": "Asch's conformity experiments and later replications"
+          "source": "Asch's conformity experiments and later replications",
+          "script": {
+            "file": "CONTENT/Psyche-Session/Scripts/How-Your-Mind-Works/14-going-along-with-the-group.txt",
+            "title": "Going Along With the Group",
+            "description": "In the 1950s people gave an obviously wrong answer to a simple question because everyone else had. Why we go along with the group, and how to hold your ground kindly."
+          }
         },
         {
           "number": 15,
@@ -217,7 +222,12 @@
           "number": 20,
           "title": "Dopamine Is Not the Pleasure Chemical",
           "covers": "What dopamine actually does, why it is about wanting more than liking, and what that means for screens and snacks.",
-          "source": "Berridge's research on wanting and liking and reviews of reward"
+          "source": "Berridge's research on wanting and liking and reviews of reward",
+          "script": {
+            "file": "CONTENT/Psyche-Session/Scripts/How-Your-Mind-Works/20-dopamine-is-not-the-pleasure-chemical.txt",
+            "title": "Dopamine Is Not the Pleasure Chemical",
+            "description": "Dopamine is usually called the pleasure chemical. It isn't. It is the wanting, and that changes how you see your phone, your snacks and your scrolling."
+          }
         },
         {
           "number": 21,

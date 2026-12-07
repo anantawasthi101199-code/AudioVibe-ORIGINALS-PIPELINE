@@ -1,0 +1,57 @@
+## opening
+
+[warmly] Why does everyone keep blaming hormones? For a bad mood, a tired afternoon, a teenager slamming a door, a sleepless night in your fifties. Hormones get blamed for almost everything. So what are they actually, and how much of that blame is fair?
+
+[steady] The good part is that this is one of the best understood areas of the body. The basic science has more than a hundred years of careful experiments behind it, and it is taught the same way in every medical school. Where it gets uncertain is at the edges, and we'll get to those.
+
+## belief
+
+[thoughtful] A lot of people think of hormones as a women's thing. Periods, pregnancy, the menopause, mood swings. Oestrogen and progesterone are the hormones most people can name, and they are mostly talked about when something feels wrong.
+
+[warmly] There is a good reason for that belief. Women's hormones really do rise and fall in a visible monthly rhythm, and in big shifts across a lifetime, and for a long time they were the hormones medicine talked about most. It is also true that when hormones go wrong, people feel it: tiredness, weight changes, mood changes.
+
+[steady] So the belief has two parts. That hormones are mostly about female reproduction. And that when your hormones change, something is going wrong.
+
+## evidence
+
+[curious] The story of hormones starts with a rooster. In 1849, a German scientist called Arnold Berthold removed the testes from young cockerels. They grew up without the red comb and the crowing and the fighting that cockerels have. Then he did something clever. In some of the birds he put the testes back, but somewhere else in the body, in the belly, with no nerves connected to them at all. Those birds grew up as ordinary cockerels. Something in the blood was carrying a message.
+
+[steady] Nobody knew what that something was for another fifty years. In 1902, in London, two physiologists, William Bayliss and Ernest Starling, were working on digestion in dogs. They found that when acid from the stomach reached the small intestine, the pancreas started releasing digestive juice, even after they had cut every nerve between them. The intestine was sending a chemical into the blood, telling the pancreas to get to work. They called it secretin. And in 1905 Starling gave these chemical messengers a name: hormones, from a Greek word meaning to set in motion.
+
+[warmly] After that, the discoveries came fast. In 1921 and 1922, in Toronto, Frederick Banting and Charles Best isolated insulin, the hormone that lets your cells take sugar out of the blood. A fourteen-year-old boy called Leonard Thompson, dying of diabetes, became the first person to be treated with it, and he lived for another thirteen years. Insulin is not a female hormone. Neither is secretin. Neither is adrenaline, or the thyroid hormone, or cortisol.
+
+[thoughtful] By the middle of the twentieth century, researchers had counted dozens of hormones, made by glands all over the body, and by organs most people never think of as glands at all: the stomach, the gut, the kidneys, the heart, even fat. Today scientists talk about more than fifty human hormones. Men and women make almost all of the same ones, in different amounts.
+
+[steady] And the studies of how hormone levels behave over a day found that change is normal. Cortisol, often called the stress hormone, rises sharply in the half hour after you wake up, then falls through the day to its lowest around midnight. Insulin jumps after every meal. Testosterone in men is usually highest in the morning. Growth hormone comes in bursts, mostly in deep sleep. A body whose hormones did not move would be a body in trouble.
+
+## mechanism
+
+[steady] So how does a hormone work? A gland, which is a small organ built to make chemicals, releases a hormone into the blood. The blood carries it everywhere, to every part of you. But only some cells respond. Those cells carry receptors, which are proteins on the cell, or inside it, shaped to fit one particular hormone. When the hormone fits its receptor, the cell changes what it is doing. It might burn more sugar, or store fat, or make more of a protein, or divide.
+
+[thoughtful] Think of a radio station broadcasting to the whole country. Everyone is bathed in the signal, but only the radios tuned to that station play the song. The hormone is the broadcast, and the receptors are the radios.
+
+[curious] Most hormones are controlled by something called negative feedback. When the level of a hormone rises, it switches off the thing that is making it. Like a thermostat: when the room is warm enough, the heating clicks off. That is how the body keeps most hormones inside a safe range, rising and falling around a set point rather than drifting away.
+
+[steady] And there is a control room. At the base of the brain sits the hypothalamus, a part of the brain about the size of an almond, which watches the body's temperature, hunger, stress and much more. Just under it hangs the pituitary gland, the size of a pea. The hypothalamus sends tiny chemical signals down to the pituitary, and the pituitary sends its own hormones out to other glands: the thyroid in your neck, the adrenal glands on your kidneys, the ovaries or testes. Those glands make their hormones, and those hormones flow back up and tell the brain to ease off. A chain of command, with a feedback loop running all the way round it.
+
+## disagreement
+
+[thoughtful] The core of this is not in dispute. The arguments are at the edges, especially about ordinary tiredness and low mood.
+
+[steady] One example is the idea of adrenal fatigue: that long stress wears out the adrenal glands, so they stop making enough cortisol, and that explains feeling exhausted. It is widely sold online, with saliva tests and supplements. The Endocrine Society, the largest professional body of hormone doctors, says adrenal fatigue is not a real medical diagnosis, and that no scientific test has shown it exists. Supporters of the idea point out that many people are genuinely exhausted and are told their blood tests are normal, and they feel brushed aside. Both of those things can be true.
+
+[curious] What would settle it is the same thing that settles most hormone questions: careful measurement, in large groups, against a clear condition. That has been done for real adrenal failure, called Addison's disease, which is serious and measurable. It has not shown a milder version that matches adrenal fatigue.
+
+## honest
+
+[warmly] So, why does everyone blame hormones? Partly because hormones really do run a huge amount of what you feel, in everyone, at every age. They are not a women's thing. They are the body's main way of sending messages over long distances, in men, women and children alike.
+
+[thoughtful] And the other half of the answer is that change is the normal state. Hormones move through every day and every stage of life, and that movement is the system working. A real hormone disorder is something different: a level that stays outside its range, along with symptoms, confirmed by a test. What is still open is how much the smaller, ordinary ups and downs explain the way people feel from day to day. For most of them, nobody can yet say.
+
+[steady] Some changes are worth a doctor's attention. The NHS lists being very thirsty, needing to pee a lot, feeling very tired and losing weight without trying as signs of diabetes that should be checked by a GP, and those are hormone signs too.
+
+## close
+
+[warmly] Remember those cockerels in 1849, with nothing connected to them but the blood. Every one of us is full of those quiet messages, travelling everywhere, read only by the cells that are listening.
+
+[pause] Your hormones are not a mood. They are the post, and it arrives every few minutes, all day long.

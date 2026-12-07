@@ -34,3 +34,14 @@ Map `roothealth-flagship`, format `what-we-know`. Attached with `scripts/attach-
 - 11: Framingham score 1998; QRISK 2007 (more than a million records), QRISK3 2017 (more than seven million) and its added conditions; NICE 10 per cent since 2014 and the 2023 update; NICE's underestimation list; NHS healthy levels (5, 3, 4, HDL 1 and 1.2); JBS3 2014; the 2014 objection to the threshold.
 - 12: Seven Countries 1958 (about 13,000 men); Cochrane 2020 (15 trials, about 56,000 people, 17 per cent, no clear effect on deaths); PREDIMED (about 7,500, about 30 per cent, withdrawn and republished 2018); FDA oat claim 1997; 3 g beta-glucan about 5 per cent; sterols 7 to 10 per cent, NICE does not recommend; 2018 fish oil trials (VITAL and ASCEND, more than 40,000); Ettehad 2016 (more than 600,000, about a fifth per 10 mmHg); smoking risk halves in a year; Astrup's dairy argument; REDUCE-IT and the mineral oil placebo (STRENGTH found nothing); NHS 30 g / 20 g saturated fat, 30 g fibre, 150 minutes.
 - 13: Endo 1973, first statin approved 1987; 4S 1994; WOSCOPS 1995 (about 6,600 men, about 30 per cent); HPS 2002 (more than 20,000); CTT 2010 (about a fifth per 1 mmol/L per year); BMJ 2013 articles and 2014 correction; CTT 2022 blinded analysis (about 1 extra per 100 in year one, more than nine in ten not caused by the statin); SAMSON 2020 (60 people, about 90 per cent); inclisiran NICE 2021; NICE monitoring (2 to 3 months, 40 per cent non-HDL, liver tests at start, 3 months, 12 months); UK pregnancy and breastfeeding advice.
+
+
+## Written 2026-12-07
+
+| Map item | Title | File | Words (spoken) |
+|---|---|---|---|
+| roothealth-flagship/14 | Your Hormones: The Body's Messengers | 14-your-hormones-the-bodys-messengers.txt | 1302 |
+
+### Facts: check before publishing
+
+- Hormones: Berthold 1849 cockerels; Bayliss and Starling 1902 secretin; Starling coins hormone 1905; Banting and Best 1921-22, Leonard Thompson aged 14, lived 13 more years; 'more than fifty' hormones; Endocrine Society statement on adrenal fatigue; NHS diabetes signs.

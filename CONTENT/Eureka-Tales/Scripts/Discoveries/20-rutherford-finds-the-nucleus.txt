@@ -1,0 +1,49 @@
+## opening
+
+[warmly] This is the story of how Ernest Rutherford, a New Zealander working in Manchester, discovered in 1911 that every atom has a tiny, heavy heart at its centre, the nucleus, with almost nothing but empty space around it.
+
+[curious] Before that, scientists thought an atom was a soft ball of positive stuff with even tinier electrons dotted through it. After Rutherford, they knew that almost all of an atom's weight is packed into a speck so small that if the atom were the size of a football stadium, the nucleus would be a marble on the centre spot. You are made of atoms. So you are mostly empty space.
+
+[thoughtful] It came from an experiment nobody expected anything from, handed to a twenty-year-old student to keep him busy. And it was the result that made Rutherford say the most famous sentence of his life.
+
+[warmly] By the end, you'll know what the student saw, why it was so shocking, and how it led to almost everything we now know about the atom.
+
+## before
+
+[steady] There are three people to know. Ernest Rutherford, the son of a flax farmer from New Zealand, big, loud, cheerful and one of the best experimenters who ever lived. Hans Geiger, his German assistant, patient and precise. And Ernest Marsden, a young student from Lancashire, just twenty years old.
+
+[curious] By 1909 Rutherford was already famous. He had worked out that some atoms are unstable and break down by themselves, shooting out particles, which was radioactivity. One kind of particle he called alpha. Alpha particles were heavy and fast, flying out of radioactive metal at thousands of miles a second. For this work Rutherford won the Nobel Prize in 1908. It was the Nobel Prize for chemistry, which amused him, since he was a physicist. He said he had seen many transformations in his life, but none as quick as his own, from physicist to chemist.
+
+[steady] What everyone wanted to know was what an atom looked like inside. The best guess came from J. J. Thomson, Rutherford's old teacher in Cambridge, who had discovered the electron in 1897. Thomson's picture was called the plum pudding. An atom, he said, is a ball of thinly spread positive charge, with the small negative electrons scattered through it like raisins in a pudding. Soft and even, all the way through.
+
+[thoughtful] Rutherford had been firing alpha particles through very thin sheets of metal and noticed that they spread out a little as they passed, like light going through frosted glass. Geiger was measuring how much. And in 1909, Rutherford gave young Marsden a small side project. He said: see whether any alpha particles bounce back off the metal. Nobody thought they would.
+
+## wrong
+
+[steady] The work was done in a dark room in the basement at Manchester. There was a little lump of radioactive material in a lead box, firing a thin beam of alpha particles at a sheet of gold foil. Gold was chosen because it can be beaten thinner than anything else, about four hundred atoms thick. Around it was a small screen coated with a chemical that gave off a tiny flash of light, a scintillation, each time an alpha particle hit it.
+
+[curious] There were no electronic counters. Marsden had to sit in the dark until his eyes adjusted, then stare through a microscope at the screen and count the flashes, one by one, by eye. It was tiring, painstaking work. Most of the flashes were straight ahead, behind the foil, where the particles had gone right through, just as the plum pudding said they should.
+
+[thoughtful] Then Marsden moved the screen round to the front, to the same side as the beam, where nothing should have been at all. And he saw flashes. Not many. About one alpha particle in every eight thousand was coming back. Some had been knocked aside at a steep angle. A few had bounced almost straight back the way they came.
+
+[steady] According to the plum pudding, that was impossible. An alpha particle was heavy and fast, and a plum pudding atom was soft all the way through. There was nothing in it hard enough to turn a particle round. It would be like throwing a cricket ball through a cloud and having it come back and hit you.
+
+[pause] Geiger went upstairs and told Rutherford.
+
+## payoff
+
+[warmly] Rutherford described the moment years later, in a lecture in 1936. He said it was quite the most incredible event that had ever happened to him in his life. It was almost as incredible, he said, as if you fired a fifteen-inch shell at a piece of tissue paper and it came back and hit you.
+
+[steady] He thought about it for more than a year. He did the mathematics himself, slowly, working out what kind of atom could send a particle straight back. And in 1911 he published the answer. The positive charge in an atom, and nearly all of its weight, must be squeezed into a tiny point in the middle. He called it the nucleus. Around it, at a great distance, are the light electrons. Most alpha particles fly through the empty space and never come near the nucleus. But now and then one heads almost straight at it, feels a huge push from that concentrated charge, and is flung back.
+
+[curious] Geiger and Marsden then tested his mathematics with careful counts, at every angle, with different metals. In 1913 they published the results, and they matched his predictions almost perfectly. The plum pudding was finished. The atom had a heart.
+
+[thoughtful] And there was a problem in the new picture that would keep physicists busy for years. Why didn't the electrons, which are pulled towards the positive nucleus, simply spiral in and crash? A young Danish physicist called Niels Bohr came to work with Rutherford in Manchester, and in 1913 he suggested that electrons can only sit at certain fixed distances. That idea grew into quantum physics.
+
+[steady] Rutherford kept going. Between 1917 and 1919 he fired alpha particles at nitrogen and knocked pieces out of its nuclei, the first time anyone had deliberately changed one element into another. In 1920 he named the smallest of those pieces the proton. Geiger went home to Germany and built the counter that bears his name, the one that clicks near radioactive things. And Marsden, the student in the dark basement, moved to New Zealand and spent his life building up its science.
+
+## close
+
+[warmly] It all came from a side job given to a twenty-year-old, to see whether anything would bounce back when nothing should. Something did, about one time in eight thousand, and that was enough.
+
+[thoughtful] Every atom in your hand is built that way: a speck of a centre, holding nearly everything, and around it, a great deal of nothing. It was hiding in a sheet of gold foil in a dark room in Manchester, waiting for someone to move the screen round to the other side.

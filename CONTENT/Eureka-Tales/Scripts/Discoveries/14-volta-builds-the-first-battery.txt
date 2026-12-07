@@ -1,0 +1,49 @@
+## opening
+
+[warmly] This is the story of Alessandro Volta, a professor in the north of Italy, who in 1800 stacked up discs of metal and pieces of wet cardboard, and made the first battery in the world, the first thing ever to give a steady flow of electricity.
+
+[curious] Before him, electricity came in sparks. You could rub glass and make a crackle, or catch a jolt from a jar, and then it was gone. Volta's pile gave a current that kept on coming, and within weeks scientists all over Europe were using it to pull water apart and discover new elements.
+
+[thoughtful] It began with an argument, between two friends and colleagues, about a dead frog. And the strange thing is that the man who built the battery was wrong about how it worked.
+
+[warmly] By the end, you'll know who was right about the frog, how the pile was made, and why there's a little bit of Volta's name on every battery in your house.
+
+## before
+
+[steady] There are two people to know. Luigi Galvani, a doctor and anatomy teacher in Bologna, gentle and religious and very careful. And Alessandro Volta, a physics professor at the University of Pavia, near Milan, confident and charming and a brilliant inventor of electrical instruments.
+
+[curious] In the 1780s, Galvani was studying frogs, which was what anatomists did, because frog legs are simple and easy to work with. In his laboratory there was a machine for making static electricity. One day, while it was sparking across the room, an assistant touched a nerve in a dissected frog's leg with a metal scalpel, and the leg kicked, hard, as if it were alive.
+
+[steady] Galvani spent years on it. He hung frog legs from brass hooks on an iron railing outside, and they twitched when a storm came. Then he found they twitched on a clear day too, whenever the brass hook pressed against the iron. In 1791 he published his explanation. Animals, he said, carry their own electricity inside them, stored in their muscles and nerves. He called it animal electricity. The metals only let it out.
+
+[warmly] It was a thrilling idea. It seemed to explain life itself. And when Volta read Galvani's paper, he was delighted, and he repeated the experiments, and at first he agreed.
+
+## wrong
+
+[thoughtful] But Volta was a physicist, and he kept looking at the metals. The leg only kicked well when two different metals touched it, brass and iron, or copper and zinc. With a single metal, it barely moved. So Volta tried an experiment on himself. He put a coin of one metal on his tongue and a piece of another metal under it, and connected them. He tasted something sour, a sharp metallic tingle. There was no frog at all. There was only him, two metals, and something wet between them.
+
+[steady] By 1792 Volta had changed his mind completely. The electricity, he said, did not come from the frog. It came from the meeting of two different metals. The frog's leg was just a very sensitive detector, like a needle on a dial. Galvani disagreed, politely, and so did his nephew, Giovanni Aldini. Scientists across Europe took sides. Volta's supporters were called voltists, and Galvani's were called galvanists.
+
+[curious] Then Galvani struck back. In 1794 he showed that a frog's leg would kick with no metal involved at all: he simply touched one exposed nerve against the muscle of the other leg. So there really was electricity in living things. Galvani was right about that. But Volta was right too. Two metals in a wet place really did make electricity on their own. Each of them had found half of the truth.
+
+[thoughtful] Galvani did not live to see how it ended. In 1797 his city came under a new government set up by Napoleon's armies, and every professor had to swear an oath of loyalty to it. Galvani refused, because he felt it went against his conscience. He lost his post and his income. He died in December 1798, a poor man.
+
+[pause] And Volta, still determined to prove that the metals were the source, decided to build something that would make the frog unnecessary forever.
+
+## payoff
+
+[steady] He reasoned like this. If one pair of different metals, with something wet between them, made a tiny push of electricity, then many pairs, stacked up, might add their pushes together. So in 1799 he made a pile. A disc of zinc. On top of it, a disc of copper. On top of that, a disc of cardboard soaked in salt water. Then zinc again, copper again, wet cardboard again, over and over, until he had a column about as tall as a jam jar.
+
+[warmly] When he touched a wire to the top and another to the bottom, he felt a shock, and then another, and another. It did not fade away. Put your fingers in salty water at each end and you felt a steady tingle, as long as you held on. This was new. For the first time in history, somebody had made electricity that flowed, like water from a tap, instead of crackling like a spark and vanishing.
+
+[steady] On the 20th of March 1800 Volta wrote a long letter about it to Sir Joseph Banks, the president of the Royal Society in London. Banks showed it to friends before it was printed, and within weeks two Englishmen, William Nicholson and Anthony Carlisle, built their own pile, dipped its wires in water, and watched bubbles rise. The current was splitting water into hydrogen and oxygen. In 1807 Humphry Davy used a huge pile to pull two completely new metals out of melted potash and soda: potassium and sodium. A whole new science of electricity and chemistry had begun.
+
+[thoughtful] In 1801 Napoleon himself watched Volta demonstrate the pile in Paris, and gave him a gold medal, and later made him a count. And yet Volta's explanation of his own invention was wrong. He believed the electricity was made simply by the metals touching. In fact it comes from chemistry: the zinc slowly reacting with the salty water, giving up tiny charged particles that flow through the wire. Volta's battery was a chemical machine, and it ate itself away as it worked. Scientists took decades to prove it.
+
+[warmly] So who won the argument about the frog? Both men did. Galvani had discovered that nerves and muscles run on electricity, which is how your own heart and brain work. Volta had discovered how to make electricity on purpose. And the two of them are both still in our language: we galvanise people into action, and we measure every battery in volts.
+
+## close
+
+[steady] In 1881, long after both men had died, scientists meeting in Paris named the unit of electrical push after Volta: the volt. Look at any battery, in a torch, a watch, a car, and there it is, a number followed by a V.
+
+[warmly] Every one of them is still Volta's pile, metal and something wet, stacked up to push a current through a wire. It started with a frog's leg twitching on an iron railing in Bologna, and two friends who each believed the other had got it wrong.

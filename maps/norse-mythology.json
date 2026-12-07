@@ -87,7 +87,12 @@
           "number": 11,
           "title": "Asgard: The Fortress of the Gods",
           "covers": "The home of the Aesir, their halls, their councils, and the meaning of divine power.",
-          "source": "The Poetic Edda (Henry Adams Bellows translation, 1923) and Snorri Sturluson's Prose Edda (Arthur Gilchrist Brodeur translation, 1916)"
+          "source": "The Poetic Edda (Henry Adams Bellows translation, 1923) and Snorri Sturluson's Prose Edda (Arthur Gilchrist Brodeur translation, 1916)",
+          "script": {
+            "file": "CONTENT/Mythic-Archives/Scripts/Norse-Mythology/11-asgard-fortress-of-the-gods.txt",
+            "title": "Asgard: The Fortress of the Gods",
+            "description": "High above the world of humans, the Norse gods built a shining fortress, a hall of golden seats, and a bridge of fire to reach it. This is Asgard."
+          }
         },
         {
           "number": 12,

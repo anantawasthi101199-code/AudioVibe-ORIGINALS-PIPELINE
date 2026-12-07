@@ -185,7 +185,12 @@
           "number": 14,
           "title": "Your Hormones: The Body's Communication Network",
           "covers": "What are hormones, and how do they control so many different processes? Explain endocrine glands, hormone receptors, signalling, feedback loops and the hypothalamus-pituitary axis. Misconception to correct: Hormones are not exclusively female reproductive chemicals, and every fluctuation is not a disorder.",
-          "source": "Endocrine Society educational resources and established endocrine physiology reviews."
+          "source": "Endocrine Society educational resources and established endocrine physiology reviews.",
+          "script": {
+            "file": "CONTENT/The-Root-Helath/Scripts/RootHealth-Flagship/14-your-hormones-the-bodys-messengers.txt",
+            "title": "Your Hormones: The Body's Messengers",
+            "description": "Hormones are not just a women's thing, and every up and down is not a problem. How your body's chemical messages really work, from the brain to the gut."
+          }
         },
         {
           "number": 15,
