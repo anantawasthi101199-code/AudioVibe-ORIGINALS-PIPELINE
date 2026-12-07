@@ -80,19 +80,34 @@
       "number": 7,
       "title": "The London Beer Flood",
       "covers": "In 1814 a huge vat burst at a London brewery and over a million litres of beer flooded the slum of St Giles, killing eight people.",
-      "source": "Contemporary London newspapers and histories of the Horse Shoe Brewery"
+      "source": "Contemporary London newspapers and histories of the Horse Shoe Brewery",
+      "script": {
+        "file": "CONTENT/Hidden-History/Scripts/History-They-Didn-t-Teach-You/007-the-london-beer-flood.txt",
+        "title": "The London Beer Flood",
+        "description": "In 1814 a giant vat burst at a London brewery and a wave of beer swept through the streets. Eight people died."
+      }
     },
     {
       "number": 8,
       "title": "The Pig War",
       "covers": "In 1859 an American farmer shot a British pig on an island near Canada, and two empires sent warships. The only casualty was the pig.",
-      "source": "US National Park Service history of San Juan Island"
+      "source": "US National Park Service history of San Juan Island",
+      "script": {
+        "file": "CONTENT/Hidden-History/Scripts/History-They-Didn-t-Teach-You/008-the-pig-war.txt",
+        "title": "The Pig War",
+        "description": "In 1859 an American farmer shot a British pig on an island near Canada. Two empires sent warships and soldiers. The only casualty was the pig."
+      }
     },
     {
       "number": 9,
       "title": "The Pope Put on Trial After Death",
       "covers": "In 897 Pope Stephen VI had the body of his predecessor, Formosus, dug up, dressed and put on trial: the Cadaver Synod.",
-      "source": "Liudprand of Cremona and standard histories of the papacy"
+      "source": "Liudprand of Cremona and standard histories of the papacy",
+      "script": {
+        "file": "CONTENT/Hidden-History/Scripts/History-They-Didn-t-Teach-You/009-the-pope-put-on-trial-after-death.txt",
+        "title": "The Pope Put on Trial After Death",
+        "description": "In January 897, a pope who had been dead for nine months was dug up, dressed in his robes and put on trial. He lost."
+      }
     },
     {
       "number": 10,

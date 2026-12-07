@@ -15,3 +15,18 @@
 - Carroll A. Deering: Wormell's age (66), the Barbados threat, Jacobson's account, food in the galley (boarding party), the bottle hoax.
 - Jim Thompson: time he left (about 3 pm), items left on the veranda, Gurkha troops in the search.
 - Fawcett: Dead Horse Camp letter date (29 May 1925) and its wording; 1951 bones; Kalapalo account.
+
+
+## Written 2026-12-07
+
+| Map item | Title | File | Words (spoken) |
+|---|---|---|---|
+| unknown-hour-shorts/7 | The Phaistos Disc | 007-the-phaistos-disc.txt | 346 |
+| unknown-hour-shorts/8 | The Shugborough Inscription | 008-the-shugborough-inscription.txt | 381 |
+| unknown-hour-shorts/9 | The Oak Island Money Pit | 009-the-oak-island-money-pit.txt | 374 |
+
+### Facts: check before publishing
+
+- Phaistos: found 3 July 1908 by Pernier; about 16 cm; about 1700 BC; 241 signs, 45 distinct; stamped; Heraklion museum; forgery claim (Eisenberg 2008) and no thermoluminescence test allowed.
+- Shugborough: carved 1748-1763 for Thomas Anson; Poussin mirror image; D M = Dis Manibus; the Optimae Uxoris reading; Holy Grail claims; Oliver and Sheila Lawn 2004.
+- Oak Island: McGinnis 1795 (accounts written decades later); logs every ten feet; Onslow company and inscribed stone at about 90 ft; flood tunnel claims; FDR 1909; six deaths incl. four in 1965; sinkhole geology.

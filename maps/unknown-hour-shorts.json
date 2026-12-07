@@ -80,19 +80,34 @@
       "number": 7,
       "title": "The Phaistos Disc",
       "covers": "A clay disc found on Crete in 1908 is stamped in a spiral with symbols that appear nowhere else on Earth.",
-      "source": "The Heraklion Archaeological Museum and published studies of the disc"
+      "source": "The Heraklion Archaeological Museum and published studies of the disc",
+      "script": {
+        "file": "CONTENT/Unknown-Hour/Scripts/Still-Unexplained/007-the-phaistos-disc.txt",
+        "title": "The Phaistos Disc",
+        "description": "A clay disc from ancient Crete, stamped in a spiral with forty-five symbols found nowhere else on Earth. More than a century later, nobody can read it."
+      }
     },
     {
       "number": 8,
       "title": "The Shugborough Inscription",
       "covers": "A monument in an English country garden carries ten letters, O U O S V A V V, above D and M, that nobody has convincingly decoded since the 1700s.",
-      "source": "The National Trust's history of Shugborough and published decoding attempts"
+      "source": "The National Trust's history of Shugborough and published decoding attempts",
+      "script": {
+        "file": "CONTENT/Unknown-Hour/Scripts/Still-Unexplained/008-the-shugborough-inscription.txt",
+        "title": "The Shugborough Inscription",
+        "description": "Ten letters carved on a monument in an English garden in the 1700s. Codebreakers, scholars and treasure hunters have tried. Nobody can say what they mean."
+      }
     },
     {
       "number": 9,
       "title": "The Oak Island Money Pit",
       "covers": "Since 1795 people have dug into a pit on a small island in Nova Scotia looking for treasure, and found more questions than gold.",
-      "source": "Histories of the Oak Island excavations and geologists' explanations"
+      "source": "Histories of the Oak Island excavations and geologists' explanations",
+      "script": {
+        "file": "CONTENT/Unknown-Hour/Scripts/Still-Unexplained/009-the-oak-island-money-pit.txt",
+        "title": "The Oak Island Money Pit",
+        "description": "In 1795 a teenager found a dip in the ground under an old oak on a Canadian island. People have been digging there ever since. Six have died."
+      }
     },
     {
       "number": 10,

@@ -8,3 +8,12 @@
 | spellbound-shorts/4 | The Night Nurse | 004-the-night-nurse.txt | 497 |
 | spellbound-shorts/5 | The Wedding Day Loop | 005-the-wedding-day-loop.txt | 477 |
 | spellbound-shorts/6 | The Dragon's Accountant | 006-the-dragons-accountant.txt | 456 |
+
+
+## Written 2026-12-07
+
+| Map item | Title | File | Words (spoken) |
+|---|---|---|---|
+| spellbound-shorts/7 | The Lifeguard Who Never Swims | 007-the-lifeguard-who-never-swims.txt | 424 |
+| spellbound-shorts/8 | The Ghost Who Paid Rent | 008-the-ghost-who-paid-rent.txt | 403 |
+| spellbound-shorts/9 | The Love Potion | 009-the-love-potion.txt | 397 |

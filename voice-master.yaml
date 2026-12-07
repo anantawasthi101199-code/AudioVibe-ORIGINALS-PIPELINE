@@ -1403,6 +1403,24 @@ channels:
       side's case in the same even tone, human cost said with care, and nothing
       dramatised.
     pronounce:
+      - word: Crimean Tatars
+        sayAs: kry-MEE-un TAH-terz
+        ipa: /kraɪˈmiːən ˈtɑːtərz/
+      - word: Tatars
+        sayAs: TAH-terz
+        ipa: /ˈtɑːtərz/
+      - word: Tatar
+        sayAs: TAH-ter
+        ipa: /ˈtɑːtər/
+      - word: Gamal Abdel Nasser
+        sayAs: gah-MAHL AB-del NAH-ser
+        ipa: /ɡaˈmaːl ʕabd anˈnaːsˤɪr/
+      - word: Houthi
+        sayAs: HOO-thee
+        ipa: /ˈħuːθi/
+      - word: Nord Stream
+        sayAs: NORD STREEM
+        ipa: /nɔrt striːm/
       - word: Ben-Gurion
         sayAs: ben-GOOR-yon
         ipa: /ben ɡuʁˈjon/
@@ -3810,6 +3828,15 @@ channels:
       twist land with a pause, never a gasp; no whispering, no shouting, no
       performed accents.
     pronounce:
+      - word: Porthwen
+        sayAs: PORTH-wen
+        ipa: /ˈpɔrθwɛn/
+      - word: Nia
+        sayAs: NEE-uh
+        ipa: /ˈniːa/
+      - word: Reyes
+        sayAs: RAY-ess
+        ipa: /ˈreʝes/
       - word: Ji-ah
         sayAs: JEE-ah
         ipa: /tɕi.a/
@@ -3874,6 +3901,33 @@ channels:
       moment land with a beat before it and speeds up only when the story
       does.
     pronounce:
+      - word: Meux
+        sayAs: MEWZ
+        ipa: /mjuːz/
+      - word: Bamfield
+        sayAs: BAM-feeld
+        ipa: /ˈbæmfiːld/
+      - word: Cutlar
+        sayAs: CUT-ler
+        ipa: /ˈkʌtlər/
+      - word: Formosus
+        sayAs: for-MOH-sus
+        ipa: /forˈmoːsus/
+      - word: Lateran
+        sayAs: LAT-er-un
+        ipa: /ˈlætərən/
+      - word: Cadaver Synod
+        sayAs: kuh-DAV-er SIN-ud
+        ipa: /kəˈdævər ˈsɪnəd/
+      - word: Tiber
+        sayAs: TY-ber
+        ipa: /ˈtaɪbər/
+      - word: Liudprand of Cremona
+        sayAs: LYOOD-prahnd of kreh-MOH-nah
+        ipa: /ˈljuːdprand ɔv kreˈmoːna/
+      - word: Sergius
+        sayAs: SER-jee-us
+        ipa: /ˈsɜːrdʒiəs/
       - word: Zheng He
         sayAs: jung HUH
         ipa: /ʈʂəŋ xɤ/
@@ -4278,6 +4332,48 @@ channels:
       performs it. Clear on dates and names, a short pause before the detail
       that does not fit, and the same level all the way through.
     pronounce:
+      - word: O U O S V A V V
+        sayAs: oh, you, oh, ess, vee, ay, vee, vee
+        ipa: /oʊ juː oʊ ɛs viː eɪ viː viː/
+      - word: Phaistos
+        sayAs: FY-stoss
+        ipa: /faɪˈstɔs/
+      - word: Luigi Pernier
+        sayAs: loo-EE-jee pair-NYAY
+        ipa: /luˈiːdʒi perˈnjɛr/
+      - word: Minoans
+        sayAs: mih-NOH-unz
+        ipa: /mɪˈnoʊənz/
+      - word: Heraklion
+        sayAs: heh-RAK-lee-on
+        ipa: /iˈrakli.on/
+      - word: Shugborough
+        sayAs: SHUG-bruh
+        ipa: /ˈʃʌɡbrə/
+      - word: Anson
+        sayAs: AN-sun
+        ipa: /ˈænsən/
+      - word: Nicolas Poussin
+        sayAs: nee-koh-LAH poo-SAN
+        ipa: /nikɔla pusɛ̃/
+      - word: Et in Arcadia ego
+        sayAs: et in ar-KAY-dee-uh EG-oh
+        ipa: /ɛt ɪn arˈkaːdi.a ˈɛɡoː/
+      - word: Dis Manibus
+        sayAs: DEES MAH-nih-bus
+        ipa: /diːs ˈmanɪbʊs/
+      - word: Optimae Uxoris Optimae Sororis Viduus Amantissimus Vovit Virtutibus
+        sayAs: OP-tih-my ook-SOR-is OP-tih-my so-ROR-is VID-oo-us ah-man-TISS-ih-mus WOH-wit veer-TOO-tih-bus
+        ipa: /ˈoptɪmae̯ ʊkˈsoːrɪs ˈoptɪmae̯ sɔˈroːrɪs ˈwɪdʊʊs amanˈtɪssɪmʊs ˈwoːwɪt wɪrˈtuːtɪbʊs/
+      - word: McGinnis
+        sayAs: muh-GIN-iss
+        ipa: /məˈɡɪnɪs/
+      - word: Mahone
+        sayAs: muh-HOHN
+        ipa: /məˈhoʊn/
+      - word: Nova Scotia
+        sayAs: NOH-vuh SKOH-shuh
+        ipa: /ˌnoʊvə ˈskoʊʃə/
       - word: Eilean Mor
         sayAs: AY-lan MOR
         ipa: /ˈelan ˈmoːɾ/

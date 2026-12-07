@@ -80,19 +80,34 @@
       "number": 7,
       "title": "The Lifeguard Who Never Swims",
       "covers": "The beach town mocks lifeguard Nia for never once going in the water. PLANT: she flinches whenever it rains. TWIST: the moment seawater touches her, her mermaid tail returns for everyone to see; when a child is swept out, she dives anyway, and the town that laughed at her cheers.",
-      "source": "Original fiction"
+      "source": "Original fiction",
+      "script": {
+        "file": "CONTENT/Spellbound/Scripts/Three-Minute-Spells/007-the-lifeguard-who-never-swims.txt",
+        "title": "The Lifeguard Who Never Swims",
+        "description": "The whole beach town laughs at the lifeguard who never goes in the sea. Then a child is swept out, and Nia dives."
+      }
     },
     {
       "number": 8,
       "title": "The Ghost Who Paid Rent",
       "covers": "A broke student rents the cheapest flat in the city because it is haunted, and the ghost leaves her rent money on the table each month. PLANT: the ghost always knows the lunch menu of the hospital across the road. TWIST: he is not dead; he is in a coma in that hospital, and she walks across the road and talks him awake.",
-      "source": "Original fiction"
+      "source": "Original fiction",
+      "script": {
+        "file": "CONTENT/Spellbound/Scripts/Three-Minute-Spells/008-the-ghost-who-paid-rent.txt",
+        "title": "The Ghost Who Paid Rent",
+        "description": "The flat was cheap because it was haunted. The ghost left rent money on the table every month. Then Jess worked out where he really was."
+      }
     },
     {
       "number": 9,
       "title": "The Love Potion",
       "covers": "A shy man buys a love potion from a witch's market stall, drinks it, and finally speaks to the woman at the bookshop. It works. PLANT: the potion 'tastes of nothing at all'. TWIST: it was water; the witch has never sold a real potion in her life, and she is the bookshop woman's grandmother.",
-      "source": "Original fiction"
+      "source": "Original fiction",
+      "script": {
+        "file": "CONTENT/Spellbound/Scripts/Three-Minute-Spells/009-the-love-potion.txt",
+        "title": "The Love Potion",
+        "description": "For two years, Leo was too shy to speak to the woman at the bookshop. Then he bought a love potion from a market stall, and it worked."
+      }
     },
     {
       "number": 10,

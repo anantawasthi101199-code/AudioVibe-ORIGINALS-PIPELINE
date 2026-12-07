@@ -15,3 +15,18 @@
 - Saragarhi: tribal force estimate (10,000), tribal losses (180-200), surrender terms offered, Gurmukh Singh's last signal, memorial gurdwaras.
 - Onoda: sent December 1944, comrades' fates (1950, 1954, 1972), about thirty islanders killed, Suzuki February 1974, Taniguchi 9 March 1974.
 - Molasses: tank size and volume, Jell, time (about 12:40), wave height and speed, 1925 settlement figure, the engineering law.
+
+
+## Written 2026-12-07
+
+| Map item | Title | File | Words (spoken) |
+|---|---|---|---|
+| hidden-history-shorts/7 | The London Beer Flood | 007-the-london-beer-flood.txt | 394 |
+| hidden-history-shorts/8 | The Pig War | 008-the-pig-war.txt | 376 |
+| hidden-history-shorts/9 | The Pope Put on Trial After Death | 009-the-pope-put-on-trial-after-death.txt | 378 |
+
+### Facts: check before publishing
+
+- Beer flood: 17 Oct 1814, Meux's Horse Shoe Brewery; George Crick and the slipped hoop; about 1.47 million litres; eight dead incl. four at the wake, Eleanor Cooper 14, Hannah Bamfield 4; inquest 'act of God'; excise refund; brewery closed 1921; Dominion Theatre opened 1929.
+- Pig War: 15 June 1859, Lyman Cutlar, Griffin, 10 vs 100 dollars; Pickett and 64 soldiers; 461 Americans and 14 cannon vs 5 warships, 70 guns, 2,140 men; Baynes' quote; joint occupation 12 years; Wilhelm I arbitration 1872; British flag raised daily at English Camp.
+- Cadaver Synod: January 897; Formosus pope 891-896; Stephen VI; St John Lateran; charges; three fingers and the Tiber; Stephen strangled 897; Theodore II reburial; Sergius III; Liudprand; later ban on trying the dead.

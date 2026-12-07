@@ -80,19 +80,34 @@
       "number": 7,
       "title": "Why Crimea Matters So Much",
       "covers": "A peninsula with a warm-water naval base at Sevastopol, transferred inside the USSR in 1954 and annexed by Russia in 2014.",
-      "source": "Standard histories and UN General Assembly Resolution 68/262"
+      "source": "Standard histories and UN General Assembly Resolution 68/262",
+      "script": {
+        "file": "CONTENT/Global-Thread/Scripts/Geopolitics-in-Three-Minutes/007-why-crimea-matters-so-much.txt",
+        "title": "Why Crimea Matters So Much",
+        "description": "A diamond of land in the Black Sea, with a harbour that never freezes. Russia, Ukraine and the Ottomans have all fought for it. Here is why."
+      }
     },
     {
       "number": 8,
       "title": "The Suez Canal and the World's Shopping",
       "covers": "About an eighth of world trade passes through one Egyptian canal, and a single stuck ship in 2021 showed why.",
-      "source": "Suez Canal Authority figures and reporting on the Ever Given"
+      "source": "Suez Canal Authority figures and reporting on the Ever Given",
+      "script": {
+        "file": "CONTENT/Global-Thread/Scripts/Geopolitics-in-Three-Minutes/008-the-suez-canal-and-the-worlds-shopping.txt",
+        "title": "The Suez Canal and the World's Shopping",
+        "description": "In March 2021 one ship got stuck sideways in a desert canal, and about four hundred others queued behind it. The world found out how much goes through Suez."
+      }
     },
     {
       "number": 9,
       "title": "Nord Stream: Gas, Pipes and Power",
       "covers": "How Europe came to depend on Russian gas, and what happened to the Nord Stream pipelines in September 2022.",
-      "source": "European energy data and reporting on the pipeline investigations"
+      "source": "European energy data and reporting on the pipeline investigations",
+      "script": {
+        "file": "CONTENT/Global-Thread/Scripts/Geopolitics-in-Three-Minutes/009-nord-stream-gas-pipes-and-power.txt",
+        "title": "Nord Stream: Gas, Pipes and Power",
+        "description": "Two pipelines under the Baltic carried Russian gas straight to Germany. In September 2022, explosions tore them apart. Here is how Europe got there."
+      }
     },
     {
       "number": 10,
