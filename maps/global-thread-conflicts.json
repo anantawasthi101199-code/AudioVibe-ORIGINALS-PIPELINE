@@ -25,7 +25,12 @@
           "number": 2,
           "title": "1948: Independence and Nakba",
           "covers": "The UN partition plan of 1947, the war that followed, Israel's declaration of independence in May 1948 and the war with neighbouring Arab states, and the flight and expulsion of about 700,000 Palestinians, which Palestinians call the Nakba, the catastrophe. How each side remembers the same year.",
-          "source": "UN Resolution 181, Benny Morris's 1948, Rashid Khalidi's The Hundred Years' War on Palestine, and UNRWA records"
+          "source": "UN Resolution 181, Benny Morris's 1948, Rashid Khalidi's The Hundred Years' War on Palestine, and UNRWA records",
+          "script": {
+            "file": "CONTENT/Global-Thread/Scripts/The-World-Explained/02-1948-independence-and-nakba.txt",
+            "title": "1948: Independence and Nakba",
+            "description": "One year, two memories. In 1948 Israel was born and about 700,000 Palestinians lost their homes. How each side remembers the same war."
+          }
         },
         {
           "number": 3,
@@ -75,7 +80,12 @@
           "number": 8,
           "title": "1991: A New Country and the Nuclear Deal",
           "covers": "The collapse of the Soviet Union, Ukraine's independence vote of December 1991, the Black Sea Fleet and Crimea, and the Budapest Memorandum of 1994, when Ukraine gave up the world's third-largest nuclear arsenal in exchange for security assurances.",
-          "source": "The Budapest Memorandum text, Plokhy's The Last Empire, and contemporary reporting"
+          "source": "The Budapest Memorandum text, Plokhy's The Last Empire, and contemporary reporting",
+          "script": {
+            "file": "CONTENT/Global-Thread/Scripts/The-World-Explained/08-1991-a-new-country-and-the-nuclear-deal.txt",
+            "title": "1991: A New Country, A Nuclear Deal",
+            "description": "In 1991 Ukraine became independent with the third-largest nuclear arsenal on Earth. In 1994 it gave it all up, for a promise."
+          }
         },
         {
           "number": 9,

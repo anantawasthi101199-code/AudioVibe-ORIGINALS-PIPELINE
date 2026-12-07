@@ -37,7 +37,12 @@
           "number": 3,
           "title": "Full Moon",
           "covers": "WHAT HAPPENS: In the night Mira hears a child crying in the courtyard: Rowan's small son Pip, who has wandered out of bed. She unlocks the door to bring him in, and comes face to face with a huge black wolf: Kael, lost to the curse. Instead of running, she puts herself between the wolf and the boy and speaks to him gently. The wolf lies down at her feet; for the first time in a hundred years, the curse loosens its grip on a Blackthorn king. REVERSAL: Rowan, arriving with a silver spear, sees his king calm and his son safe. PLANT P4: Lucian watches from a balcony, turning a ring with a black stone on his finger, and he is not smiling. SATISFACTION: at breakfast Rowan bows to Mira in front of the whole pack. ENDS ON: a carriage arrives at the castle gates. Celeste steps out, 'invited as a guest by Lord Lucian', and she is wearing Mira's late mother's silver necklace. CHARACTER: Mira's first choice to act instead of wait: she unlocks the door Kael told her to keep shut, because a child is crying. After, Rowan rolls up his sleeve and shows her the old scar the wolf gave him ten years ago (P6): why Kael hid from Thornfield, and why he said 'not for me'. MID-HOOK: Pip says 'the lady's flowers glow at night'; nobody listens.",
-          "source": "Original fiction: the season plan in this map"
+          "source": "Original fiction: the season plan in this map",
+          "script": {
+            "file": "CONTENT/Spellbound/Scripts/Spellbound-Serials/03-full-moon.txt",
+            "title": "Full Moon",
+            "description": "Kael told her to lock the door, whatever she heard. Then a child started crying in the courtyard, and Mira had to choose."
+          }
         },
         {
           "number": 4,
@@ -117,7 +122,12 @@
           "number": 13,
           "title": "The Mayor's Smile",
           "covers": "WHAT HAPPENS: Graves leaves with a cinnamon bun and a suspicious look. At the town's autumn fair, the handsome new mayor, Dex Calloway, flirts with Zoe and offers to buy the bakery at three times its value. Ryan is very jealous and very bad at hiding it. PLANT P4: the mayor praises Zoe's pie extravagantly but never takes a bite, and never touches his drink. SATISFACTION: in the fair's pie contest Zoe beats the rival baker again, and the crowd cheers her. ENDS ON: in the evening light, Ryan notices the mayor's shadow moves a second after he does. 'He isn't human either,' he tells Zoe. 'He's a hunter. And he's here for me.' CHARACTER: Zoe enjoys being flattered for the first time in years, and the listener knows exactly who is flattering her. Orion's jealousy is the first thing he has wanted for himself. PLANT P7: at dusk Zoe passes the cemetery and sees Agent Graves alone at Gran's grave, laying down white flowers.",
-          "source": "Original fiction: the season plan in this map"
+          "source": "Original fiction: the season plan in this map",
+          "script": {
+            "file": "CONTENT/Spellbound/Scripts/Spellbound-Serials/13-the-mayors-smile.txt",
+            "title": "The Mayor's Smile",
+            "description": "A government agent at the counter. A handsome new mayor with an offer too good to be true. And a pie he never seems to eat."
+          }
         },
         {
           "number": 14,

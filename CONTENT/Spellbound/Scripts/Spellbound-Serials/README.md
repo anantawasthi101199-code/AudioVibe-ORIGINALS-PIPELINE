@@ -6,3 +6,11 @@
 | spellbound-serials/11 | The Man Who Fell on My Roof | 11-the-man-who-fell-on-my-roof.txt | 1007 |
 | spellbound-serials/2 | One Year, One Contract | 02-one-year-one-contract.txt | 1292 |
 | spellbound-serials/12 | Thirty Days | 12-thirty-days.txt | 1274 |
+
+
+## Written 2026-12-07
+
+| Map item | Title | File | Words (spoken) |
+|---|---|---|---|
+| spellbound-serials/3 | Full Moon | 03-full-moon.txt | 1266 |
+| spellbound-serials/13 | The Mayor's Smile | 13-the-mayors-smile.txt | 1084 |

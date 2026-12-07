@@ -37,7 +37,12 @@
           "number": 3,
           "title": "The Flannan Isles Lighthouse Keepers",
           "covers": "In December 1900 a relief boat reached the lighthouse on Eilean Mor, in the Outer Hebrides of Scotland, and found the three keepers, James Ducat, Thomas Marshall and Donald MacArthur, gone, with a set of oilskins still on its hook. What the Northern Lighthouse Board's superintendent found, the later invented logbook entries, and the theory of a giant wave.",
-          "source": "Superintendent Robert Muirhead's official report (Northern Lighthouse Board) and Keith McCloskey's The Lighthouse"
+          "source": "Superintendent Robert Muirhead's official report (Northern Lighthouse Board) and Keith McCloskey's The Lighthouse",
+          "script": {
+            "file": "CONTENT/Unknown-Hour/Scripts/Unknown-Hour-Cases/03-the-flannan-isles-lighthouse-keepers.txt",
+            "title": "The Flannan Isles Keepers",
+            "description": "In December 1900 a relief boat reached a lighthouse in the far Atlantic and found the three keepers gone. One set of oilskins was still on its hook."
+          }
         },
         {
           "number": 4,
@@ -75,7 +80,12 @@
           "number": 7,
           "title": "The Dancing Plague of 1518",
           "covers": "In July 1518 a woman began to dance in a street in Strasbourg and could not stop; within weeks dozens, perhaps hundreds, were dancing, and the city council hired musicians to keep them dancing. What the city records show, and the theories: ergot poisoning from mouldy rye, or mass psychogenic illness in a starving, frightened city.",
-          "source": "Strasbourg city records and John Waller's A Time to Dance, a Time to Die"
+          "source": "Strasbourg city records and John Waller's A Time to Dance, a Time to Die",
+          "script": {
+            "file": "CONTENT/Unknown-Hour/Scripts/Unknown-Hour-Cases/07-the-dancing-plague-of-1518.txt",
+            "title": "The Dancing Plague of 1518",
+            "description": "In July 1518, a woman in Strasbourg began to dance in the street and could not stop. Within weeks, dozens had joined her. And the city hired musicians to keep them going."
+          }
         },
         {
           "number": 8,

@@ -13,3 +13,16 @@
 - Ibn Battuta: 55,000 dinars debt, 2,000 plus dead a day in Damascus, dates of Kilwa and Quanzhou are approximate; Rihla dates are debated.
 - Ashoka: dates (coronation about 269, Kalinga about 261, death about 232 BCE), Rock Edict XIII figures, XIII absent at Dhauli and Jaugada, the kitchen line (Rock Edict I), three-day reprieve (Pillar Edict IV), Maski 1915, Prinsep 1837.
 - Constantinople: Sphrantzes' count (about 4,900 Greeks and 2,000 foreigners), Ottoman army estimate, 60 oxen, ships dragged on 22 April (about 70), eclipse 22 May, Giustiniani's wound and death on Chios, Doukas on the Kerkoporta, patriarch appointed 1454.
+
+
+## Written 2026-12-07
+
+| Map item | Title | File | Words (spoken) |
+|---|---|---|---|
+| hidden-history-series/7 | Zheng He and the Treasure Fleet | 07-zheng-he-and-the-treasure-fleet.txt | 1206 |
+| hidden-history-series/3 | Tenochtitlan: The Fall of the Aztec Capital | 03-tenochtitlan-fall-of-the-aztec-capital.txt | 1159 |
+
+### Facts: check before publishing
+
+- Zheng He: 1405 fleet about 255 ships and 27,000 men (Dreyer); born about 1371 as Ma He; captured about 1381; 1402 coup; treasure ship size dispute; Chen Zuyi 1407; Alakeshvara 1411; giraffes 1414 (Bengal) and 1415 (Malindi); Changle inscription 1431; died 1433; Liu Daxia story; Galle stele 1409, found 1911, in Colombo museum.
+- Tenochtitlan: population about 200,000; Cortes about 500 men; meeting 8 Nov 1519 and the green-feather canopy; Restall on the surrender speech; Toxcatl massacre May 1520; Moctezuma's death disputed; Night of Sorrows 30 June 1520; smallpox and Cuitlahuac's 80 days; 13 brigantines; fall 13 Aug 1521; Cuauhtemoc hanged 1525; Annals of Tlatelolco line; Coyolxauhqui stone found 1978.

@@ -1376,6 +1376,45 @@ channels:
       side's case in the same even tone, human cost said with care, and nothing
       dramatised.
     pronounce:
+      - word: Ben-Gurion
+        sayAs: ben-GOOR-yon
+        ipa: /ben ɡuʁˈjon/
+      - word: Nakba
+        sayAs: NAHK-bah
+        ipa: /ˈnakba/
+      - word: Deir Yassin
+        sayAs: dayr yah-SEEN
+        ipa: /deːr jaˈsiːn/
+      - word: Irgun
+        sayAs: eer-GOON
+        ipa: /iʁˈɡun/
+      - word: Lehi
+        sayAs: LEH-hee
+        ipa: /ˈleχi/
+      - word: Hadassah
+        sayAs: hah-DAH-sah
+        ipa: /hadaˈsa/
+      - word: Lydda
+        sayAs: LID-uh
+        ipa: /ˈlɪdə/
+      - word: Ramle
+        sayAs: RAHM-leh
+        ipa: /ˈramla/
+      - word: Khalidi
+        sayAs: khah-LEE-dee
+        ipa: /xaːˈliːdiː/
+      - word: UNRWA
+        sayAs: UN-ruh
+        ipa: /ˈʌnrə/
+      - word: Sevastopol
+        sayAs: seh-vah-STOH-pol
+        ipa: /sʲɪvɐˈstopəlʲ/
+      - word: Pervomaisk
+        sayAs: per-voh-MAYSK
+        ipa: /pervoˈmajsʲk/
+      - word: Gorbachev
+        sayAs: gor-bah-CHOFF
+        ipa: /ɡərbɐˈtɕɵf/
       - word: Eretz Israel
         sayAs: EH-rets yis-rah-EL
         ipa: /ˈʔeʁets jisʁaˈʔel/
@@ -3690,6 +3729,9 @@ channels:
       twist land with a pause, never a gasp; no whispering, no shouting, no
       performed accents.
     pronounce:
+      - word: Ji-ah
+        sayAs: JEE-ah
+        ipa: /tɕi.a/
       - word: Kael
         sayAs: KAYL
         ipa: /keɪl/
@@ -3751,6 +3793,105 @@ channels:
       moment land with a beat before it and speeds up only when the story
       does.
     pronounce:
+      - word: Zheng He
+        sayAs: jung HUH
+        ipa: /ʈʂəŋ xɤ/
+      - word: Ma He
+        sayAs: mah HUH
+        ipa: /ma xɤ/
+      - word: Ma Huan
+        sayAs: mah HWAHN
+        ipa: /ma xwan/
+      - word: Zhu Di
+        sayAs: joo DEE
+        ipa: /ʈʂu ti/
+      - word: Yongle
+        sayAs: yong-LUH
+        ipa: /jʊŋ lɤ/
+      - word: Yunnan
+        sayAs: yoon-NAHN
+        ipa: /yn nan/
+      - word: Nanjing
+        sayAs: nahn-JING
+        ipa: /nan tɕiŋ/
+      - word: Yangtze
+        sayAs: YANG-tsee
+        ipa: /jaŋ tsɨ/
+      - word: Chen Zuyi
+        sayAs: chun dzoo-YEE
+        ipa: /ʈʂʰən tsu i/
+      - word: Liu Daxia
+        sayAs: lyoh dah-SHYAH
+        ipa: /ljoʊ ta ɕja/
+      - word: Changle
+        sayAs: chahng-LUH
+        ipa: /ʈʂʰaŋ lɤ/
+      - word: qilin
+        sayAs: chee-LIN
+        ipa: /tɕʰi lin/
+      - word: Malacca
+        sayAs: muh-LAK-uh
+        ipa: /məˈlækə/
+      - word: Alakeshvara
+        sayAs: ah-lah-KAYSH-vah-rah
+        ipa: /alakeːʃʋara/
+      - word: Hormuz
+        sayAs: hor-MOOZ
+        ipa: /hor.muz/
+      - word: Mogadishu
+        sayAs: moh-gah-DEE-shoo
+        ipa: /mɔɡadiʃu/
+      - word: Malindi
+        sayAs: mah-LIN-dee
+        ipa: /maˈlindi/
+      - word: Galle
+        sayAs: GAHL
+        ipa: /ɡaːlːə/
+      - word: Tenochtitlan
+        sayAs: teh-nohch-TEET-lahn
+        ipa: /tenot͡ʃˈtit͡ɬan/
+      - word: Mexica
+        sayAs: meh-SHEE-kah
+        ipa: /meˈʃiʔka/
+      - word: Hernan Cortes
+        sayAs: er-NAHN kor-TEZ
+        ipa: /erˈnan korˈtes/
+      - word: Moctezuma
+        sayAs: mok-teh-SOO-mah
+        ipa: /moktesuma/
+      - word: Malintzin
+        sayAs: mah-LEEN-tseen
+        ipa: /maˈlint͡sin/
+      - word: Templo Mayor
+        sayAs: TEM-ploh mah-YOR
+        ipa: /ˈtemplo maˈʝoɾ/
+      - word: Dona Marina
+        sayAs: DOHN-yah mah-REE-nah
+        ipa: /ˈdoɲa maˈɾina/
+      - word: Nahuatl
+        sayAs: NAH-wahtl
+        ipa: /ˈnaːwat͡ɬ/
+      - word: Tlaxcalans
+        sayAs: tlahs-KAH-lunz
+        ipa: /t͡ɬaʃˈkaːlənz/
+      - word: Tlaxcala
+        sayAs: tlahs-KAH-lah
+        ipa: /t͡ɬaʃˈkaːla/
+      - word: Pedro de Alvarado
+        sayAs: PEH-droh deh ahl-vah-RAH-doh
+        ipa: /ˈpeðɾo ðe alβaˈɾaðo/
+      - word: Toxcatl
+        sayAs: TOSH-kahtl
+        ipa: /ˈtoʃkat͡ɬ/
+      - word: Cuitlahuac
+        sayAs: kweet-LAH-wahk
+        ipa: /kʷit͡ɬaːwak/
+      - word: Cuauhtemoc
+        sayAs: kwow-TEH-mok
+        ipa: /kʷaːwˈteːmok/
+      - word: Tlatelolco
+        sayAs: tlah-teh-LOHL-koh
+        ipa: /t͡ɬateˈlolko/
       - word: Romulus Augustulus
         sayAs: ROM-yoo-lus aw-GUS-tyoo-lus
         ipa: /ˈrɒmjʊləs ɔːˈɡʌstjʊləs/
@@ -4056,6 +4197,36 @@ channels:
       performs it. Clear on dates and names, a short pause before the detail
       that does not fit, and the same level all the way through.
     pronounce:
+      - word: Eilean Mor
+        sayAs: AY-lan MOR
+        ipa: /ˈelan ˈmoːɾ/
+      - word: Flannan
+        sayAs: FLAN-un
+        ipa: /ˈflanən/
+      - word: Ducat
+        sayAs: DUCK-it
+        ipa: /ˈdʌkət/
+      - word: Archtor
+        sayAs: ARK-tor
+        ipa: /ˈɑːrktɔːr/
+      - word: Hesperus
+        sayAs: HES-per-us
+        ipa: /ˈhɛspərəs/
+      - word: Strasbourg
+        sayAs: STRAHS-boorg
+        ipa: /stʁazbuʁ/
+      - word: Troffea
+        sayAs: TROF-ee-ah
+        ipa: /ˈtrɔfea/
+      - word: Paracelsus
+        sayAs: pah-rah-SEL-sus
+        ipa: /paraˈtsɛlzʊs/
+      - word: Vitus
+        sayAs: VY-tus
+        ipa: /ˈviːtʊs/
+      - word: Saverne
+        sayAs: sah-VAIRN
+        ipa: /savɛʁn/
       - word: CROATOAN
         sayAs: kroh-uh-TOH-an
         ipa: /ˌkroʊəˈtoʊən/

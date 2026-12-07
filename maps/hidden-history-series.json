@@ -37,7 +37,12 @@
           "number": 3,
           "title": "Tenochtitlan: The Fall of the Aztec Capital",
           "covers": "From 1519 to 1521: Hernan Cortes, the Mexica emperor Moctezuma II, the allies who turned on the Mexica, smallpox, and the siege of the island city of Tenochtitlan. Told using both the Spanish accounts and the Mexica accounts recorded in the Florentine Codex, saying where they differ.",
-          "source": "Bernal Diaz del Castillo, the Florentine Codex (Book 12), Matthew Restall's When Montezuma Met Cortes"
+          "source": "Bernal Diaz del Castillo, the Florentine Codex (Book 12), Matthew Restall's When Montezuma Met Cortes",
+          "script": {
+            "file": "CONTENT/Hidden-History/Scripts/Hidden-History/03-tenochtitlan-fall-of-the-aztec-capital.txt",
+            "title": "Tenochtitlan: The Fall of the Aztec Capital",
+            "description": "A floating city of two hundred thousand people, a few hundred Spaniards and thousands of furious allies, and a disease nobody had seen before. How Tenochtitlan fell."
+          }
         },
         {
           "number": 4,
@@ -75,7 +80,12 @@
           "number": 7,
           "title": "Zheng He and the Treasure Fleet",
           "covers": "Between 1405 and 1433 the Ming admiral Zheng He led seven voyages of enormous ships across the Indian Ocean to India, Arabia and East Africa, then China stopped, burned the records and turned inward. Why the fleets sailed and why they ended.",
-          "source": "Edward Dreyer's Zheng He: China and the Oceans in the Early Ming Dynasty, and Ma Huan's account"
+          "source": "Edward Dreyer's Zheng He: China and the Oceans in the Early Ming Dynasty, and Ma Huan's account",
+          "script": {
+            "file": "CONTENT/Hidden-History/Scripts/Hidden-History/07-zheng-he-and-the-treasure-fleet.txt",
+            "title": "Zheng He and the Treasure Fleet",
+            "description": "A hundred years before Columbus, a Chinese admiral led hundreds of giant ships to Arabia and Africa. Then China burned the fleet's memory and turned away from the sea."
+          }
         },
         {
           "number": 8,
