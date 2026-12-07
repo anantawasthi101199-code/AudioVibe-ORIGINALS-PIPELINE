@@ -116,13 +116,23 @@
       "number": 10,
       "title": "The Stanford Prison Experiment Retold",
       "covers": "What really happened in the 1971 study that seemed to show anyone can become cruel, and why its story fell apart.",
-      "source": "Peer-reviewed psychology research, NHS guidance where relevant, and reputable psychology writing"
+      "source": "Peer-reviewed psychology research, NHS guidance where relevant, and reputable psychology writing",
+      "script": {
+        "file": "CONTENT/Psyche-Session/Scripts/Shorts/010-the-stanford-prison-experiment-retold.txt",
+        "title": "The Stanford Prison Experiment Retold",
+        "description": "In 1971, students playing prison guards turned cruel within days. For decades it was the proof that anyone can. Then the recordings came out."
+      }
     },
     {
       "number": 11,
       "title": "Confirmation Bias: Seeing What You Expect",
       "covers": "Why we notice evidence that agrees with us and skip what does not, and a simple way to catch yourself doing it.",
-      "source": "Peer-reviewed psychology research, NHS guidance where relevant, and reputable psychology writing"
+      "source": "Peer-reviewed psychology research, NHS guidance where relevant, and reputable psychology writing",
+      "script": {
+        "file": "CONTENT/Psyche-Session/Scripts/Shorts/011-confirmation-bias-seeing-what-you-expect.txt",
+        "title": "Confirmation Bias: Seeing What You Expect",
+        "description": "You think the new colleague is rude, and suddenly every email proves it. Why your brain hunts for evidence that you're right."
+      }
     },
     {
       "number": 12,

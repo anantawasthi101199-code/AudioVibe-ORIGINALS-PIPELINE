@@ -38,3 +38,18 @@ Map `crime-files-shorts`, format `case-short`. Attached with `scripts/attach-scr
 - Sinatra Jr: room 417, ransom $240,000, release 10 December in Bel Air, 1964 trial and the hoax defence, sentences reduced, death 2016 before a show.
 - Rillington Place: hanging 9 March 1950, 40-minute verdict, 1953 discovery, Brabin inquiry and pardon 1966, reburial cemetery (Leytonstone, east London).
 - Somerton Man: items in pockets, hidden pocket found months later, the Rubaiyat handed in, 2021 exhumation, 2022 Carl Webb identification and whether police have since confirmed it; "poetry and horses" detail.
+
+
+## Written 2026-12-07
+
+| Map item | Title | File | Words (spoken) |
+|---|---|---|---|
+| crime-files-shorts/18 | The St Valentine's Day Massacre | 018-the-st-valentines-day-massacre.txt | 374 |
+| crime-files-shorts/19 | Klaus Fuchs: The Atomic Spy | 019-klaus-fuchs-the-atomic-spy.txt | 374 |
+| crime-files-shorts/20 | Oscar Slater: Eighteen Years for Nothing | 020-oscar-slater-eighteen-years-for-nothing.txt | 358 |
+
+### Facts: check before publishing
+
+- Valentine's: 14 Feb 1929, 2122 North Clark Street; seven men (one not a gang member); Gusenberg 14 wounds and 'nobody shot me'; Burke guns matched (Goddard); Capone in Florida; tax conviction 1931; garage demolished 1967; bricks bought by a Canadian businessman (Patey).
+- Fuchs: confession 27 Jan 1950 to Skardon; born 1911; Soviet contact 1941; Los Alamos 1944; Harry Gold in Santa Fe; Soviet test 1949; Old Bailey 1 March 1950, trial under 90 minutes, 14 years; released 1959; died 1988.
+- Slater: Marion Gilchrist murdered 21 Dec 1908, aged 82; maid Helen Lambie; brooch pawned before the murder; Edinburgh trial May 1909, majority verdict; reprieve two days before; Conan Doyle 1912 book; Trench dismissed; false-teeth message 1925; released 1927, conviction quashed 1928; 6,000 pounds.

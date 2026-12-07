@@ -38,3 +38,18 @@ Map `eureka-shorts`, format `science-short`. Attached with `scripts/attach-scrip
 - Telephone: filing order on 14 February 1876, patent 7 March, Watson line 10 March (from Bell's notebook), clerk's affidavit, about 600 suits, 1888 Supreme Court 4-3.
 - Zero: Brahmagupta 628 and the 0/0 rule, al-Khwarizmi about 825, Fibonacci 1202, Florence 1299 ban, Gwalior 876.
 - Archimedes: Vitruvius as the only source, Galileo's 1586 objection (named only as a young Italian mathematician).
+
+
+## Written 2026-12-07
+
+| Map item | Title | File | Words (spoken) |
+|---|---|---|---|
+| eureka-shorts/18 | Pavlov's Dogs | 018-pavlovs-dogs.txt | 382 |
+| eureka-shorts/19 | How We Learned to Forecast the Weather | 019-how-we-learned-to-forecast-the-weather.txt | 391 |
+| eureka-shorts/20 | How the Pyramids Were Built | 020-how-the-pyramids-were-built.txt | 402 |
+
+### Facts: check before publishing
+
+- Pavlov: Nobel 1904; metronome and buzzer more than bell; died 1936 aged 86; the 1935 dog monument at the Institute of Experimental Medicine, his own suggestion.
+- FitzRoy: Met office 1854; Royal Charter Oct 1859 about 450 dead, about 133 ships lost; storm warnings Feb 1861; first Times forecast 1 Aug 1861; coined 'forecast'; died April 1865; forecasts stopped then restored; sea area renamed FitzRoy 2002.
+- Pyramids: about 2.3m blocks; Khufu about 2560 BC; Lehner and Hawass workers' town; Tallet 2013 Wadi al-Jarf papyri and Merer's diary; wet sand study 2014; Hatnub ramp 2018; 'Friends of Khufu' gang name.

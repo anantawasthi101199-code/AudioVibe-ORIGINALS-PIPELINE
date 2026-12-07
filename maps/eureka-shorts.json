@@ -212,19 +212,34 @@
       "number": 18,
       "title": "Pavlov's Dogs",
       "covers": "A Russian scientist studying digestion noticed his dogs drooled before the food arrived, and discovered learned reflexes.",
-      "source": "Histories of science, the original papers where available, and reputable science journalism"
+      "source": "Histories of science, the original papers where available, and reputable science journalism",
+      "script": {
+        "file": "CONTENT/Eureka-Tales/Scripts/Shorts/018-pavlovs-dogs.txt",
+        "title": "Pavlov's Dogs",
+        "description": "A Russian scientist won a Nobel Prize for studying digestion. Then his dogs started drooling too early, and he discovered something much bigger."
+      }
     },
     {
       "number": 19,
       "title": "How We Learned to Forecast the Weather",
       "covers": "After a storm sank a ship in 1859, Robert FitzRoy started the first public weather forecasts, and was mocked when they were wrong.",
-      "source": "Histories of science, the original papers where available, and reputable science journalism"
+      "source": "Histories of science, the original papers where available, and reputable science journalism",
+      "script": {
+        "file": "CONTENT/Eureka-Tales/Scripts/Shorts/019-how-we-learned-to-forecast-the-weather.txt",
+        "title": "How We Learned to Forecast the Weather",
+        "description": "In 1859 a storm sank a ship off Wales and killed hundreds. A sea captain decided it should never happen again, and invented the weather forecast."
+      }
     },
     {
       "number": 20,
       "title": "How the Pyramids Were Built",
       "covers": "What archaeologists have found about the workers, ramps and tools that built the Great Pyramid, from their own villages and notes.",
-      "source": "Histories of science, the original papers where available, and reputable science journalism"
+      "source": "Histories of science, the original papers where available, and reputable science journalism",
+      "script": {
+        "file": "CONTENT/Eureka-Tales/Scripts/Shorts/020-how-the-pyramids-were-built.txt",
+        "title": "How the Pyramids Were Built",
+        "description": "Two point three million blocks of stone. No iron tools, no wheels to haul them. And then archaeologists found the builders' own diary."
+      }
     },
     {
       "number": 21,

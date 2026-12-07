@@ -1,0 +1,17 @@
+## moment
+
+[steady] You decide early on that your new colleague is rude. And sure enough, the next week, they forget to say good morning. Their email is short. They don't laugh at your joke. You also forget the time they brought you a coffee.
+
+## why
+
+[measured] This is confirmation bias. Once we believe something, we notice the evidence that agrees with it, remember it better, and give it more weight. The evidence that disagrees slips past.
+
+[thoughtful] In 1960, a British psychologist named Peter Wason gave people a simple puzzle. He showed them three numbers, two, four, six, and said they followed a rule. Their job was to find the rule by suggesting other sets of three. Most people quickly guessed even numbers going up by two, and tested it with sets like eight, ten, twelve. Each time they were told yes. They were sure they had it. But the real rule was simply any three numbers going up. They never found out, because they only tested sets that would confirm their idea, never one that might prove it wrong.
+
+[steady] Another study, at Stanford in 1979, gave students who strongly supported or opposed the death penalty the same two mixed studies to read. Afterwards, both sides felt more sure they were right. Each side picked holes in the study that disagreed with them and accepted the one that agreed.
+
+[measured] It isn't stupidity. It's how a busy brain saves effort. Checking everything is tiring, so it takes the shortcut of assuming you were right the first time. Being right also feels good.
+
+## one_thing
+
+[warmly] When you're sure about someone or something, ask yourself one question: what would I expect to see if I were wrong? Then look for it, on purpose, just once, and the next time your colleague brings you a coffee, notice it.

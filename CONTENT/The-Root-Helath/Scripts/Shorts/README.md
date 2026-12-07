@@ -40,3 +40,18 @@ Map `roothealth-shorts`, format `health-short`. Attached with `scripts/attach-sc
 - Sunburn: CRUK "once every two years triples melanoma risk"; NHS treatment and 111 advice; SPF 30 and 4-star UVA; shade 11 to 3.
 - Stretching: Pope et al. 2000 (about 1,500 recruits, 12 weeks); Lauersen 2014 strength training about two thirds fewer injuries; FIFA 11+ about a third; CMO strength guideline twice a week.
 - Painkillers: NSAIDs and prostaglandins; paracetamol mechanism not fully understood.
+
+
+## Written 2026-12-07
+
+| Map item | Title | File | Words (spoken) |
+|---|---|---|---|
+| roothealth-shorts/19 | Are Allergies on the Rise? | 019-are-allergies-on-the-rise.txt | 371 |
+| roothealth-shorts/20 | How Do Your Kidneys Clean Your Blood? | 020-how-your-kidneys-clean-your-blood.txt | 398 |
+| roothealth-shorts/21 | Why Is Yawning Contagious? | 021-why-is-yawning-contagious.txt | 363 |
+
+### Facts: check before publishing
+
+- Allergies: Bostock 1819 and 28 cases by 1828; Strachan 1989; peanut allergy doubling; LEAP 2015 about 80 percent reduction.
+- Kidneys: 180 litres filtered, 1.5 litres urine; about a fifth of cardiac output; about a million nephrons; NHS: high blood pressure and diabetes as main causes.
+- Yawning: from about 11 weeks in the womb; about half of adults catch yawns from video; about six seconds; Provine 1987 oxygen test; cold-pack study (Gallup); children from about 4-5; chimps and dogs.

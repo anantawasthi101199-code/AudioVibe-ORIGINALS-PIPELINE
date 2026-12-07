@@ -212,19 +212,34 @@
       "number": 18,
       "title": "The St Valentine's Day Massacre",
       "covers": "In 1929 gunmen dressed as police lined seven men up against a garage wall in Chicago, and the killing turned the public against the gangs.",
-      "source": "court records, contemporary newspaper reporting and published histories of the case"
+      "source": "court records, contemporary newspaper reporting and published histories of the case",
+      "script": {
+        "file": "CONTENT/True-Crime/Scripts/Shorts/018-the-st-valentines-day-massacre.txt",
+        "title": "The St Valentine's Day Massacre",
+        "description": "Chicago, 1929. Men in police uniforms lined seven gangsters against a garage wall. Nobody was ever convicted, and the city turned on the gangs."
+      }
     },
     {
       "number": 19,
       "title": "Klaus Fuchs: The Atomic Spy",
       "covers": "A physicist on the atomic bomb project passed its secrets to Moscow, and confessed in 1950 to a British interrogator.",
-      "source": "court records, contemporary newspaper reporting and published histories of the case"
+      "source": "court records, contemporary newspaper reporting and published histories of the case",
+      "script": {
+        "file": "CONTENT/True-Crime/Scripts/Shorts/019-klaus-fuchs-the-atomic-spy.txt",
+        "title": "Klaus Fuchs: The Atomic Spy",
+        "description": "He helped design the first atomic bomb at Los Alamos, and passed its secrets to Moscow. In 1950 he confessed, to a man he trusted."
+      }
     },
     {
       "number": 20,
       "title": "Oscar Slater: Eighteen Years for Nothing",
       "covers": "In 1909 a man was convicted of a Glasgow murder on weak evidence, and Arthur Conan Doyle campaigned for his release.",
-      "source": "court records, contemporary newspaper reporting and published histories of the case"
+      "source": "court records, contemporary newspaper reporting and published histories of the case",
+      "script": {
+        "file": "CONTENT/True-Crime/Scripts/Shorts/020-oscar-slater-eighteen-years-for-nothing.txt",
+        "title": "Oscar Slater: Eighteen Years for Nothing",
+        "description": "A wealthy old woman was murdered in Glasgow. The man convicted was in the wrong place, with the wrong evidence. The creator of Sherlock Holmes spent years proving it."
+      }
     },
     {
       "number": 21,

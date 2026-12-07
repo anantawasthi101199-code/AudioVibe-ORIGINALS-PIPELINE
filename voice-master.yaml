@@ -920,6 +920,33 @@ channels:
       with names and dates; the wonder is in what happened, not in the voice
       performing it.
     pronounce:
+      - word: Pavlov
+        sayAs: PAV-lov
+        ipa: /ˈpavləf/
+      - word: Ivan
+        sayAs: ee-VAHN
+        ipa: /ɪˈvan/
+      - word: Khufu
+        sayAs: KOO-foo
+        ipa: /ˈxuːfuː/
+      - word: Giza
+        sayAs: GEE-zuh
+        ipa: /ˈɡiːzə/
+      - word: Zahi Hawass
+        sayAs: ZAH-hee hah-WAHSS
+        ipa: /ˈzaːhi ħaˈwaːs/
+      - word: Pierre Tallet
+        sayAs: pyair tah-LAY
+        ipa: /pjɛʁ talɛ/
+      - word: Merer
+        sayAs: MEH-rer
+        ipa: /ˈmɛrɛr/
+      - word: Lehner
+        sayAs: LAY-ner
+        ipa: /ˈleɪnər/
+      - word: Anglesey
+        sayAs: ANG-gul-see
+        ipa: /ˈæŋɡəlsiː/
       - word: Alessandro
         sayAs: ah-leh-SAHN-droh
         ipa: /alesˈsandro/
@@ -1639,6 +1666,12 @@ channels:
       builds suspense, never dramatises, never softens. Warm in manner, exact in
       substance; the trust comes from precision.
     pronounce:
+      - word: Strachan
+        sayAs: STRAWN
+        ipa: /strɔːn/
+      - word: Provine
+        sayAs: proh-VINE
+        ipa: /proʊˈvaɪn/
       - word: Berthold
         sayAs: BAIR-tolt
         ipa: /ˈbɛʁtɔlt/
@@ -1868,6 +1901,39 @@ channels:
       name and a life, said with care. No performed dread, no ominous pauses
       the facts have not earned.
     pronounce:
+      - word: Gusenberg
+        sayAs: GOO-sen-berg
+        ipa: /ˈɡuːsənbɜːrɡ/
+      - word: Klaus Fuchs
+        sayAs: klowss FOOKS
+        ipa: /klaʊs fʊks/
+      - word: Los Alamos
+        sayAs: loss AL-uh-mohss
+        ipa: /lɔs ˈæləmoʊs/
+      - word: Venona
+        sayAs: veh-NOH-nuh
+        ipa: /vɪˈnoʊnə/
+      - word: Skardon
+        sayAs: SKAR-dun
+        ipa: /ˈskɑːrdən/
+      - word: Harwell
+        sayAs: HAR-wel
+        ipa: /ˈhɑːrwɛl/
+      - word: Gilchrist
+        sayAs: GIL-krist
+        ipa: /ˈɡɪlkrɪst/
+      - word: Lambie
+        sayAs: LAM-bee
+        ipa: /ˈlæmbi/
+      - word: Slater
+        sayAs: SLAY-ter
+        ipa: /ˈsleɪtər/
+      - word: Peterhead
+        sayAs: pee-ter-HED
+        ipa: /ˌpiːtərˈhɛd/
+      - word: Trench
+        sayAs: TRENCH
+        ipa: /trɛntʃ/
       - word: Qutub Minar
         sayAs: KUH-tub mee-NAR
         ipa: /qʊˈt̪ʊb mɪˈnaːr/
@@ -3606,6 +3672,21 @@ channels:
       hard. Kind without pity: the steadiness of the voice is part of what
       helps.
     pronounce:
+      - word: Zimbardo
+        sayAs: zim-BAR-doh
+        ipa: /zɪmˈbɑːrdoʊ/
+      - word: Thibault Le Texier
+        sayAs: tee-BOH luh tex-YAY
+        ipa: /tibo lə tɛksje/
+      - word: Haslam
+        sayAs: HAZ-lum
+        ipa: /ˈhæzləm/
+      - word: Reicher
+        sayAs: RY-ker
+        ipa: /ˈraɪkər/
+      - word: Wason
+        sayAs: WAY-sun
+        ipa: /ˈweɪsən/
       - word: Asch
         sayAs: ASH
         ipa: /æʃ/

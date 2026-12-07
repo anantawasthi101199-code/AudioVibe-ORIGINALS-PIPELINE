@@ -224,19 +224,34 @@
       "number": 19,
       "title": "Are Allergies on the Rise?",
       "covers": "Why allergies have become more common, the hygiene hypothesis and its newer versions, and what researchers think is happening.",
-      "source": "Reviews of the hygiene and old friends hypotheses and allergy prevalence research"
+      "source": "Reviews of the hygiene and old friends hypotheses and allergy prevalence research",
+      "script": {
+        "file": "CONTENT/The-Root-Helath/Scripts/Shorts/019-are-allergies-on-the-rise.txt",
+        "title": "Are Allergies on the Rise?",
+        "description": "Hay fever was so rare in 1819 that a doctor could find only a handful of cases. Today it affects millions. What changed?"
+      }
     },
     {
       "number": 20,
       "title": "How Do Your Kidneys Clean Your Blood?",
       "covers": "How two fist-sized organs filter all of your blood many times a day, and what they keep and what they throw away.",
-      "source": "NHS kidney guidance and Kidney Care UK"
+      "source": "NHS kidney guidance and Kidney Care UK",
+      "script": {
+        "file": "CONTENT/The-Root-Helath/Scripts/Shorts/020-how-your-kidneys-clean-your-blood.txt",
+        "title": "How Do Your Kidneys Clean Your Blood?",
+        "description": "Two organs the size of your fist filter all of your blood around forty times a day. Here is what they keep, and what they throw away."
+      }
     },
     {
       "number": 21,
       "title": "Why Is Yawning Contagious?",
       "covers": "What a yawn is, the leading ideas about why we do it, and why seeing or even reading about a yawn can set one off.",
-      "source": "Reviews of yawning research in physiology and neuroscience journals"
+      "source": "Reviews of yawning research in physiology and neuroscience journals",
+      "script": {
+        "file": "CONTENT/The-Root-Helath/Scripts/Shorts/021-why-is-yawning-contagious.txt",
+        "title": "Why Is Yawning Contagious?",
+        "description": "Babies yawn in the womb. Dogs catch yawns from their owners. And you might yawn just hearing this."
+      }
     },
     {
       "number": 22,
