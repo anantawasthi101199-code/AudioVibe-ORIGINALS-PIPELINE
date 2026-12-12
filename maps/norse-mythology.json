@@ -2,7 +2,8 @@
   "id": "norse-mythology",
   "channelId": "mythic-archives",
   "title": "Norse Mythology",
-  "formatId": "myth-story", "inOrder": true,
+  "formatId": "myth-story",
+  "inOrder": true,
   "series": [
     {
       "number": 1,
@@ -25,7 +26,13 @@
           "number": 2,
           "title": "Ymir: The Giant Whose Body Became the World",
           "covers": "The first primordial giant, his origins, and the extraordinary birth of the earliest beings.",
-          "source": "The Poetic Edda (Henry Adams Bellows translation, 1923) and Snorri Sturluson's Prose Edda (Arthur Gilchrist Brodeur translation, 1916)"
+          "source": "The Poetic Edda (Henry Adams Bellows translation, 1923) and Snorri Sturluson's Prose Edda (Arthur Gilchrist Brodeur translation, 1916)",
+          "script": {
+            "file": "CONTENT/Mythic-Archives/Scripts/Norse-Mythology/02-ymir-the-first-giant.txt",
+            "title": "Ymir: The Giant Whose Body Became the World",
+            "description": "Out of the dripping ice of the great void, the first living being woke: a giant so vast the whole world would one day be made from him."
+          },
+          "image": "CONTENT/Mythic-Archives/Images/Norse-Mythology/02.jpg"
         },
         {
           "number": 3,

@@ -10,3 +10,13 @@
 ### Facts: check before publishing
 
 - Norse 11: Gladsheim twelve seats plus Odin's high seat; Vingolf; Bilskirnir 540 rooms; Hlidskjalf; Bifrost three colours and Thor wading rivers; Heimdall's senses and Gjallarhorn; council at Urd's well; Idun's apples.
+
+## Written 2026-12-12
+
+| Map item | Title | File | Words (spoken) |
+|---|---|---|---|
+| norse-mythology/2 | Ymir: The Giant Whose Body Became the World | 02-ymir-the-first-giant.txt | 1131 |
+
+### Facts: check before publishing
+
+- Norse 2: Elivagar venom drops quickened by heat (Gylfaginning 5); Aurgelmir as the frost giants' name for Ymir; man and woman from the sweat under his left arm, six-headed son from his feet (Vafthrudnismal 33); hrimthursar.

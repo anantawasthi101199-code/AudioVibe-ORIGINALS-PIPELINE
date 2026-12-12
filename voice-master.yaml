@@ -3046,6 +3046,15 @@ channels:
       - word: Ymir
         sayAs: EE-mir
         ipa: /ˈymir/
+      - word: Elivagar
+        sayAs: EL-ih-vah-gar
+        ipa: /ˈeːliˌvɑːɡɑr/
+      - word: Aurgelmir
+        sayAs: OWR-gel-meer
+        ipa: /ˈɑurˌɡelmir/
+      - word: Audhumla
+        sayAs: OWD-hoom-lah
+        ipa: /ˈɑuðˌhumlɑ/
       - word: Gylfi
         sayAs: GIL-vee
         ipa: /ˈɡylvi/
