@@ -6,7 +6,7 @@
  *   npx ts-node --transpile-only scripts/attach-scripts.ts next <mapId> [count]
  *       the next items on that map with no script yet, and what they must fit
  *   npx ts-node --transpile-only scripts/attach-scripts.ts episodes <channelId> [count]
- *       a channel's next episodes, rotated across all its series
+ *       a channel's next episodes: maps take turns, series strictly in order
  *   npx ts-node --transpile-only scripts/attach-scripts.ts check <batch.txt>
  *   npx ts-node --transpile-only scripts/attach-scripts.ts write <batch.txt>
  *
@@ -73,13 +73,11 @@ const next = (mapId: string, count: number) => {
 };
 
 /**
- * The next episodes for a CHANNEL, spread across every series of every one of
- * its episode maps (owner, 2026-11-02): each pick goes to the series whose last
- * script was committed longest ago (a series never written in goes first,
- * earliest on a tie), and within a series always the first unscripted episode.
- * True rotation with no stored state: git already records when each series was
- * last served. Order inside a series never changes, so a serial's episode three
- * still cannot come before its episode two, on any channel.
+ * The next episodes for a CHANNEL. Its episode MAPS take turns (the map served
+ * longest ago goes next, from git history, no stored state). Inside a map the
+ * pick is always the first unscripted episode of the FIRST unfinished series
+ * (owner, 2026-12-12: series 2 never before series 1 is finished; replaces the
+ * 2026-11-02 rotation across series).
  */
 const lastServed = (files: string[]): number => {
   if (!files.length) return 0;
@@ -112,12 +110,14 @@ const episodes = (channelId: string, count: number) => {
     // Norse waited months. A map's turn = when ANY of its series was last served.
     const mapServed = (m: MapFile) => Math.max(...queues.filter((x) => x.m === m).map((x) => x.served));
     const m = [...new Set(open.map((x) => x.m))].reduce((best, x) => (mapServed(x) < mapServed(best) ? x : best));
-    const q = open.filter((x) => x.m === m).reduce((best, x) => (x.served < best.served ? x : best));
+    // SERIES IN ORDER inside a map (owner, 2026-12-12): series 2 never starts
+    // before series 1 is fully written. Only maps rotate, not series.
+    const q = open.find((x) => x.m === m)!;
     picks.push({ m: q.m, s: q.s, i: q.todo.shift()! });
     // Served by this batch: after everything already in git, in pick order.
     q.served = Date.now() / 1000 + round;
   }
-  console.log(`${channelId}: rotating across series, ${picks.length} picked`);
+  console.log(`${channelId}: maps take turns, series in order, ${picks.length} picked`);
   for (const m of new Set(picks.map((p) => p.m))) {
     const f = loadFormat(m.formatId);
     console.log(`  ${m.id}: format ${f.id}, parts: ${f.beats.map((b) => b.id).join(', ')}; at most ${ceilingWords(m)} words; files in ${dirFor(m)}/`);
