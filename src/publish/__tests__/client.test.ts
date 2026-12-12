@@ -383,4 +383,28 @@ describe('AudioVibeClient', () => {
       expect(t.posts[0]!.form.get('audio')).toBeTruthy();
     });
   });
+
+  describe('languages', () => {
+    it('sends a language on every publish, English unless told otherwise', async () => {
+      const t = spyTransport([audioOk, audioOk]);
+      await client(t).publish(base());
+      await client(t).publish({ ...base(), language: 'hinglish' });
+      expect(t.posts[0]!.form.get('language')).toBe('en');
+      expect(t.posts[1]!.form.get('language')).toBe('hinglish');
+    });
+
+    it('attaches a variant to the SAME published audio, not a new one', async () => {
+      const t = spyTransport([{ status: 201, json: {}, text: '' }]);
+      await client(t).publishVariant('audio-1', { language: 'hi', audioPath, title: 'Hindi title' });
+      expect(t.posts[0]!.url).toBe('https://staging.example.com/api/audios/audio-1/variants/ingest');
+      expect(t.posts[0]!.form.get('language')).toBe('hi');
+      expect(t.posts[0]!.form.get('title')).toBe('Hindi title');
+      expect(t.posts[0]!.form.get('audio')).not.toBeNull();
+    });
+
+    it('reports a refused variant', async () => {
+      const t = spyTransport([{ status: 400, json: { message: 'Only AudioVibe Originals' }, text: '' }]);
+      await expect(client(t).publishVariant('audio-1', { language: 'hi', audioPath })).rejects.toThrow(/400/);
+    });
+  });
 });

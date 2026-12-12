@@ -56,6 +56,26 @@ export interface PublishInput {
    * in order is not a serial.
    */
   seriesId?: string;
+  /** Spoken language. Defaults to English; see LANGUAGES. */
+  language?: Language;
+}
+
+/**
+ * What the platform accepts as an episode's spoken language. Sent on EVERY
+ * publish (2026-12-12): the platform still reads a missing value as English,
+ * but only for the sake of old app builds.
+ */
+export const LANGUAGES = ['en', 'hi', 'hinglish'] as const;
+
+export type Language = (typeof LANGUAGES)[number];
+
+/** Another language of an item that is ALREADY published (same card). */
+export interface VariantInput {
+  language: Exclude<Language, 'en'> | Language;
+  audioPath: string;
+  /** Translated title (max 45); omitted = the published title is kept. */
+  title?: string;
+  description?: string;
 }
 
 export const CONTENT_RATINGS = ['general', 'mature', 'explicit'] as const;
@@ -68,6 +88,7 @@ export interface SeriesInput {
   category: string;
   contentRating?: ContentRating;
   coverPath?: string;
+  language?: Language;
 }
 
 export const publishResultSchema = z.object({
@@ -293,11 +314,13 @@ export class AudioVibeClient {
     category: string;
     contentRating?: ContentRating;
     coverPath?: string;
+    language?: Language;
   }): Promise<FormData> {
     const form = new FormData();
     form.append('title', input.title);
     form.append('description', input.description);
     form.append('category_ids', await this.categoryId(input.category));
+    form.append('language', input.language ?? 'en');
 
     // Required by the API, which refuses an upload that omits it rather than
     // assuming general - quietly defaulting is how unrated content ends up
@@ -404,6 +427,51 @@ export class AudioVibeClient {
     if (res.status < 200 || res.status >= 300) {
       const body = res.json as { message?: string } | null;
       throw new PublishError(res.status, body?.message ?? res.text.slice(0, 300));
+    }
+  }
+
+  /**
+   * Attach another language to an item that is ALREADY published (2026-12-12).
+   *
+   * NOT a second publish: the platform keeps ONE card and plays it in each
+   * listener's language, so likes, plays and the seen ledger stay on the one
+   * id. Calling it again for the same language replaces that version.
+   */
+  async publishVariant(audioId: string, input: VariantInput): Promise<void> {
+    if (!fs.existsSync(input.audioPath)) {
+      throw new PublishError(null, `no audio at ${input.audioPath}`);
+    }
+    const form = new FormData();
+    form.append('language', input.language);
+    if (input.title) form.append('title', input.title);
+    if (input.description) form.append('description', input.description);
+    const staged = await this.stageAudio(input.audioPath);
+    if (staged) form.append('staged_key', staged);
+    else form.append('audio', fileBlob(fs.readFileSync(input.audioPath), input.audioPath), path.basename(input.audioPath));
+
+    const res = await this.post(
+      `${this.baseUrl}/api/audios/${encodeURIComponent(audioId)}/variants/ingest`,
+      { authorization: `Bearer ${this.token}` },
+      form
+    );
+    if (res.status < 200 || res.status >= 300) {
+      throw new PublishError(res.status, describeFailure(res));
+    }
+  }
+
+  /** A series' title and description in another language (same series). */
+  async publishSeriesTranslation(
+    seriesId: string,
+    language: Language,
+    text: { title: string; description?: string }
+  ): Promise<void> {
+    const res = await this.put(
+      `${this.baseUrl}/api/series/${encodeURIComponent(seriesId)}/translations/${language}/ingest`,
+      { authorization: `Bearer ${this.token}` },
+      text
+    );
+    if (res.status < 200 || res.status >= 300) {
+      throw new PublishError(res.status, describeFailure(res));
     }
   }
 
