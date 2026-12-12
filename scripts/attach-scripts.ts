@@ -6,7 +6,7 @@
  *   npx ts-node --transpile-only scripts/attach-scripts.ts next <mapId> [count]
  *       the next items on that map with no script yet, and what they must fit
  *   npx ts-node --transpile-only scripts/attach-scripts.ts episodes <channelId> [count]
- *       a channel's next episodes: maps take turns, series strictly in order
+ *       a channel's next episodes: maps take turns; series rotate unless the map is inOrder
  *   npx ts-node --transpile-only scripts/attach-scripts.ts check <batch.txt>
  *   npx ts-node --transpile-only scripts/attach-scripts.ts write <batch.txt>
  *
@@ -34,7 +34,7 @@ import { TITLE_MAX } from '../src/script/titleRule';
 import { topicFor } from '../src/server/maps';
 
 type Item = { number: number; title: string; covers: string; source: string; subject?: string; script?: { file: string; title: string; description: string } };
-type MapFile = { id: string; channelId: string; formatId: string; series?: { title: string; episodes: Item[] }[]; shorts?: Item[] };
+type MapFile = { id: string; channelId: string; formatId: string; inOrder?: boolean; series?: { title: string; episodes: Item[] }[]; shorts?: Item[] };
 
 const mapPath = (id: string) => path.join(repoRoot(), 'maps', `${id}.json`);
 const readMap = (id: string): MapFile => JSON.parse(fs.readFileSync(mapPath(id), 'utf8'));
@@ -74,10 +74,10 @@ const next = (mapId: string, count: number) => {
 
 /**
  * The next episodes for a CHANNEL. Its episode MAPS take turns (the map served
- * longest ago goes next, from git history, no stored state). Inside a map the
- * pick is always the first unscripted episode of the FIRST unfinished series
- * (owner, 2026-12-12: series 2 never before series 1 is finished; replaces the
- * 2026-11-02 rotation across series).
+ * longest ago goes next, from git history, no stored state). Inside a map: if
+ * the map says "inOrder": true (mythologies, owner 2026-12-12) the first
+ * unfinished series; otherwise the series served longest ago (owner 2026-11-02).
+ * Inside a series always the first unscripted episode.
  */
 const lastServed = (files: string[]): number => {
   if (!files.length) return 0;
@@ -110,14 +110,15 @@ const episodes = (channelId: string, count: number) => {
     // Norse waited months. A map's turn = when ANY of its series was last served.
     const mapServed = (m: MapFile) => Math.max(...queues.filter((x) => x.m === m).map((x) => x.served));
     const m = [...new Set(open.map((x) => x.m))].reduce((best, x) => (mapServed(x) < mapServed(best) ? x : best));
-    // SERIES IN ORDER inside a map (owner, 2026-12-12): series 2 never starts
-    // before series 1 is fully written. Only maps rotate, not series.
-    const q = open.find((x) => x.m === m)!;
+    // Maps with "inOrder": true (the mythologies, owner 2026-12-12) finish
+    // series 1 before series 2; other maps rotate across their series.
+    const mine = open.filter((x) => x.m === m);
+    const q = m.inOrder ? mine[0] : mine.reduce((best, x) => (x.served < best.served ? x : best));
     picks.push({ m: q.m, s: q.s, i: q.todo.shift()! });
     // Served by this batch: after everything already in git, in pick order.
     q.served = Date.now() / 1000 + round;
   }
-  console.log(`${channelId}: maps take turns, series in order, ${picks.length} picked`);
+  console.log(`${channelId}: maps take turns, ${picks.length} picked`);
   for (const m of new Set(picks.map((p) => p.m))) {
     const f = loadFormat(m.formatId);
     console.log(`  ${m.id}: format ${f.id}, parts: ${f.beats.map((b) => b.id).join(', ')}; at most ${ceilingWords(m)} words; files in ${dirFor(m)}/`);

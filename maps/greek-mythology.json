@@ -2,7 +2,7 @@
   "id": "greek-mythology",
   "channelId": "mythic-archives",
   "title": "Greek Mythology",
-  "formatId": "myth-story",
+  "formatId": "myth-story", "inOrder": true,
   "series": [
     {
       "number": 1,

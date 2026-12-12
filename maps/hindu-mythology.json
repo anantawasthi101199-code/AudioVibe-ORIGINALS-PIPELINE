@@ -2,7 +2,7 @@
   "id": "hindu-mythology",
   "channelId": "mythic-archives",
   "title": "Hindu Mythology",
-  "formatId": "myth-story",
+  "formatId": "myth-story", "inOrder": true,
   "series": [
     {
       "number": 1,

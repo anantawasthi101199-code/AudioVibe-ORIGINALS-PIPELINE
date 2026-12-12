@@ -2,7 +2,7 @@
   "id": "norse-mythology",
   "channelId": "mythic-archives",
   "title": "Norse Mythology",
-  "formatId": "myth-story",
+  "formatId": "myth-story", "inOrder": true,
   "series": [
     {
       "number": 1,
