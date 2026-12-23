@@ -49,7 +49,12 @@
           "number": 4,
           "title": "The Last Mughal Emperor",
           "covers": "Bahadur Shah Zafar, an old poet-emperor with almost no power, found himself at the centre of the 1857 uprising against the East India Company. The siege of Delhi, the fall of the city, his trial, and his exile to Rangoon, where he died in 1862.",
-          "source": "William Dalrymple's The Last Mughal and contemporary records of the 1857 uprising"
+          "source": "William Dalrymple's The Last Mughal and contemporary records of the 1857 uprising",
+          "script": {
+            "file": "CONTENT/Hidden-History/Scripts/Hidden-History/04-the-last-mughal-emperor.txt",
+            "title": "The Last Mughal Emperor",
+            "description": "In May 1857, rebel soldiers rode into Delhi and woke an 81 year old poet in the Red Fort. They wanted him to be their emperor. It cost him everything."
+          }
         },
         {
           "number": 5,

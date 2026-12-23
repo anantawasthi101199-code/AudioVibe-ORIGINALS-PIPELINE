@@ -22,9 +22,11 @@
 | hidden-history-series/7 | Zheng He and the Treasure Fleet | 07-zheng-he-and-the-treasure-fleet.txt | 1206 |
 | hidden-history-series/3 | Tenochtitlan: The Fall of the Aztec Capital | 03-tenochtitlan-fall-of-the-aztec-capital.txt | 1159 |
 | hidden-history-series/12 | Cleopatra: The Last Pharaoh | 12-cleopatra-last-pharaoh.txt | 1513 |
+| hidden-history-series/4 | The Last Mughal Emperor | 04-the-last-mughal-emperor.txt | 1384 |
 
 ### Facts: check before publishing
 
 - Zheng He: 1405 fleet about 255 ships and 27,000 men (Dreyer); born about 1371 as Ma He; captured about 1381; 1402 coup; treasure ship size dispute; Chen Zuyi 1407; Alakeshvara 1411; giraffes 1414 (Bengal) and 1415 (Malindi); Changle inscription 1431; died 1433; Liu Daxia story; Galle stele 1409, found 1911, in Colombo museum.
 - Tenochtitlan: population about 200,000; Cortes about 500 men; meeting 8 Nov 1519 and the green-feather canopy; Restall on the surrender speech; Toxcatl massacre May 1520; Moctezuma's death disputed; Night of Sorrows 30 June 1520; smallpox and Cuitlahuac's 80 days; 13 brigantines; fall 13 Aug 1521; Cuauhtemoc hanged 1525; Annals of Tlatelolco line; Coyolxauhqui stone found 1978.
 - hidden-history-series/12: Cleopatra: born 69 BCE, co-ruler 51 BCE aged 18 with ~10-year-old brother, Pompey killed 48 BCE, Plutarch's bedding sack and Apollodorus, Caesar 52 / Cleopatra 21, brother drowned 47 BCE, Caesarion 47 BCE, Tarsus 41 BCE barge, twins 40 BCE, Donations 34 BCE, war declared 32 BCE, Actium 2 Sept 31 BCE ~60 ships, death aged 39, Selene queen of Mauretania
+- hidden-history-series/4: Last Mughal: sowars 11 May 1857, Zafar aged 81, born 1775, emperor 1837 at 62, Ghalib his teacher 1854, Meerut 10 May ~40 miles, assault 14 Sept, surrender at Humayun's Tomb 21 Sept to Hodson, princes shot next day at Khooni Darwaza (two sons and a grandson), trial Jan-March 1858, exile Oct 1858, died 7 Nov 1862 aged 87, 'not allowed pen and paper' (some accounts), grave found 1991

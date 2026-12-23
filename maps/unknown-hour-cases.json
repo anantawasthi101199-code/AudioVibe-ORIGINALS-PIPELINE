@@ -49,7 +49,12 @@
           "number": 4,
           "title": "Amelia Earhart's Last Flight",
           "covers": "On 2 July 1937 the aviator Amelia Earhart and her navigator Fred Noonan disappeared over the Pacific while trying to find tiny Howland Island on a flight around the world. The radio calls, the huge search, and the leading theories: running out of fuel and crashing at sea, or landing on Nikumaroro reef, and what each piece of evidence really shows.",
-          "source": "US Navy and Coast Guard records of the search, and published research by TIGHAR and its critics"
+          "source": "US Navy and Coast Guard records of the search, and published research by TIGHAR and its critics",
+          "script": {
+            "file": "CONTENT/Unknown-Hour/Scripts/Unknown-Hour-Cases/04-amelia-earharts-last-flight.txt",
+            "title": "Amelia Earhart's Last Flight",
+            "description": "In 1937, the world's most famous woman pilot radioed that her fuel was running low, somewhere near a tiny Pacific island. Then she was never heard clearly again."
+          }
         },
         {
           "number": 5,
@@ -131,7 +136,12 @@
           "number": 12,
           "title": "Tunguska: The Forest That Fell",
           "covers": "On 30 June 1908 an explosion over the Siberian forest near the Tunguska River flattened about 80 million trees across more than two thousand square kilometres, and left no crater. The first expedition, Leonid Kulik's, did not arrive until 1927. What the eyewitnesses said and why most scientists think an asteroid or comet exploded in the air, and what is still argued.",
-          "source": "Kulik's expedition reports and reviews of the Tunguska event in the scientific literature"
+          "source": "Kulik's expedition reports and reviews of the Tunguska event in the scientific literature",
+          "script": {
+            "file": "CONTENT/Unknown-Hour/Scripts/Unknown-Hour-Cases/12-tunguska-the-forest-that-fell.txt",
+            "title": "Tunguska: The Forest That Fell",
+            "description": "In 1908, eighty million trees in Siberia were flattened in an instant. Nobody went to look for nineteen years, and when they did, there was no crater."
+          }
         },
         {
           "number": 13,

@@ -2534,8 +2534,6 @@ channels:
       after a beat of silence. Tells it from inside the world of the story,
       never amused by the people who told it and never a movie-trailer voice.
     pronounce:
-      - word: Halley
-        sayAs: x
       - word: Uranus
         sayAs: YOOR-uh-nus
       - word: Cronus
@@ -4070,6 +4068,40 @@ channels:
       moment land with a beat before it and speeds up only when the story
       does.
     pronounce:
+      - word: Bahadur Shah Zafar
+        sayAs: buh-HAH-dur SHAH ZUF-ur
+      - word: Zafar
+        sayAs: ZUF-ur
+      - word: Yamuna
+        sayAs: YUM-oo-nah
+      - word: Mughals
+        sayAs: MOO-gulz
+      - word: Mughal
+        sayAs: MOO-gul
+      - word: Babur
+        sayAs: BAH-boor
+      - word: Taj Mahal
+        sayAs: TAHJ muh-HAHL
+      - word: Zinat Mahal
+        sayAs: zee-NUT muh-HAHL
+      - word: Urdu
+        sayAs: OOR-doo
+      - word: Mirza Ghalib
+        sayAs: MEER-zah GAH-lib
+      - word: mushairas
+        sayAs: moo-SHY-rahz
+      - word: Sufi
+        sayAs: SOO-fee
+      - word: Meerut
+        sayAs: MEE-rut
+      - word: Humayun
+        sayAs: hoo-MAH-yoon
+      - word: Khooni Darwaza
+        sayAs: KHOO-nee dur-WAH-zah
+      - word: Hodson
+        sayAs: HOD-sun
+      - word: sepoys
+        sayAs: SEE-poyz
       - word: Ptolemy
         sayAs: TOL-uh-mee
       - word: BCE
@@ -4529,6 +4561,50 @@ channels:
       performs it. Clear on dates and names, a short pause before the detail
       that does not fit, and the same level all the way through.
     pronounce:
+      - word: Podkamennaya Tunguska
+        sayAs: pod-KAH-men-nuh-yuh toon-GOOS-kuh
+      - word: Tunguska
+        sayAs: toon-GOOS-kuh
+      - word: Evenki
+        sayAs: eh-VEN-kee
+      - word: Vanavara
+        sayAs: vah-nah-VAH-rah
+      - word: Semenov
+        sayAs: seh-MYOH-nuff
+      - word: Irkutsk
+        sayAs: eer-KOOTSK
+      - word: Leonid Kulik
+        sayAs: lee-oh-NEED KOO-lik
+      - word: Kulik
+        sayAs: KOO-lik
+      - word: Gasperini
+        sayAs: gahs-peh-REE-nee
+      - word: Cheko
+        sayAs: CHEH-koh
+      - word: Chelyabinsk
+        sayAs: chel-YAH-binsk
+      - word: taiga
+        sayAs: TY-guh
+      - word: Earhart
+        sayAs: AIR-hart
+      - word: Noonan
+        sayAs: NOO-nun
+      - word: Atchison
+        sayAs: ATCH-ih-sun
+      - word: Lae
+        sayAs: LAH-ay
+      - word: Itasca
+        sayAs: eye-TASS-kuh
+      - word: Nikumaroro
+        sayAs: nee-koo-mah-ROH-roh
+      - word: Elgen
+        sayAs: EL-gen
+      - word: Nauticos
+        sayAs: NAW-tih-kohs
+      - word: TIGHAR
+        sayAs: TY-ger
+      - word: Jantz
+        sayAs: YANTS
       - word: O U O S V A V V
         sayAs: oh, you, oh, ess, vee, ay, vee, vee
         ipa: /oʊ juː oʊ ɛs viː eɪ viː viː/
