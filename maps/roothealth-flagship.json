@@ -241,7 +241,12 @@
           "number": 21,
           "title": "Testosterone: What It Actually Does",
           "covers": "What does testosterone do in the body, and what does it not do? Explain testosterone production, androgen receptors, muscle and bone physiology, sexual function, red blood cell production and reproductive development. Misconception to correct: Higher testosterone is not automatically better, and testosterone alone does not determine muscle growth, libido or wellbeing.",
-          "source": "Endocrine Society and NHS resources on male reproductive health."
+          "source": "Endocrine Society and NHS resources on male reproductive health.",
+          "script": {
+            "file": "CONTENT/The-Root-Helath/Scripts/RootHealth-Flagship/21-testosterone-what-it-does.txt",
+            "title": "Testosterone: What It Actually Does",
+            "description": "Testosterone is sold as the key to muscle, drive and confidence. What it really does in the body, what it does not, and why more is not always better."
+          }
         },
         {
           "number": 22,
@@ -278,7 +283,12 @@
           "number": 26,
           "title": "Nutrition Basics: What Does Your Body Need From Food?",
           "covers": "What does food actually provide the body, beyond calories? Explain carbohydrates, protein, fats, vitamins, minerals, fibre, water and energy balance. Introduce essential nutrients and the difference between energy needs and micronutrient needs. Misconception to correct: Calories alone do not tell you whether a diet supplies all essential nutrients.",
-          "source": "NHS Eatwell Guide, WHO healthy-diet guidance and recognised nutrition reference values."
+          "source": "NHS Eatwell Guide, WHO healthy-diet guidance and recognised nutrition reference values.",
+          "script": {
+            "file": "CONTENT/The-Root-Helath/Scripts/RootHealth-Flagship/26-nutrition-basics.txt",
+            "title": "Nutrition Basics: What Food Gives Your Body",
+            "description": "A diet can give you all the calories you need and still leave you short of what keeps you alive. What food actually provides, beyond energy."
+          }
         },
         {
           "number": 27,

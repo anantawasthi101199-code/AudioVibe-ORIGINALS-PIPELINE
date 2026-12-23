@@ -131,7 +131,12 @@
           "number": 12,
           "title": "Cleopatra: The Last Pharaoh",
           "covers": "Cleopatra VII ruled Egypt from 51 to 30 BCE, the last of the Ptolemies, playing Rome's civil wars to keep her kingdom independent. Julius Caesar, Mark Antony, the battle of Actium, and her death. Separating what the ancient writers recorded from Roman propaganda.",
-          "source": "Plutarch's Life of Antony, Cassius Dio, and Stacy Schiff's Cleopatra"
+          "source": "Plutarch's Life of Antony, Cassius Dio, and Stacy Schiff's Cleopatra",
+          "script": {
+            "file": "CONTENT/Hidden-History/Scripts/Hidden-History/12-cleopatra-last-pharaoh.txt",
+            "title": "Cleopatra: The Last Pharaoh",
+            "description": "At twenty one, Cleopatra had herself smuggled past an army to meet Julius Caesar. For twenty years she played Rome's most powerful men to keep Egypt free."
+          }
         },
         {
           "number": 13,

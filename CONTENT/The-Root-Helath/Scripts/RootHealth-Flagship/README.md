@@ -41,7 +41,11 @@ Map `roothealth-flagship`, format `what-we-know`. Attached with `scripts/attach-
 | Map item | Title | File | Words (spoken) |
 |---|---|---|---|
 | roothealth-flagship/14 | Your Hormones: The Body's Messengers | 14-your-hormones-the-bodys-messengers.txt | 1302 |
+| roothealth-flagship/21 | Testosterone: What It Actually Does | 21-testosterone-what-it-does.txt | 1449 |
+| roothealth-flagship/26 | Nutrition Basics: What Food Gives Your Body | 26-nutrition-basics.txt | 1432 |
 
 ### Facts: check before publishing
 
 - Hormones: Berthold 1849 cockerels; Bayliss and Starling 1902 secretin; Starling coins hormone 1905; Banting and Best 1921-22, Leonard Thompson aged 14, lived 13 more years; 'more than fifty' hormones; Endocrine Society statement on adrenal fatigue; NHS diabetes signs.
+- roothealth-flagship/21: Testosterone: prescriptions roughly tripled in a decade, Bhasin 1996 (43 men, 10 weeks, ~3 kg and ~6 kg), Bhasin 2001 (61 men dose-response), Finkelstein 2013 (16 weeks, oestrogen and fat), Testosterone Trials (790 men 65+, energy no benefit), TRAVERSE 2023 (5,000+ men, AF and pulmonary embolism), normal range ~8-30 nmol/L, ~1% a year decline
+- roothealth-flagship/26: Nutrition: Lind 1747 HMS Salisbury 12 sailors, Eijkman Java 1890s, Funk 'vitamine' 1912, 13 vitamins, 9 essential amino acids, WHO ~2 billion hidden hunger, UK fibre ~20 g vs 30 g, Hall 2019 NIH (20 adults, ~500 kcal more, ~1 kg), Eatwell proportions, vitamin D autumn and winter

@@ -14,3 +14,5 @@
 |---|---|---|---|
 | spellbound-serials/3 | Full Moon | 03-full-moon.txt | 1266 |
 | spellbound-serials/13 | The Mayor's Smile | 13-the-mayors-smile.txt | 1084 |
+| spellbound-serials/4 | The Stepsister's Trap | 04-the-stepsisters-trap.txt | 1300 |
+| spellbound-serials/14 | Glowing Lies | 14-glowing-lies.txt | 1152 |

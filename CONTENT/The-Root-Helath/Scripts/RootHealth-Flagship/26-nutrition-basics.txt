@@ -1,0 +1,61 @@
+## opening
+
+[warmly] What does your body actually need from food? Most of us think about food in calories, how much energy is in it, and whether we're eating too much or too little. But is that the whole picture?
+
+[steady] This one rests on very solid ground. Some of it goes back more than two hundred years, to experiments on sailors and chickens, and the basics of what the body needs are some of the best established facts in medicine. The arguments start when we get to the details.
+
+## belief
+
+[thoughtful] The common belief is that food is fuel. Calories in, calories out. If you eat the right amount of energy, you'll be fine, and if you want to lose weight, you eat fewer calories.
+
+[steady] That's not wrong, and a sensible person is right to hold it. Energy balance is real. It's been measured in people living inside sealed rooms that track every breath of oxygen they use. If you take in more energy than you burn, over time your body stores it as fat. If you take in less, you lose weight. Every major health body agrees. The calorie numbers on food labels exist for good reason.
+
+## evidence
+
+[steady] But calories are only half of it, and the first proof came from the sea. In the seventeen-hundreds, sailors on long voyages died in huge numbers from scurvy. Their gums bled and swelled, old wounds opened up again, and they grew too weak to stand. They weren't short of calories. They ate biscuit and salt meat every day.
+
+[measured] In 1747, a Scottish naval surgeon, James Lind, ran one of the first controlled trials in medicine on board HMS Salisbury. He took twelve sailors with scurvy and split them into six pairs. Each pair got a different extra: cider, vinegar, seawater, a weak acid, a spicy paste, or two oranges and a lemon every day. Within about a week, the pair eating citrus fruit were nearly well. The others were not.
+
+[steady] Then, in the eighteen-nineties, a Dutch doctor called Christiaan Eijkman was working in Java, in what is now Indonesia, on a disease called beriberi, which caused weakness, numbness and heart failure. He noticed that chickens fed on polished white rice, with the brown outer layer taken off, got a similar illness. Chickens fed on whole brown rice did not. Something tiny in the outer layer of the rice was keeping them healthy. In 1912, a Polish chemist, Casimir Funk, gave these tiny essentials a name: vitamines. We now know there are thirteen vitamins, and the one missing in beriberi is called thiamine.
+
+[measured] Across the twentieth century, scientists worked out the rest of the list. Nine amino acids, the building blocks of protein, that the body cannot make, so food must supply them. Two fats it can't make. Minerals like iron, calcium, zinc and iodine. And fibre, which the body can't digest at all, but which turned out to matter a great deal.
+
+[steady] And today? The World Health Organization estimates that around two billion people have what it calls hidden hunger: not enough of at least one key vitamin or mineral, even when some of them get plenty of calories. Iron deficiency is the most common in the world. In Britain, average adult fibre intake is around twenty grams a day, about two-thirds of the thirty grams the NHS recommends.
+
+[measured] There's even a modern experiment on how food quality affects how much we eat. In 2019, Kevin Hall at the US National Institutes of Health had twenty adults live in a research ward for a month. For two weeks they were offered meals of ultra-processed foods, and for two weeks unprocessed foods, matched for calories, sugar, fat and fibre on the plate. They could eat as much as they liked. On the ultra-processed diet, they ate about five hundred calories more a day and gained about a kilo. On the unprocessed diet, they lost about a kilo. It was one small study, but it was very tightly controlled.
+
+## mechanism
+
+[steady] So what's happening inside? Food gives you two different things. Energy, and materials.
+
+[thoughtful] The energy comes from three main nutrients, the macronutrients. Carbohydrates, from bread, rice, potatoes and fruit, are broken down mostly into glucose, a simple sugar the cells burn first. Fats are broken into fatty acids, a dense store of energy that holds more than twice as much per gram as carbohydrate. Protein can be burned for energy too, but its main job is to supply amino acids.
+
+[steady] The materials are what the body builds and repairs with. Amino acids are put back together into new proteins: muscle, skin, the antibodies that fight infection, the enzymes that run chemical reactions. Calcium goes into bones. Iron goes into haemoglobin, the protein in red blood cells that carries oxygen.
+
+[measured] And vitamins are mostly helpers. Many of them work alongside enzymes, the proteins that make chemical reactions happen in your cells. An enzyme without its vitamin is like a key-cutting machine without the blade. It's there, but it can't do the job. Vitamin C is needed to make collagen, the protein that holds skin, gums and blood vessels together. That's exactly why scurvy made the sailors' gums bleed and old wounds reopen. Thiamine is needed to turn glucose into energy in nerve and heart cells, which is why beriberi hit nerves and the heart.
+
+[steady] Fibre works differently. Because you can't digest it, it travels to your large intestine, where trillions of bacteria live. They ferment it, and in doing so they make substances that feed the cells of the gut lining and may affect inflammation across the body. Fibre also slows down how fast sugar reaches the blood, and keeps the bowels moving.
+
+[thoughtful] Then there's water, which makes up more than half of your body. It carries nutrients, cools you through sweat, and carries waste out through the kidneys. Much of it comes from food as well as drinks.
+
+## disagreement
+
+[steady] There's broad agreement on what the body needs. The disagreement is about how best to get it.
+
+[thoughtful] The biggest argument at the moment is about ultra-processed foods. A Brazilian researcher, Carlos Monteiro, created a system called NOVA that sorts foods by how much they've been processed, and argues that heavy processing itself, beyond the sugar, salt and fat, is harmful. Large observational studies link these foods to obesity, heart disease and early death, and Kevin Hall's experiment supports the idea that they make people eat more.
+
+[measured] Other nutrition scientists say processing is too broad a category. A tin of beans and a fizzy drink can both count as processed, and a wholemeal loaf from a supermarket can count as ultra-processed. They argue that what matters is the nutrients and fibre in the food, not the factory, and that most of the evidence comes from studies that can show links but not prove cause. Hall's study was one month, in twenty people.
+
+[steady] What would settle it? A long, careful trial comparing diets that are matched on nutrients but differ only in processing, in many people, over years. It's hugely expensive and hard to run, and it hasn't been done.
+
+## honest
+
+[steady] So, what does your body need from food? Energy, yes. But also nine amino acids it can't make, two kinds of essential fat, thirteen vitamins, a long list of minerals, fibre and water. A diet can supply all the calories you need and still be short on several of those. That's the gap that the calorie count can't show.
+
+[thoughtful] The UK's guidance is summed up in the NHS Eatwell Guide. About a third of what you eat as fruit and vegetables, about a third as starchy foods, ideally wholegrain, then some protein foods like beans, fish, eggs and meat, some dairy or alternatives, and small amounts of oil. In the UK, everyone is also advised to consider a vitamin D supplement in autumn and winter, when there isn't enough sunlight.
+
+[measured] What's still open is how much processing matters by itself, and how differently individual bodies respond to the same foods. Signs that something's missing, like constant tiredness, breathlessness, pale skin, bleeding gums, or numbness in the hands and feet, are worth taking to a GP for a simple blood test.
+
+## close
+
+[warmly] Go back to James Lind's twelve sailors in 1747. They had all the calories they needed, every day, in their biscuit and their salt meat. What saved the two who got better was two oranges and a lemon.

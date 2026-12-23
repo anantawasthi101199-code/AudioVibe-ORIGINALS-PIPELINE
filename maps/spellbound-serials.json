@@ -49,7 +49,12 @@
           "number": 4,
           "title": "The Stepsister's Trap",
           "covers": "WHAT HAPPENS: Celeste plays the sweet sister in public and, in private, tells Mira she will take everything back. When the queen's ruby brooch goes missing, it is found in Mira's flower basket, and the pack nobles call for a trial before the king. REVERSAL: little Pip, the boy Mira saved, tells the court he saw 'the pretty lady with the silver necklace' put it there. SATISFACTION: Celeste is made to apologise on her knees before the pack, and Kael gives Mira back her mother's necklace with his own hands. PLANT P5: that night Grandmother Ysolde warns Mira never to open the locked room at the top of the old east tower. ENDS ON: Mira finds a heavy iron key in her flower basket, tied with a black ribbon. Somebody wants her to open the tower. CHARACTER: Mira is accused and, for once, does not look at the floor; she asks to speak. Kael, who has avoided her since the full moon out of shame, stands up for her in front of the court. Celeste's cruelty shows a crack of jealousy: she wants to be wanted the way Mira is.",
-          "source": "Original fiction: the season plan in this map"
+          "source": "Original fiction: the season plan in this map",
+          "script": {
+            "file": "CONTENT/Spellbound/Scripts/Spellbound-Serials/04-the-stepsisters-trap.txt",
+            "title": "The Stepsister's Trap",
+            "description": "Celeste arrives at the castle wearing Mira's stolen necklace, all smiles. By evening, Mira is on trial before the whole pack for a theft she did not commit."
+          }
         },
         {
           "number": 5,
@@ -135,7 +140,12 @@
           "number": 14,
           "title": "Glowing Lies",
           "covers": "WHAT HAPPENS: Zoe demands the truth, and when he tries one more lie his freckles glow like a night light (P3 paid off). So he tells her: his name is Orion, prince of Velara; his uncle seized the throne and sent a hunter after him; his ship crashed and lost its core, a blue stone; and in thirty days Velara's gateway closes for a generation, and his people will lose their rightful king. Zoe laughs, then faints, then makes tea. REVERSAL: the gruff Tess, sworn to protect the town, decides she believes him before Zoe does. SATISFACTION: Zoe agrees to help, and their first real conversation turns into their first almost-kiss. ENDS ON: Orion's wrist flickers: twenty-two lights become twelve at once. 'Somebody has found the wreck,' he says. 'And they're draining it.' CHARACTER: Orion tells the whole truth for the first time in his life, and it frightens him more than the hunter. PLANT P8: the silver tea pouch is almost empty; without it Earth food will make him ill.",
-          "source": "Original fiction: the season plan in this map"
+          "source": "Original fiction: the season plan in this map",
+          "script": {
+            "file": "CONTENT/Spellbound/Scripts/Spellbound-Serials/14-glowing-lies.txt",
+            "title": "Glowing Lies",
+            "description": "Zoe demands the truth from the man in her attic, and every time he lies, his freckles light up. So he tells her everything, and the clock on his wrist jumps."
+          }
         },
         {
           "number": 15,

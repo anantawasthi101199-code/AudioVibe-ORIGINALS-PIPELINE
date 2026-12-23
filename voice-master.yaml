@@ -1724,6 +1724,28 @@ channels:
       builds suspense, never dramatises, never softens. Warm in manner, exact in
       substance; the trust comes from precision.
     pronounce:
+      - word: Shalender Bhasin
+        sayAs: SHAH-len-der BAH-sin
+      - word: Bhasin
+        sayAs: BAH-sin
+      - word: Finkelstein
+        sayAs: FINK-ul-steen
+      - word: Leydig
+        sayAs: LY-dig
+      - word: Eijkman
+        sayAs: AYK-mahn
+      - word: Christiaan
+        sayAs: KRIS-tee-ahn
+      - word: Casimir Funk
+        sayAs: KAZ-ih-meer FOONK
+      - word: Monteiro
+        sayAs: mon-TAY-roo
+      - word: Lind
+        sayAs: LIND
+      - word: TRAVERSE
+        sayAs: truh-VERSE
+      - word: NOVA
+        sayAs: NOH-vuh
       - word: Strachan
         sayAs: STRAWN
         ipa: /strɔːn/
@@ -2512,6 +2534,8 @@ channels:
       after a beat of silence. Tells it from inside the world of the story,
       never amused by the people who told it and never a movie-trailer voice.
     pronounce:
+      - word: Halley
+        sayAs: x
       - word: Uranus
         sayAs: YOOR-uh-nus
       - word: Cronus
@@ -3965,6 +3989,14 @@ channels:
       twist land with a pause, never a gasp; no whispering, no shouting, no
       performed accents.
     pronounce:
+      - word: Ysolde
+        sayAs: ee-ZOLD-uh
+      - word: Corvina
+        sayAs: kor-VEE-nuh
+      - word: Velarans
+        sayAs: veh-LAR-unz
+      - word: Velara
+        sayAs: veh-LAR-uh
       - word: Porthwen
         sayAs: PORTH-wen
         ipa: /ˈpɔrθwɛn/
@@ -4038,6 +4070,34 @@ channels:
       moment land with a beat before it and speeds up only when the story
       does.
     pronounce:
+      - word: Ptolemy
+        sayAs: TOL-uh-mee
+      - word: BCE
+        sayAs: B C E
+      - word: Apollodorus
+        sayAs: uh-pol-oh-DOR-us
+      - word: Ptolemies
+        sayAs: TOL-uh-meez
+      - word: Caesarion
+        sayAs: see-ZAIR-ee-un
+      - word: Tarsus
+        sayAs: TAR-sus
+      - word: Helios
+        sayAs: HEE-lee-oss
+      - word: Selene
+        sayAs: seh-LEE-nee
+      - word: Actium
+        sayAs: AK-tee-um
+      - word: Iras
+        sayAs: EYE-rus
+      - word: Charmion
+        sayAs: KAR-mee-on
+      - word: Mauretania
+        sayAs: mor-ih-TAY-nee-uh
+      - word: Plutarch
+        sayAs: PLOO-tark
+      - word: Octavian
+        sayAs: ok-TAY-vee-un
       - word: Meux
         sayAs: MEWZ
         ipa: /mjuːz/
