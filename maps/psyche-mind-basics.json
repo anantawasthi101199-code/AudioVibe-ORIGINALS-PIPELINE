@@ -129,7 +129,12 @@
           "number": 10,
           "title": "Grief: Why Loss Hurts Like a Wound",
           "covers": "What grief does to the mind and body, why the famous five stages are not a timetable, and how people live alongside loss.",
-          "source": "Bonanno's research on grief and resilience and reviews of the dual process model"
+          "source": "Bonanno's research on grief and resilience and reviews of the dual process model",
+          "script": {
+            "file": "CONTENT/Psyche-Session/Scripts/How-Your-Mind-Works/10-grief-why-loss-hurts.txt",
+            "title": "Grief: Why Loss Hurts Like a Wound",
+            "description": "Grief can make your chest ache and your mind go blank. Why loss hurts in the body, why there are no real stages, and how people learn to carry it."
+          }
         },
         {
           "number": 11,

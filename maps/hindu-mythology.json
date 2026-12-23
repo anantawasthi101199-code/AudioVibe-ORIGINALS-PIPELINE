@@ -2,7 +2,8 @@
   "id": "hindu-mythology",
   "channelId": "mythic-archives",
   "title": "Hindu Mythology",
-  "formatId": "myth-story", "inOrder": true,
+  "formatId": "myth-story",
+  "inOrder": true,
   "series": [
     {
       "number": 1,
@@ -164,7 +165,12 @@
           "number": 13,
           "title": "Sati's Death and the Birth of Shakti Peethas",
           "covers": "The story of Sati's body and the sacred geography associated with Shakti Peethas, noting variations across traditions.",
-          "source": "Devi Bhagavata Purana (Vijnanananda translation) book 7; Shiva Purana"
+          "source": "Devi Bhagavata Purana (Vijnanananda translation) book 7; Shiva Purana",
+          "script": {
+            "file": "CONTENT/Mythic-Archives/Scripts/Hindu-Mythology/13-sati-death-shakti-peethas.txt",
+            "title": "Sati's Death and the Shakti Peethas",
+            "description": "Shiva walked the world with his dead wife in his arms, and the gods feared the universe would end. What fell from her body became India's holiest places."
+          }
         },
         {
           "number": 14,

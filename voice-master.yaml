@@ -105,6 +105,12 @@ channels:
       friend explaining over coffee, not a presenter selling anything.
     # Names from the Business by Country scripts, series 1 (India), 2026-10-13.
     pronounce:
+      - word: Malcomson
+        sayAs: MAL-kum-sun
+      - word: Dearborn
+        sayAs: DEER-born
+      - word: Edsel
+        sayAs: ED-sul
       - word: Jamsetji
         sayAs: JUM-shed-jee
       - word: Nusserwanji
@@ -920,6 +926,14 @@ channels:
       with names and dates; the wonder is in what happened, not in the voice
       performing it.
     pronounce:
+      - word: Woolsthorpe
+        sayAs: WOOLS-thorp
+      - word: Stukeley
+        sayAs: STOOK-lee
+      - word: Principia
+        sayAs: prin-KIP-ee-uh
+      - word: Halley
+        sayAs: HAL-ee
       - word: Pavlov
         sayAs: PAV-lov
         ipa: /ˈpavləf/
@@ -1919,6 +1933,18 @@ channels:
       name and a life, said with care. No performed dread, no ominous pauses
       the facts have not earned.
     pronounce:
+      - word: Leppings Lane
+        sayAs: LEP-ingz Lane
+      - word: Duckenfield
+        sayAs: DUCK-en-feeld
+      - word: Gilhooley
+        sayAs: gil-HOO-lee
+      - word: Mackrell
+        sayAs: MACK-rul
+      - word: Devine
+        sayAs: deh-VINE
+      - word: Nicol
+        sayAs: NICK-ul
       - word: Gusenberg
         sayAs: GOO-sen-berg
         ipa: /ˈɡuːsənbɜːrɡ/
@@ -2438,6 +2464,28 @@ channels:
       after a beat of silence. Tells it from inside the world of the story,
       never amused by the people who told it and never a movie-trailer voice.
     pronounce:
+      - word: Shakti Peethas
+        sayAs: SHUK-tee PEE-tuhz
+      - word: shakti peetha
+        sayAs: SHUK-tee PEE-tuh
+      - word: shakti
+        sayAs: SHUK-tee
+      - word: peetha
+        sayAs: PEE-tuh
+      - word: Kamakhya
+        sayAs: kah-MAHK-yuh
+      - word: Brahmaputra
+        sayAs: brah-muh-POO-truh
+      - word: Kalighat
+        sayAs: KAH-lee-gaht
+      - word: Jwalamukhi
+        sayAs: jwah-lah-MOO-khee
+      - word: Hinglaj
+        sayAs: HING-lahj
+      - word: tandava
+        sayAs: TAHN-duh-vuh
+      - word: yagna
+        sayAs: YUG-nyuh
       - word: Aegean
         sayAs: ih-JEE-un
         ipa: /ɪˈdʒiːən/
@@ -3699,6 +3747,14 @@ channels:
       hard. Kind without pity: the steadiness of the voice is part of what
       helps.
     pronounce:
+      - word: Kübler-Ross
+        sayAs: KOO-bler ROSS
+      - word: Bonanno
+        sayAs: buh-NAN-oh
+      - word: Stroebe
+        sayAs: STROH-buh
+      - word: Schut
+        sayAs: SKHUT
       - word: Zimbardo
         sayAs: zim-BAR-doh
         ipa: /zɪmˈbɑːrdoʊ/

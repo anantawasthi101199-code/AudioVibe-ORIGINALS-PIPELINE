@@ -69,6 +69,7 @@ and Hanuman; Markandeya on the end of the Kali Yuga and Kalki).
 | `hindu-mythology/10` | The Sacred Books: Where the Stories Come From | `10-the-sacred-books.txt` | 1148 |
 | `hindu-mythology/11` | Who Is Shiva? The God Outside the Rules | `11-who-is-shiva.txt` | 954 |
 | `hindu-mythology/12` | How Shiva Married Sati, and How It Ended | `12-shiva-and-sati.txt` | 949 |
+| `hindu-mythology/13` | Sati's Death and the Shakti Peethas | `13-sati-death-shakti-peethas.txt` | 1175 |
 
 ### Facts: check before publishing
 

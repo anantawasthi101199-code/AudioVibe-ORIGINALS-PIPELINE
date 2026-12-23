@@ -1,0 +1,57 @@
+## hook
+
+[steady] In 1913, in a factory in Highland Park, Michigan, it took about twelve and a half hours to build the frame and engine of one car. A year later, it took about an hour and a half. Same car, same factory, many of the same men. What changed was that the car started to move.
+
+[warmly] That car was the Model T, and the man who made it move was Henry Ford. Before him, a car was a toy for rich people. After him, it was something a factory worker could park outside his own house.
+
+[thoughtful] This is the story of how a farm boy who liked taking watches apart built the Ford Motor Company, how the moving assembly line worked and why it made cars so cheap, what it did to the people who worked on it, and how Ford nearly threw it all away.
+
+[warmly] Hey, I'm Adrian, and this is Business Decoded.
+
+## beginnings
+
+[warmly] Three people to know. Henry Ford, the founder. His only son, Edsel, who ran the company for years but never really got to make the big decisions. And Edsel's son, Henry Ford the Second, who saved the company after the war. Henry is the one we follow.
+
+[steady] So let's go back to the very beginning. Henry Ford was born on the thirtieth of July, 1863, on his family's farm near Dearborn, Michigan, in the American Midwest. America was in the middle of its Civil War. Most people still lived on farms, and almost all of them went everywhere by horse.
+
+[curious] Henry hated farm work. What he loved was machines. As a boy he took apart watches and put them back together, and the neighbours brought him theirs to fix. At sixteen, in 1879, he walked to Detroit, the nearest big city, to work in machine shops.
+
+[steady] In 1891 he got a job as an engineer at the Edison Illuminating Company, which made electricity for Detroit. He was good at it and was soon chief engineer. But in his spare time, in a brick shed behind his house, he was building something else: a carriage with an engine and no horse. In 1896 it was finished. He called it the Quadricycle. It had four bicycle wheels and a tiller to steer, and it was too wide to get out of the shed, so he knocked down part of the wall with an axe and drove it out into the street.
+
+[thoughtful] Building one car was the easy part. Building a company was harder. His first, the Detroit Automobile Company, started in 1899 and closed about two years later. His cars were too expensive and too slow to make. His second company, in 1901, fell out with him within months. After he left, it was renamed Cadillac.
+
+[warmly] Then, on the sixteenth of June, 1903, Henry Ford tried a third time. Twelve investors put up about twenty eight thousand dollars in cash, and the Ford Motor Company was born, in a small rented factory in Detroit. Its first car, the Model A, sold well enough to keep the doors open. Henry Ford was forty, and his company was running.
+
+## struggle
+
+[steady] But it didn't stay easy for long. In those years there were hundreds of little car companies in America, and most of them failed. Cars were made by hand, one at a time, by skilled workers who walked from car to car with their tools. A car cost about as much as a house. Only doctors, bankers and enthusiasts bought them.
+
+[thoughtful] Ford's partners wanted to do what the market seemed to want: big, expensive cars with big profits on each one. The company's main investor, a coal dealer called Alexander Malcomson, pushed for exactly that. Ford wanted the opposite. He wanted one simple, tough car that ordinary people could afford. They argued for months, and in 1906 Ford bought Malcomson out and took control.
+
+[steady] Then a legal fight came at him from outside. A group of car makers held a patent, a legal right, that they said covered every petrol car built in America. Anyone who wanted to make cars had to pay them. Ford refused. They took him to court in 1903, and the case dragged on for eight years. Ford put adverts in the newspapers promising to protect any customer who was sued. In 1911 he won.
+
+[warmly] Meanwhile, on the first of October, 1908, he launched the car he had been fighting for. The Model T. It was high off the ground, for rough country roads. It was light and strong, made with a special steel. Anyone could fix it with simple tools. It cost eight hundred and fifty dollars, which was cheap for a car and still far more than most families had. And at first, Ford could not build them fast enough. Orders piled up. The workers were still making each car the old way, by hand, standing around it. The car was ready. The factory was not.
+
+## rise
+
+[steady] And then came the move that changed everything. In 1910 Ford opened a huge new factory at Highland Park, full of light and windows. His engineers started breaking the job of making a car into tiny pieces. One man would only fit bolts. Another would only tighten them.
+
+[curious] Then they had an idea, borrowed partly from the meat-packing plants in Chicago, where carcasses hung from a moving overhead chain and each butcher made one cut as they passed. What if, instead of the workers walking to the car, the car came to the workers?
+
+[steady] They tried it first in 1913 on a small part, the magneto, a part that makes the spark. One worker used to make a whole one in about twenty minutes. On a moving line, with each man doing one step, it took about thirteen. Then they tried it on the whole car. They tied a rope to a chassis, the bare frame, and pulled it slowly down the floor with a winch, and men added parts as it passed. By early 1914 a chassis was being built in about ninety three minutes instead of about twelve and a half hours.
+
+[thoughtful] Here is why that worked so well. Think of making sandwiches for a party. If you make each sandwich start to finish, you keep putting down the knife and picking up the bread. If one person only butters and the next only adds cheese, nobody wastes a movement, nobody waits, and the sandwiches come off the end like clockwork. Ford did that with a car. Each part was made to be exactly the same, so any part fitted any car. Each worker did one job. And the line set the pace.
+
+[steady] Cheaper to make meant cheaper to buy. Ford kept cutting the price. By the mid nineteen-twenties a Model T cost about three hundred dollars. More and more people bought one, so Ford built more, which made each one cheaper again. By 1927 the company had made about fifteen million Model Ts. At one point, about half the cars in the world were Fords.
+
+[thoughtful] But the line had a cost. The work was so dull and so fast that men walked out in their thousands. In 1913 Ford had to hire about fifty thousand people to keep a workforce of about fourteen thousand. So in January 1914 Ford did something that shocked American business. He announced a wage of five dollars a day, about double the going rate. Thousands of men queued outside the gates in the snow. The five dollars came with conditions, and Ford sent inspectors to workers' homes to check how they lived, which many found insulting. But people stayed. And now Ford's own workers could afford to buy the cars they made.
+
+[steady] The hard parts deserve saying plainly. Ford hated trade unions, and in the nineteen-thirties his security men beat union organisers outside his River Rouge factory. In the nineteen-twenties he owned a newspaper, the Dearborn Independent, that printed vicious attacks on Jewish people, and he later apologised publicly. And he nearly ruined his own company by refusing to change. He kept making the Model T long after people wanted something new. General Motors offered colours, comfort and a new model every year, and in 1927 its Chevrolet outsold Ford. Ford shut his factories for months to design a new car, and the company never led the market in the same way again. His son Edsel ran the company in name, but Henry overruled him again and again. After the Second World War, Edsel's son, Henry Ford the Second, took over and rebuilt it.
+
+## ending
+
+[warmly] Today, Ford is still one of the biggest car makers in the world, selling millions of cars and trucks a year. Its F-Series pickup has been America's best-selling truck for more than forty years. And the moving assembly line is everywhere. It makes phones, washing machines, aeroplanes and burgers.
+
+[thoughtful] What did it take? A man who failed twice and kept the idea. A refusal to build the expensive car everybody else was building. And a factory floor where people tried things, timed them and kept the change that saved a minute.
+
+[warmly] In 1896, Henry Ford had to knock down the wall of a shed to get his one car out. Thirty years later, his factories were rolling out a car every few seconds, cheap enough for the people who built them to drive home.

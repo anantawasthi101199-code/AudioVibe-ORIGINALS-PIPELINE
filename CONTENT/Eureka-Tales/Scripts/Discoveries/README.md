@@ -31,8 +31,10 @@ Map `eureka-discoveries`, format `told-story`. Attached with `scripts/attach-scr
 |---|---|---|---|
 | eureka-discoveries/14 | Volta Builds the First Battery | 14-volta-builds-the-first-battery.txt | 1188 |
 | eureka-discoveries/20 | Rutherford Finds the Nucleus | 20-rutherford-finds-the-nucleus.txt | 1149 |
+| eureka-discoveries/10 | Newton and the Pull of Everything | 10-newton-pull-of-everything.txt | 1663 |
 
 ### Facts: check before publishing
 
 - Volta: Galvani's 1791 paper; Volta's tongue test and 1792 change of mind; Galvani's 1794 no-metal experiment; Galvani refused the oath (1797), died December 1798; pile 1799; letter 20 March 1800 to Banks; Nicholson and Carlisle electrolysis 1800; Davy 1807; Napoleon 1801 and count title; volt named 1881 in Paris.
 - Rutherford: Nobel chemistry 1908 and the 'transformations' quip; gold foil about 400 atoms thick; about 1 in 8,000 bounced back; the 15-inch shell quote (1936 lecture); 1911 paper; Geiger-Marsden 1913; Bohr 1913; nitrogen 1917-19; proton named 1920; Marsden to New Zealand.
+- eureka-discoveries/10: Newton: quart pot, plague closure 1665-67, Stukeley apple account, 'answered pretty nearly', Wren's 40-shilling book Jan 1684, Halley visit Aug 1684, De motu 9 pages Nov 1684, Royal Society fish book, Principia July 1687, Hooke 1679 letters, comet 1531/1607/1682, Palitzsch Christmas 1758, Woolsthorpe tree fell ~1820

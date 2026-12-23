@@ -129,7 +129,12 @@
           "number": 10,
           "title": "Newton and the Pull of Everything",
           "covers": "Isaac Newton worked out that the force pulling an apple down is the same force holding the Moon in its orbit, and wrote the laws that explain both.",
-          "source": "Newton, Principia (1687), and histories of the plague years at Woolsthorpe"
+          "source": "Newton, Principia (1687), and histories of the plague years at Woolsthorpe",
+          "script": {
+            "file": "CONTENT/Eureka-Tales/Scripts/Discoveries/10-newton-pull-of-everything.txt",
+            "title": "Newton and the Pull of Everything",
+            "description": "Why does an apple fall but the Moon stays up? A young man hiding from the plague asked that question, and it took him twenty years to answer it."
+          }
         },
         {
           "number": 11,

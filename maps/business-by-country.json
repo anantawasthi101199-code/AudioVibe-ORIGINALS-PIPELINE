@@ -233,7 +233,12 @@
           "title": "Ford: How the Moving Assembly Line Changed Manufacturing",
           "covers": "Henry Ford's early experiments, the Model T, production-line methods, falling costs, labour and wages, competition and the long-term effects of mass production.",
           "subject": "Ford",
-          "source": "Ford official company history, annual reports and reputable business journalism"
+          "source": "Ford official company history, annual reports and reputable business journalism",
+          "script": {
+            "file": "CONTENT/Buisness-Decoded/Scripts/Business-by-Country/19-ford-moving-assembly-line.txt",
+            "title": "Ford: The Line That Changed Making Things",
+            "description": "In 1908 a car cost more than most American families earned in two years. Henry Ford made one that his own workers could buy, and changed how almost everything is made."
+          }
         },
         {
           "number": 20,

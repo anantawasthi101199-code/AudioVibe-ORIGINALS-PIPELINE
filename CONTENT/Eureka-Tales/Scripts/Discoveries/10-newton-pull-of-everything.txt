@@ -1,0 +1,59 @@
+## opening
+
+[warmly] This is the story of how Isaac Newton worked out that the force that pulls an apple to the ground is the same force that holds the Moon in the sky. It happened in England in the sixteen-sixties and eighties, partly in a farmhouse in Lincolnshire while a plague emptied the cities, and partly in a university room in Cambridge.
+
+[steady] Before Newton, almost everyone believed that the heavens and the Earth followed completely different rules. On Earth, things fell and stopped. In the sky, the Moon and planets went round for ever. Nobody thought the two had anything to do with each other.
+
+[thoughtful] Newton showed that one rule covers both. Every object in the universe pulls on every other object, and the pull gets weaker in a precise way the further apart they are. With that one idea, and three simple laws of motion, he could explain the path of a cannonball, the tides in the sea, the orbits of the planets and the return of a comet.
+
+[warmly] By the end of this, you'll know what Newton actually saw, why it took him twenty years to tell anyone, who pushed him to finally write it down, and how a comet proved him right, sixteen years after he'd died.
+
+## before
+
+[steady] There are four people in this story. Isaac Newton, the man who worked it out. Robert Hooke, a brilliant, prickly scientist in London, who thought he got there first. Edmond Halley, a young astronomer, who got Newton to publish. And Christopher Wren, the architect of St Paul's Cathedral, who was also a scientist and who offered a prize.
+
+[warmly] Isaac Newton was born on Christmas Day, 1642, at Woolsthorpe Manor, a stone farmhouse in Lincolnshire, in the east of England. He was born so small that his mother said he could fit inside a quart pot. His father, a farmer, had died three months before. When Isaac was three, his mother married again and moved away, leaving him with his grandmother. He was a lonely, clever boy who built model windmills and sundials and wrote his sins in a notebook, including threatening to burn his mother and stepfather in their house.
+
+[steady] His mother wanted him to run the farm. He was hopeless at it. He would wander off with a book while the sheep got into the neighbour's corn. So in 1661 he went to Trinity College, Cambridge. He paid his way at first by doing chores for richer students. He read everything, and filled notebooks with questions.
+
+[curious] Then, in 1665, the Great Plague arrived. It was bubonic plague, spread by the fleas on rats, and it killed about a hundred thousand people in London alone. Cambridge University closed. Newton went home to Woolsthorpe, and for most of the next two years, he was on his own on a farm with nothing to do but think.
+
+[thoughtful] Those two years are some of the most extraordinary in the history of science. He invented a new kind of mathematics, which we now call calculus, for working out how things change. He bought a glass prism at a fair and showed that white sunlight is made of all the colours of the rainbow mixed together. And he started thinking about why things fall.
+
+[warmly] Years later, as an old man, Newton told a friend, William Stukeley, how it began. They were having tea in a garden under some apple trees, and Newton said it was just like this. He had been sitting in the orchard at Woolsthorpe, thinking, when an apple fell. And he wondered why it always fell straight down. Never sideways. Never up. Always towards the centre of the Earth.
+
+[curious] And then the bigger question. If the Earth pulls an apple from the top of a tree, how far up does that pull reach? To the top of a mountain? Higher? All the way to the Moon?
+
+## wrong
+
+[steady] Here was his idea. The Moon is falling too. Imagine throwing a stone sideways. It curves down and lands. Throw it harder and it lands further away. Now imagine throwing it so hard that as it curves down, the Earth curves away underneath it just as fast. It would keep falling and never land. It would go round and round. That is what the Moon is doing. It is falling towards the Earth all the time, and moving sideways fast enough that it keeps missing.
+
+[thoughtful] But if that were true, the pull at the Moon's distance would have to be much weaker than at the top of an apple tree. Newton worked out from the planets' orbits that the pull should weaken with the square of the distance. Twice as far away, a quarter of the pull. Three times as far, a ninth. The Moon is about sixty times further from the Earth's centre than we are. So the pull on the Moon should be sixty times sixty, three thousand six hundred times weaker than the pull on the apple.
+
+[steady] He did the sum. He worked out how far the Moon should fall each second under that weaker pull, and compared it with how far it actually curves. They came close. He wrote later that they answered pretty nearly. But not quite. Part of the reason was that the best figure he had for the size of the Earth was wrong.
+
+[measured] So Newton did something very like him. He put it away. He told almost nobody. He went back to Cambridge, became a professor of mathematics in 1669, and worked on light, on alchemy, and on religion. For nearly twenty years, the idea that would change everything sat in his notebooks.
+
+[steady] Meanwhile, in London, other people were circling the same question. In January 1684, three men met at a coffee house: Robert Hooke, Christopher Wren and the young astronomer Edmond Halley. They all suspected that the pull of the Sun on the planets weakened with the square of the distance. But nobody could prove that such a pull would make a planet travel in an ellipse, the slightly squashed circle that the planets were known to follow. Hooke said he could prove it. Wren didn't believe him, and offered a book worth forty shillings to whoever could show the proof within two months. Hooke never produced it.
+
+[curious] In August 1684, Halley rode to Cambridge to ask Newton. He put the question to him directly. If the pull weakens with the square of the distance, what shape would a planet's path be? Newton answered at once. An ellipse. Halley, amazed, asked how he knew. Newton said, I have calculated it. He looked through his papers, and couldn't find the proof. He promised to send it.
+
+## payoff
+
+[steady] Three months later, a nine-page paper arrived in London. In it Newton proved that an inverse square pull, as it's called, produces exactly the orbits the planets follow. Halley saw at once what it was. He went back to Cambridge and begged Newton to write the whole thing out.
+
+[warmly] Newton did, and it consumed him. For about eighteen months he barely stopped, sometimes forgetting to eat, writing standing at his desk. The result was a book in Latin called the Principia, the Mathematical Principles of Natural Philosophy. The Royal Society, England's club for science, was out of money, having spent it on a book about fishes. So Halley paid for the printing himself. It came out in July 1687.
+
+[thoughtful] In it were Newton's three laws of motion. A thing keeps doing what it's doing unless a force acts on it. The harder you push something, the faster it speeds up, and heavier things need more push. And every push has an equal push back. And with those laws came his law of universal gravitation. Every object in the universe pulls on every other object. The pull is bigger for heavier objects, and it gets weaker with the square of the distance between them.
+
+[steady] With that one law, Newton explained the planets' orbits, the tides, which are the pull of the Moon and Sun on the oceans, and the slightly squashed shape of the Earth. The Moon sum that had nearly worked twenty years before now worked properly, with a better measurement of the Earth.
+
+[measured] Not everyone was pleased. Robert Hooke said he had told Newton the inverse square idea in letters years before, and wanted credit. Newton was furious and went through his book striking out mentions of Hooke. It is true that Hooke had suggested the idea in letters to Newton in 1679. It is also true that Hooke never proved it, and Newton did. The two men hated each other until Hooke died.
+
+[curious] The final test came from Halley. He used Newton's laws to study the paths of comets, and noticed that bright comets seen in 1531, 1607 and 1682 followed almost the same path. He suggested it was one comet, coming back every seventy six years or so, and predicted it would return in 1758. Newton died in March 1727, and was buried in Westminster Abbey. Halley died in 1742. Neither of them was alive to see whether they were right. On Christmas night, 1758, a farmer and amateur astronomer in Germany looked up and saw it. The comet came back, just as Newton's laws said it would. It has carried Halley's name ever since.
+
+## close
+
+[warmly] Newton's laws went on to guide cannon shells, bridges and, in 1969, the spacecraft that took people to the Moon. The engineers at NASA plotted that path with the rules from the Principia.
+
+[thoughtful] And the apple tree is still there. A tree at Woolsthorpe Manor, said to be the one from the story, blew down in a storm around 1820, then grew again from its roots. It still stands in the garden of the stone farmhouse, still dropping its apples straight down, every autumn.

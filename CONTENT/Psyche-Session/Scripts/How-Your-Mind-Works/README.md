@@ -30,8 +30,10 @@ Map `psyche-mind-basics`, format `psych-episode`. Attached with `scripts/attach-
 |---|---|---|---|
 | psyche-mind-basics/14 | Going Along With the Group | 14-going-along-with-the-group.txt | 1094 |
 | psyche-mind-basics/20 | Dopamine Is Not the Pleasure Chemical | 20-dopamine-is-not-the-pleasure-chemical.txt | 974 |
+| psyche-mind-basics/10 | Grief: Why Loss Hurts Like a Wound | 10-grief-why-loss-hurts.txt | 1523 |
 
 ### Facts: check before publishing
 
 - Asch: early 1950s Swarthmore; about three quarters conformed at least once, about a third of answers overall; one ally and written answers cut conformity sharply; brain scanning error-signal finding (Klucharev 2009).
 - Dopamine: Berridge's dopamine-depleted rats still showed liking reactions; extra dopamine raised wanting not liking; monkey dopamine cells firing at cues and most under uncertainty (Schultz, Fiorillo).
+- psyche-mind-basics/10: Grief: Tonkin's growing-around-grief model, Harvard heart attack risk first day (Mostofsky 2012), Kubler-Ross 1969 on dying patients, Bonanno resilience majority and ~1 in 10 prolonged, Stroebe and Schut dual process
