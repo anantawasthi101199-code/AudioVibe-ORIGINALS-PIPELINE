@@ -24,9 +24,15 @@
 | hidden-history-shorts/7 | The London Beer Flood | 007-the-london-beer-flood.txt | 394 |
 | hidden-history-shorts/8 | The Pig War | 008-the-pig-war.txt | 376 |
 | hidden-history-shorts/9 | The Pope Put on Trial After Death | 009-the-pope-put-on-trial-after-death.txt | 378 |
+| hidden-history-shorts/10 | Operation Mincemeat | 010-operation-mincemeat.txt | 366 |
+| hidden-history-shorts/11 | The Ghost Army | 011-the-ghost-army.txt | 412 |
+| hidden-history-shorts/12 | The Night Witches | 012-the-night-witches.txt | 392 |
 
 ### Facts: check before publishing
 
 - Beer flood: 17 Oct 1814, Meux's Horse Shoe Brewery; George Crick and the slipped hoop; about 1.47 million litres; eight dead incl. four at the wake, Eleanor Cooper 14, Hannah Bamfield 4; inquest 'act of God'; excise refund; brewery closed 1921; Dominion Theatre opened 1929.
 - Pig War: 15 June 1859, Lyman Cutlar, Griffin, 10 vs 100 dollars; Pickett and 64 soldiers; 461 Americans and 14 cannon vs 5 warships, 70 guns, 2,140 men; Baynes' quote; joint occupation 12 years; Wilhelm I arbitration 1872; British flag raised daily at English Camp.
 - Cadaver Synod: January 897; Formosus pope 891-896; Stephen VI; St John Lateran; charges; three fingers and the Tiber; Stephen strangled 897; Theodore II reburial; Sergius III; Liudprand; later ban on trying the dead.
+- hidden-history-shorts/10: Mincemeat: 30 April 1943 off Huelva, HMS Seraph, Sicily 10 July 1943, 1998 gravestone wording
+- hidden-history-shorts/11: Ghost Army: ~1,100 men, Blass and Kelly, French cyclists anecdote, 20+ deceptions, March 1945 Rhine (Operation Viersen), Congressional Gold Medal 2024
+- hidden-history-shorts/12: Night Witches: 588th formed by Raskova, Po-2, ~23,000 sorties, Popova 800+ missions, 20+ Heroes of the Soviet Union, ~30 killed, renamed 46th Guards

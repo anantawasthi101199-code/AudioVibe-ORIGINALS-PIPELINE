@@ -24,9 +24,15 @@
 | unknown-hour-shorts/7 | The Phaistos Disc | 007-the-phaistos-disc.txt | 346 |
 | unknown-hour-shorts/8 | The Shugborough Inscription | 008-the-shugborough-inscription.txt | 381 |
 | unknown-hour-shorts/9 | The Oak Island Money Pit | 009-the-oak-island-money-pit.txt | 374 |
+| unknown-hour-shorts/10 | The Bridge Where Dogs Jump | 010-the-bridge-where-dogs-jump.txt | 390 |
+| unknown-hour-shorts/11 | The Toynbee Tiles | 011-the-toynbee-tiles.txt | 405 |
+| unknown-hour-shorts/12 | Two Women Lost at Versailles | 012-two-women-lost-at-versailles.txt | 425 |
 
 ### Facts: check before publishing
 
 - Phaistos: found 3 July 1908 by Pernier; about 16 cm; about 1700 BC; 241 signs, 45 distinct; stamped; Heraklion museum; forgery claim (Eisenberg 2008) and no thermoluminescence test allowed.
 - Shugborough: carved 1748-1763 for Thomas Anson; Poussin mirror image; D M = Dis Manibus; the Optimae Uxoris reading; Holy Grail claims; Oliver and Sheila Lawn 2004.
 - Oak Island: McGinnis 1795 (accounts written decades later); logs every ten feet; Onslow company and inscribed stone at about 90 ft; flood tunnel claims; FDR 1909; six deaths incl. four in 1965; sinkhole geology.
+- unknown-hour-shorts/10: Overtoun: built 1895, ~15 m drop, ~50 dogs since 1950s, 2006 mink-scent test
+- unknown-hour-shorts/11: Toynbee tiles: 1980s Philadelphia origin, cities listed, linoleum and tar paper method, Resurrect Dead 2011 (person not named on purpose)
+- unknown-hour-shorts/12: Versailles: 10 Aug 1901, Moberly and Jourdain roles at St Hugh's, An Adventure 1911 under pseudonyms, Jullian 1965 Montesquiou theory

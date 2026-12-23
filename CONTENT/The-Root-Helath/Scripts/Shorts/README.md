@@ -49,9 +49,15 @@ Map `roothealth-shorts`, format `health-short`. Attached with `scripts/attach-sc
 | roothealth-shorts/19 | Are Allergies on the Rise? | 019-are-allergies-on-the-rise.txt | 371 |
 | roothealth-shorts/20 | How Do Your Kidneys Clean Your Blood? | 020-how-your-kidneys-clean-your-blood.txt | 398 |
 | roothealth-shorts/21 | Why Is Yawning Contagious? | 021-why-is-yawning-contagious.txt | 363 |
+| roothealth-shorts/22 | Why Do Fingers Wrinkle in Water? | 022-why-fingers-wrinkle-in-water.txt | 355 |
+| roothealth-shorts/23 | Why Antibiotics Won't Fix a Cold | 023-why-antibiotics-wont-cure-a-cold.txt | 438 |
+| roothealth-shorts/24 | Spotting a Stroke: Act FAST | 024-spotting-a-stroke-act-fast.txt | 454 |
 
 ### Facts: check before publishing
 
 - Allergies: Bostock 1819 and 28 cases by 1828; Strachan 1989; peanut allergy doubling; LEAP 2015 about 80 percent reduction.
 - Kidneys: 180 litres filtered, 1.5 litres urine; about a fifth of cardiac output; about a million nephrons; NHS: high blood pressure and diabetes as main causes.
 - Yawning: from about 11 weeks in the womb; about half of adults catch yawns from video; about six seconds; Provine 1987 oxygen test; cold-pack study (Gallup); children from about 4-5; chimps and dogs.
+- roothealth-shorts/22: Wrinkly fingers: 1930s nerve-cut observation, Changizi 2011, Newcastle 2013 marbles study, 2014 German non-replication
+- roothealth-shorts/23: Colds: 200+ viruses, rhinovirus, green colour from immune cell enzyme, NHS self-care and when to see a GP (3 weeks)
+- roothealth-shorts/24: Stroke: ~8 in 10 clots, Saver 2006 ~1.9 million neurons a minute, clot-buster within 4.5 hours, thrombectomy, NHS FAST wording

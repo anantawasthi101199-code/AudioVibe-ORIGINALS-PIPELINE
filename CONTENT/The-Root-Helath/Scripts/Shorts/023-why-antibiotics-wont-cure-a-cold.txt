@@ -1,0 +1,21 @@
+## hook
+
+[steady] You've had a cold for five days. Your nose is running, your head feels like it's full of wet cotton wool, and what comes out when you blow your nose has turned green. You want the doctor to give you antibiotics, to make it stop. So why won't they?
+
+## story
+
+[measured] Because a cold isn't caused by bacteria. It's caused by a virus, and antibiotics only work on bacteria. Bacteria and viruses are both germs, but they're very different. Bacteria are tiny living cells. They have their own walls and their own machinery for making proteins, and they can live and multiply on their own. Antibiotics work by attacking those parts, breaking down a bacterium's wall, or jamming its machinery.
+
+[thoughtful] Viruses are far smaller, and they don't have any of that. A virus is just a set of instructions wrapped in a coat. It gets inside your own cells and uses your cell's machinery to make copies of itself. There's nothing in a virus for an antibiotic to break. More than two hundred different viruses can cause colds, most often one called the rhinovirus.
+
+[steady] But what about the green snot? Surely that's an infection that needs treating? Actually, the colour comes from your own immune system. White blood cells rush to fight the virus, and they contain a green-coloured enzyme. Green mucus means your body is working, not that bacteria have taken over.
+
+[measured] And taking antibiotics you don't need isn't harmless. They can give you diarrhoea, sickness or a rash. They also kill some of the helpful bacteria that live in your gut. And every time they're used, the bacteria that happen to survive pass on their resistance. Antibiotic resistance, where infections stop responding to the drugs we have, is one of the biggest health threats the World Health Organization lists.
+
+## verdict
+
+[warmly] So a cold gets better by itself, usually within about a week or ten days, as your immune system clears the virus, and antibiotics won't speed that up.
+
+[steady] The NHS says rest, drink plenty of fluids, and paracetamol or ibuprofen can help with aches and a temperature. Steam, honey and lemon or a saltwater gargle might soothe a sore throat. See a GP if symptoms last more than three weeks, if you get suddenly worse, if you have trouble breathing or chest pain, or if you have a long-term condition or a weak immune system.
+
+[thoughtful] So the next time you're on day five, with a pile of tissues and a green nose, it's a sign that your body is winning the fight on its own.

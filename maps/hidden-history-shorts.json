@@ -116,19 +116,34 @@
       "number": 10,
       "title": "Operation Mincemeat",
       "covers": "In 1943 British intelligence floated a dead man with fake secret papers off the coast of Spain to fool Germany about where the Allies would invade.",
-      "source": "Ewen Montagu's account and Ben Macintyre's Operation Mincemeat"
+      "source": "Ewen Montagu's account and Ben Macintyre's Operation Mincemeat",
+      "script": {
+        "file": "CONTENT/Hidden-History/Scripts/History-They-Didn-t-Teach-You/010-operation-mincemeat.txt",
+        "title": "Operation Mincemeat",
+        "description": "In 1943 British intelligence floated a dead man with fake secret papers off Spain to fool Hitler about where the Allies would invade."
+      }
     },
     {
       "number": 11,
       "title": "The Ghost Army",
       "covers": "In 1944 a US unit of artists and sound engineers used inflatable tanks and fake radio traffic to fool the German army.",
-      "source": "US Army records and histories of the 23rd Headquarters Special Troops"
+      "source": "US Army records and histories of the 23rd Headquarters Special Troops",
+      "script": {
+        "file": "CONTENT/Hidden-History/Scripts/History-They-Didn-t-Teach-You/011-the-ghost-army.txt",
+        "title": "The Ghost Army",
+        "description": "In 1944, an American unit of artists and sound engineers went to war with inflatable tanks, fake radio messages and loudspeakers. Their job was to fool an entire army."
+      }
     },
     {
       "number": 12,
       "title": "The Night Witches",
       "covers": "Soviet women pilots flew old wooden biplanes on night bombing raids from 1942, gliding in with their engines off.",
-      "source": "Memoirs of the 588th Night Bomber Regiment and histories of Soviet women in WWII"
+      "source": "Memoirs of the 588th Night Bomber Regiment and histories of Soviet women in WWII",
+      "script": {
+        "file": "CONTENT/Hidden-History/Scripts/History-They-Didn-t-Teach-You/012-the-night-witches.txt",
+        "title": "The Night Witches",
+        "description": "Soviet women flew old wooden biplanes over German lines at night, cut their engines and glided in to drop their bombs. The Germans named them the Night Witches."
+      }
     },
     {
       "number": 13,

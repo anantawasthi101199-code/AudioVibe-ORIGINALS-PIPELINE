@@ -940,6 +940,22 @@ channels:
       with names and dates; the wonder is in what happened, not in the voice
       performing it.
     pronounce:
+      - word: Constantin Fahlberg
+        sayAs: KON-stun-teen FAHL-berg
+      - word: Fahlberg
+        sayAs: FAHL-berg
+      - word: Remsen
+        sayAs: REM-sen
+      - word: Greenlees
+        sayAs: GREEN-leez
+      - word: Swigert
+        sayAs: SWY-gert
+      - word: Haise
+        sayAs: HAZE
+      - word: Lovell
+        sayAs: LUV-ul
+      - word: Samoa
+        sayAs: suh-MOH-uh
       - word: Galápagos
         sayAs: guh-LAP-uh-gus
       - word: FitzRoy
@@ -1724,6 +1740,10 @@ channels:
       builds suspense, never dramatises, never softens. Warm in manner, exact in
       substance; the trust comes from precision.
     pronounce:
+      - word: Changizi
+        sayAs: chan-GEE-zee
+      - word: Saver
+        sayAs: SAY-ver
       - word: Shalender Bhasin
         sayAs: SHAH-len-der BAH-sin
       - word: Bhasin
@@ -1981,6 +2001,30 @@ channels:
       name and a life, said with care. No performed dread, no ominous pauses
       the facts have not earned.
     pronounce:
+      - word: Hatton Garden
+        sayAs: HAT-un GAR-dun
+      - word: Poyais
+        sayAs: POY-ice
+      - word: Gregor MacGregor
+        sayAs: GREG-er mak-GREG-er
+      - word: Cazique
+        sayAs: kuh-ZEEK
+      - word: Kennersley
+        sayAs: KEN-erz-lee
+      - word: Leith
+        sayAs: LEETH
+      - word: Caracas
+        sayAs: kuh-RAK-us
+      - word: Moffat
+        sayAs: MOF-ut
+      - word: Ruxton
+        sayAs: RUCKS-tun
+      - word: Rogerson
+        sayAs: ROJ-er-sun
+      - word: Glaister
+        sayAs: GLAY-ster
+      - word: Couper Brash
+        sayAs: KOO-per BRASH
       - word: Terai
         sayAs: teh-RYE
       - word: Sultana
@@ -3837,6 +3881,16 @@ channels:
       hard. Kind without pity: the steadiness of the voice is part of what
       helps.
     pronounce:
+      - word: Bowlby
+        sayAs: BOHL-bee
+      - word: Ainsworth
+        sayAs: AYNZ-wurth
+      - word: Hazan
+        sayAs: huh-ZAN
+      - word: Sophie Leroy
+        sayAs: SOH-fee luh-ROY
+      - word: Strayer
+        sayAs: STRAY-er
       - word: Freudenberger
         sayAs: FROY-den-ber-ger
       - word: Maslach
@@ -4068,6 +4122,30 @@ channels:
       moment land with a beat before it and speeds up only when the story
       does.
     pronounce:
+      - word: Glyndwr
+        sayAs: GLIN-doo-er
+      - word: Cholmondeley
+        sayAs: CHUM-lee
+      - word: Montagu
+        sayAs: MON-tuh-gyoo
+      - word: Ewen
+        sayAs: YOO-en
+      - word: Huelva
+        sayAs: WEL-vuh
+      - word: Seraph
+        sayAs: SERR-uf
+      - word: Raskova
+        sayAs: RAHS-koh-vuh
+      - word: Polikarpov Po-2
+        sayAs: poh-lee-KAR-puff POH TOO
+      - word: Polikarpov
+        sayAs: poh-lee-KAR-puff
+      - word: Nachthexen
+        sayAs: NAKHT-hex-un
+      - word: Nadezhda Popova
+        sayAs: nah-DYEZH-dah poh-POH-vah
+      - word: Blass
+        sayAs: BLASS
       - word: Bahadur Shah Zafar
         sayAs: buh-HAH-dur SHAH ZUF-ur
       - word: Zafar
@@ -4561,6 +4639,30 @@ channels:
       performs it. Clear on dates and names, a short pause before the detail
       that does not fit, and the same level all the way through.
     pronounce:
+      - word: Overtoun
+        sayAs: OH-ver-ton
+      - word: Dumbarton
+        sayAs: dum-BAR-tun
+      - word: Toynbee
+        sayAs: TOYN-bee
+      - word: Convector
+        sayAs: kun-VEK-ter
+      - word: Kubrick
+        sayAs: KOO-brick
+      - word: Moberly
+        sayAs: MOH-ber-lee
+      - word: Jourdain
+        sayAs: jor-DAYN
+      - word: Petit Trianon
+        sayAs: puh-TEE TREE-uh-non
+      - word: Jullian
+        sayAs: zhoo-lee-AHN
+      - word: Montesquiou
+        sayAs: mon-tes-KYOO
+      - word: Marie Antoinette
+        sayAs: muh-REE an-twuh-NET
+      - word: Versailles
+        sayAs: ver-SY
       - word: Podkamennaya Tunguska
         sayAs: pod-KAH-men-nuh-yuh toon-GOOS-kuh
       - word: Tunguska

@@ -1,0 +1,21 @@
+## mystery
+
+[curious] On the night of the thirteenth of April, 1970, three astronauts were more than three hundred thousand kilometres from Earth, on their way to land on the Moon, when they heard a loud bang. Lights flashed on the control panel. Oxygen was pouring out into space. How do you get three people home from that far away, in a broken spaceship?
+
+## story
+
+[steady] The spacecraft was Apollo 13, and the crew were Jim Lovell, the commander, Jack Swigert and Fred Haise. Swigert radioed the first words to Mission Control in Houston, in Texas: Okay, Houston, we've had a problem here. Lovell repeated it.
+
+[thoughtful] The ship was in two parts. The command module, Odyssey, where they lived and flew, and which would carry them home through the atmosphere. And the lunar module, Aquarius, a small lander built to carry two men to the Moon's surface for a day and a half. An oxygen tank in Odyssey had exploded. Odyssey was losing its oxygen, its power and its water.
+
+[steady] So they climbed into the lander and shut down Odyssey to save its batteries for the end. Aquarius became a lifeboat, built for two men for two days, now holding three men for four. They couldn't just turn round. Instead, they used the Moon's pull to swing them round behind it and fling them back towards Earth. To save power, they switched off almost everything. The cabin dropped to a few degrees above freezing. Water ran down the walls.
+
+[curious] Then a new danger. The lander's air filters, which removed the carbon dioxide they breathed out, were nearly used up. Odyssey had plenty of spare filters, but they were square, and the holders in Aquarius were round. On the ground in Houston, engineers gathered everything the astronauts had on board: plastic bags, cardboard from a flight manual, a sock, hoses and silver duct tape. They worked out how to build a box that would fit a square filter into a round hole. Then they read the instructions up to the crew, step by step. It worked.
+
+[steady] After four days, the crew climbed back into the freezing Odyssey, woke it up, and dropped the lander away. On the seventeenth of April, 1970, Odyssey splashed down in the Pacific Ocean, near Samoa, under three orange and white parachutes. All three men were alive.
+
+[measured] The investigation found the cause. The oxygen tank had been damaged years earlier, and during a test on the ground, the wiring inside had been cooked, its insulation burnt away, waiting for a spark.
+
+## close
+
+[warmly] They never landed on the Moon, but Jim Lovell called Apollo 13 a successful failure, and the box made of cardboard, plastic and duct tape is still remembered as the most famous piece of tape in history.

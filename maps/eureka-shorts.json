@@ -248,19 +248,34 @@
       "number": 21,
       "title": "The Sweet Hands: How Saccharin Was Found",
       "covers": "In 1879 a chemist forgot to wash his hands before dinner, noticed his bread tasted sweet, and traced it back to his experiment.",
-      "source": "Histories of science, the original papers where available, and reputable science journalism"
+      "source": "Histories of science, the original papers where available, and reputable science journalism",
+      "script": {
+        "file": "CONTENT/Eureka-Tales/Scripts/Shorts/021-saccharin-sweet-hands.txt",
+        "title": "The Sweet Hands: How Saccharin Was Found",
+        "description": "In 1879 a chemist sat down to dinner without washing his hands, and his bread tasted sweet. He traced it back to his lab bench."
+      }
     },
     {
       "number": 22,
       "title": "Lister and the Clean Operation",
       "covers": "Joseph Lister read Pasteur's work on germs and started spraying carbolic acid in his operating theatre in Glasgow, and his patients stopped dying.",
-      "source": "Histories of science, the original papers where available, and reputable science journalism"
+      "source": "Histories of science, the original papers where available, and reputable science journalism",
+      "script": {
+        "file": "CONTENT/Eureka-Tales/Scripts/Shorts/022-lister-and-the-clean-operation.txt",
+        "title": "Lister and the Clean Operation",
+        "description": "In the 1860s, nearly half of patients who had a limb amputated in some hospitals died afterwards. A surgeon in Glasgow read about germs, and tried something new."
+      }
     },
     {
       "number": 23,
       "title": "Apollo 13: Successful Failure",
       "covers": "In 1970 an oxygen tank exploded on the way to the Moon, and the crew and engineers had to improvise a way home with a lunar lander.",
-      "source": "Histories of science, the original papers where available, and reputable science journalism"
+      "source": "Histories of science, the original papers where available, and reputable science journalism",
+      "script": {
+        "file": "CONTENT/Eureka-Tales/Scripts/Shorts/023-apollo-13-successful-failure.txt",
+        "title": "Apollo 13: The Successful Failure",
+        "description": "In April 1970, an explosion crippled a spacecraft on the way to the Moon. Three astronauts and an army of engineers had four days to bring them home."
+      }
     },
     {
       "number": 24,

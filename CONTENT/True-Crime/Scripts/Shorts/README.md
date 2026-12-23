@@ -47,9 +47,15 @@ Map `crime-files-shorts`, format `case-short`. Attached with `scripts/attach-scr
 | crime-files-shorts/18 | The St Valentine's Day Massacre | 018-the-st-valentines-day-massacre.txt | 374 |
 | crime-files-shorts/19 | Klaus Fuchs: The Atomic Spy | 019-klaus-fuchs-the-atomic-spy.txt | 374 |
 | crime-files-shorts/20 | Oscar Slater: Eighteen Years for Nothing | 020-oscar-slater-eighteen-years-for-nothing.txt | 358 |
+| crime-files-shorts/21 | Hatton Garden: The Pensioners' Heist | 021-hatton-garden-heist.txt | 377 |
+| crime-files-shorts/22 | The Country That Did Not Exist | 022-the-country-that-did-not-exist.txt | 419 |
+| crime-files-shorts/23 | The Jigsaw Murders | 023-the-jigsaw-murders.txt | 377 |
 
 ### Facts: check before publishing
 
 - Valentine's: 14 Feb 1929, 2122 North Clark Street; seven men (one not a gang member); Gusenberg 14 wounds and 'nobody shot me'; Burke guns matched (Goddard); Capone in Florida; tax conviction 1931; garage demolished 1967; bricks bought by a Canadian businessman (Patey).
 - Fuchs: confession 27 Jan 1950 to Skardon; born 1911; Soviet contact 1941; Los Alamos 1944; Harry Gold in Santa Fe; Soviet test 1949; Old Bailey 1 March 1950, trial under 90 minutes, 14 years; released 1959; died 1988.
 - Slater: Marion Gilchrist murdered 21 Dec 1908, aged 82; maid Helen Lambie; brooch pawned before the murder; Edinburgh trial May 1909, majority verdict; reprieve two days before; Conan Doyle 1912 book; Trench dismissed; false-teeth message 1925; released 1927, conviction quashed 1928; 6,000 pounds.
+- crime-files-shorts/21: Hatton Garden: ages (Reader 76, Perkins 67, Collins 75, Jones 60), 72 boxes, alarm unanswered, Collins' Mercedes, arrests May 2015, Basil caught 2018
+- crime-files-shorts/22: Poyais: Honduras Packet Sept 1822 ~70 settlers, Kennersley Castle Jan 1823 ~200, 200,000 pound loan, ~180 of ~250 died, Paris fraud trial 1826 acquittal, died Caracas 1845
+- crime-files-shorts/23: Jigsaw: found 29 Sept 1935 near Moffat, Isabella 34 and Mary 20, Glaister and Brash, Sunday Graphic Lancaster edition, superimposition, Manchester trial March 1936, hanged May 1936

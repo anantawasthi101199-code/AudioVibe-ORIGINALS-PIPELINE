@@ -47,9 +47,15 @@ Map `eureka-shorts`, format `science-short`. Attached with `scripts/attach-scrip
 | eureka-shorts/18 | Pavlov's Dogs | 018-pavlovs-dogs.txt | 382 |
 | eureka-shorts/19 | How We Learned to Forecast the Weather | 019-how-we-learned-to-forecast-the-weather.txt | 391 |
 | eureka-shorts/20 | How the Pyramids Were Built | 020-how-the-pyramids-were-built.txt | 402 |
+| eureka-shorts/21 | The Sweet Hands: How Saccharin Was Found | 021-saccharin-sweet-hands.txt | 354 |
+| eureka-shorts/22 | Lister and the Clean Operation | 022-lister-and-the-clean-operation.txt | 416 |
+| eureka-shorts/23 | Apollo 13: The Successful Failure | 023-apollo-13-successful-failure.txt | 470 |
 
 ### Facts: check before publishing
 
 - Pavlov: Nobel 1904; metronome and buzzer more than bell; died 1936 aged 86; the 1935 dog monument at the Institute of Experimental Medicine, his own suggestion.
 - FitzRoy: Met office 1854; Royal Charter Oct 1859 about 450 dead, about 133 ships lost; storm warnings Feb 1861; first Times forecast 1 Aug 1861; coined 'forecast'; died April 1865; forecasts stopped then restored; sea area renamed FitzRoy 2002.
 - Pyramids: about 2.3m blocks; Khufu about 2560 BC; Lehner and Hawass workers' town; Tallet 2013 Wadi al-Jarf papyri and Merer's diary; wet sand study 2014; Hatnub ramp 2018; 'Friends of Khufu' gang name.
+- eureka-shorts/21: Saccharin: 1879 Johns Hopkins, joint paper, Fahlberg patent and German factory, WWI rationing
+- eureka-shorts/22: Lister: Pasteur 1865, Carlisle carbolic, James Greenlees 12 Aug 1865 aged 11, six weeks, 1867 paper, ~45% to ~15% amputation mortality, Listerine 1879
+- eureka-shorts/23: Apollo 13: 13 April 1970, 'Okay, Houston, we've had a problem here', CO2 box materials, splashdown 17 April near Samoa, tank damage cause

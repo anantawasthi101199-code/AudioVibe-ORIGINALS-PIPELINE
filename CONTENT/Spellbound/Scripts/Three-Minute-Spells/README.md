@@ -17,3 +17,6 @@
 | spellbound-shorts/7 | The Lifeguard Who Never Swims | 007-the-lifeguard-who-never-swims.txt | 424 |
 | spellbound-shorts/8 | The Ghost Who Paid Rent | 008-the-ghost-who-paid-rent.txt | 403 |
 | spellbound-shorts/9 | The Love Potion | 009-the-love-potion.txt | 397 |
+| spellbound-shorts/10 | Swap Day | 010-swap-day.txt | 376 |
+| spellbound-shorts/11 | The Queen's Guard | 011-the-queens-guard.txt | 480 |
+| spellbound-shorts/12 | The Robot Who Lied | 012-the-robot-who-lied.txt | 432 |

@@ -248,19 +248,34 @@
       "number": 21,
       "title": "Hatton Garden: The Pensioners' Heist",
       "covers": "Over an Easter weekend in 2015, a gang of men in their sixties and seventies drilled through a vault wall in London's jewellery quarter.",
-      "source": "court records, contemporary newspaper reporting and published histories of the case"
+      "source": "court records, contemporary newspaper reporting and published histories of the case",
+      "script": {
+        "file": "CONTENT/True-Crime/Scripts/Shorts/021-hatton-garden-heist.txt",
+        "title": "Hatton Garden: The Pensioners' Heist",
+        "description": "Over Easter 2015 a gang of men in their sixties and seventies drilled through a London vault wall. Their own habits brought them down."
+      }
     },
     {
       "number": 22,
       "title": "The Country That Did Not Exist",
       "covers": "In the 1820s Gregor MacGregor sold land, titles and passage to Poyais, a Central American country he had invented, and settlers sailed to find it.",
-      "source": "court records, contemporary newspaper reporting and published histories of the case"
+      "source": "court records, contemporary newspaper reporting and published histories of the case",
+      "script": {
+        "file": "CONTENT/True-Crime/Scripts/Shorts/022-the-country-that-did-not-exist.txt",
+        "title": "The Country That Did Not Exist",
+        "description": "In 1822, hundreds of Scots paid for land in a rich new country called Poyais. They sailed across the ocean to find it. It had never existed."
+      }
     },
     {
       "number": 23,
       "title": "The Jigsaw Murders",
       "covers": "In 1935 body parts were found in a Scottish ravine, and scientists rebuilt the victims from them, using a photograph to prove who one of them was.",
-      "source": "court records, contemporary newspaper reporting and published histories of the case"
+      "source": "court records, contemporary newspaper reporting and published histories of the case",
+      "script": {
+        "file": "CONTENT/True-Crime/Scripts/Shorts/023-the-jigsaw-murders.txt",
+        "title": "The Jigsaw Murders",
+        "description": "In 1935, remains were found in a Scottish ravine, cut up so nobody could recognise them. Scientists put two women back together and gave them their names."
+      }
     },
     {
       "number": 24,

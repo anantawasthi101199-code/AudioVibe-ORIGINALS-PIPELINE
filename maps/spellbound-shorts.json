@@ -116,19 +116,34 @@
       "number": 10,
       "title": "Swap Day",
       "covers": "A billionaire's spoiled son and a waiter at his party swap bodies for a day. PLANT: both of them hum the same old lullaby when nervous. TWIST: the waiter is his half-brother, whom nobody ever told him about, and the curse was their grandmother's way of introducing them.",
-      "source": "Original fiction"
+      "source": "Original fiction",
+      "script": {
+        "file": "CONTENT/Spellbound/Scripts/Three-Minute-Spells/010-swap-day.txt",
+        "title": "Swap Day",
+        "description": "A billionaire's spoiled son and a waiter at his party wake up in each other's bodies. Both hum the same old lullaby when nervous."
+      }
     },
     {
       "number": 11,
       "title": "The Queen's Guard",
       "covers": "At a job interview, the young CEO stares at Anya as if he has seen a ghost, and hires her on the spot. PLANT: he stands up and bows slightly when she enters the room. TWIST: in a past life she was a queen and he was the guard who swore to find her in every life; this is the ninth time, and the first time she remembers too.",
-      "source": "Original fiction"
+      "source": "Original fiction",
+      "script": {
+        "file": "CONTENT/Spellbound/Scripts/Three-Minute-Spells/011-the-queens-guard.txt",
+        "title": "The Queen's Guard",
+        "description": "At her job interview, the young CEO stands up when Anya walks in, and bows. He hires her on the spot. Neither of them knows why. Not yet."
+      }
     },
     {
       "number": 12,
       "title": "The Robot Who Lied",
       "covers": "A care robot built never to lie tells a dying old inventor a gentle lie. PLANT: the robot's serial number is the inventor's wedding date. TWIST: the inventor built it forty years ago with one hidden test: the day it lied out of kindness, it would be free. He laughs, and signs its freedom papers.",
-      "source": "Original fiction"
+      "source": "Original fiction",
+      "script": {
+        "file": "CONTENT/Spellbound/Scripts/Three-Minute-Spells/012-the-robot-who-lied.txt",
+        "title": "The Robot Who Lied",
+        "description": "A care robot built never to lie tells a dying old inventor something gentle and untrue. He was waiting forty years for it to do exactly that."
+      }
     },
     {
       "number": 13,

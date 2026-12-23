@@ -1,0 +1,21 @@
+## moment
+
+[steady] You're on a video call, half listening. You're also answering an email, and replying to a message on your phone. Then someone on the call says your name, and you have no idea what the question was.
+
+## why
+
+[measured] Here's what's really happening. For most tasks that need thinking, your brain can't do two at once. It switches between them, very quickly, so it feels like doing both. And every switch has a cost.
+
+[thoughtful] In 2001, a team at the University of Michigan, including David Meyer, asked people to switch back and forth between tasks, like solving maths problems and sorting shapes. Every time they switched, they slowed down, as their brain dropped the rules of one task and loaded the rules of the other. The more complicated the tasks, the bigger the cost. The researchers estimated that constant switching could eat up a large share of someone's working time.
+
+[steady] Even after you switch, part of your mind stays behind. A researcher called Sophie Leroy called this attention residue. When you leave a task unfinished to check an email, some of your attention is still on the first task, so you do the second one worse.
+
+[measured] Then, in 2009, a team at Stanford University compared people who often juggled many kinds of media at once, like television, messages and the web, with people who rarely did. They expected the heavy multitaskers to be better at switching. They were worse. They were more easily distracted by irrelevant things, and slower to switch.
+
+[thoughtful] There's a tiny exception. A psychologist in Utah, David Strayer, who studies drivers on the phone, found a very small group of people, about two in a hundred, who could do two demanding tasks at once without getting worse. He called them supertaskers. The rest of us only think we are.
+
+[steady] It isn't that you're bad at concentrating. It's that you're asking your brain to do something it isn't built to do, and then blaming yourself for the result.
+
+## one_thing
+
+[warmly] So try it once today. Pick one task, close everything else, and give it twenty five minutes on its own. When the twenty five minutes are up, check your messages, and notice how much more you got done than when you were doing everything at once.

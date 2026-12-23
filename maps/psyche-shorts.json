@@ -140,19 +140,34 @@
       "number": 12,
       "title": "Why You Feel Nervous Before Good Things",
       "covers": "Why excitement and nerves feel almost the same in the body, and how naming it as excitement helps.",
-      "source": "Peer-reviewed psychology research, NHS guidance where relevant, and reputable psychology writing"
+      "source": "Peer-reviewed psychology research, NHS guidance where relevant, and reputable psychology writing",
+      "script": {
+        "file": "CONTENT/Psyche-Session/Scripts/Shorts/012-nervous-before-good-things.txt",
+        "title": "Why You Feel Nervous Before Good Things",
+        "description": "Why excitement and nerves feel almost the same in your body, and why calling it excitement can help."
+      }
     },
     {
       "number": 13,
       "title": "Attachment Styles Explained",
       "covers": "Secure, anxious and avoidant: what attachment research actually says about adults, and what it does not.",
-      "source": "Peer-reviewed psychology research, NHS guidance where relevant, and reputable psychology writing"
+      "source": "Peer-reviewed psychology research, NHS guidance where relevant, and reputable psychology writing",
+      "script": {
+        "file": "CONTENT/Psyche-Session/Scripts/Shorts/013-attachment-styles-explained.txt",
+        "title": "Attachment Styles Explained",
+        "description": "Secure, anxious, avoidant: you have probably seen the quizzes. What attachment research really says about grown-up relationships, and what it does not."
+      }
     },
     {
       "number": 14,
       "title": "The Myth of Multitasking",
       "covers": "Why the brain switches between tasks instead of doing them at once, and what that costs.",
-      "source": "Peer-reviewed psychology research, NHS guidance where relevant, and reputable psychology writing"
+      "source": "Peer-reviewed psychology research, NHS guidance where relevant, and reputable psychology writing",
+      "script": {
+        "file": "CONTENT/Psyche-Session/Scripts/Shorts/014-the-myth-of-multitasking.txt",
+        "title": "The Myth of Multitasking",
+        "description": "You think you are doing three things at once. Your brain is actually switching between them very fast, and every switch costs you something."
+      }
     },
     {
       "number": 15,
