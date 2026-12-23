@@ -238,7 +238,8 @@
             "file": "CONTENT/Buisness-Decoded/Scripts/Business-by-Country/19-ford-moving-assembly-line.txt",
             "title": "Ford: The Line That Changed Making Things",
             "description": "In 1908 a car cost more than most American families earned in two years. Henry Ford made one that his own workers could buy, and changed how almost everything is made."
-          }
+          },
+          "image": "CONTENT/Buisness-Decoded/Images/Business-by-Country/19.jpg"
         },
         {
           "number": 20,
@@ -320,7 +321,8 @@
             "file": "CONTENT/Buisness-Decoded/Scripts/Business-by-Country/29-shopify-snowboard-shop.txt",
             "title": "Shopify: The Snowboard Shop That Grew Up",
             "description": "In 2004 a young programmer in Ottawa could not find decent software to sell snowboards online, so he wrote his own. Millions of businesses now run on it."
-          }
+          },
+          "image": "CONTENT/Buisness-Decoded/Images/Business-by-Country/29.jpg"
         },
         {
           "number": 30,

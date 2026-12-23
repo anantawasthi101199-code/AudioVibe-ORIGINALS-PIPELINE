@@ -54,7 +54,8 @@
             "file": "CONTENT/Hidden-History/Scripts/Hidden-History/04-the-last-mughal-emperor.txt",
             "title": "The Last Mughal Emperor",
             "description": "In May 1857, rebel soldiers rode into Delhi and woke an 81 year old poet in the Red Fort. They wanted him to be their emperor. It cost him everything."
-          }
+          },
+          "image": "CONTENT/Hidden-History/Images/Hidden-History/04.jpg"
         },
         {
           "number": 5,
@@ -141,7 +142,8 @@
             "file": "CONTENT/Hidden-History/Scripts/Hidden-History/12-cleopatra-last-pharaoh.txt",
             "title": "Cleopatra: The Last Pharaoh",
             "description": "At twenty one, Cleopatra had herself smuggled past an army to meet Julius Caesar. For twenty years she played Rome's most powerful men to keep Egypt free."
-          }
+          },
+          "image": "CONTENT/Hidden-History/Images/Hidden-History/12.jpg"
         },
         {
           "number": 13,

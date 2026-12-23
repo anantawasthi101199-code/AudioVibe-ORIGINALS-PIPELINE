@@ -54,7 +54,8 @@
             "file": "CONTENT/Spellbound/Scripts/Spellbound-Serials/04-the-stepsisters-trap.txt",
             "title": "The Stepsister's Trap",
             "description": "Celeste arrives at the castle wearing Mira's stolen necklace, all smiles. By evening, Mira is on trial before the whole pack for a theft she did not commit."
-          }
+          },
+          "image": "CONTENT/Spellbound/Images/Spellbound-Serials/04.jpg"
         },
         {
           "number": 5,
@@ -145,7 +146,8 @@
             "file": "CONTENT/Spellbound/Scripts/Spellbound-Serials/14-glowing-lies.txt",
             "title": "Glowing Lies",
             "description": "Zoe demands the truth from the man in her attic, and every time he lies, his freckles light up. So he tells her everything, and the clock on his wrist jumps."
-          }
+          },
+          "image": "CONTENT/Spellbound/Images/Spellbound-Serials/14.jpg"
         },
         {
           "number": 15,

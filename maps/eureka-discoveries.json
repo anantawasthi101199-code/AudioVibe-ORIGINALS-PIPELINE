@@ -134,7 +134,8 @@
             "file": "CONTENT/Eureka-Tales/Scripts/Discoveries/10-newton-pull-of-everything.txt",
             "title": "Newton and the Pull of Everything",
             "description": "Why does an apple fall but the Moon stays up? A young man hiding from the plague asked that question, and it took him twenty years to answer it."
-          }
+          },
+          "image": "CONTENT/Eureka-Tales/Images/Discoveries/10.jpg"
         },
         {
           "number": 11,
@@ -289,7 +290,8 @@
             "file": "CONTENT/Eureka-Tales/Scripts/Discoveries/26-darwin-and-the-finches.txt",
             "title": "Darwin and the Finches",
             "description": "A young man sailed round the world, came home with a box of small brown birds, and did not even label them properly. They helped change how we see all life."
-          }
+          },
+          "image": "CONTENT/Eureka-Tales/Images/Discoveries/26.jpg"
         },
         {
           "number": 27,

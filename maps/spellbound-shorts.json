@@ -121,7 +121,8 @@
         "file": "CONTENT/Spellbound/Scripts/Three-Minute-Spells/010-swap-day.txt",
         "title": "Swap Day",
         "description": "A billionaire's spoiled son and a waiter at his party wake up in each other's bodies. Both hum the same old lullaby when nervous."
-      }
+      },
+      "image": "CONTENT/Spellbound/Images/Three-Minute-Spells/010.jpg"
     },
     {
       "number": 11,
@@ -132,7 +133,8 @@
         "file": "CONTENT/Spellbound/Scripts/Three-Minute-Spells/011-the-queens-guard.txt",
         "title": "The Queen's Guard",
         "description": "At her job interview, the young CEO stands up when Anya walks in, and bows. He hires her on the spot. Neither of them knows why. Not yet."
-      }
+      },
+      "image": "CONTENT/Spellbound/Images/Three-Minute-Spells/011.jpg"
     },
     {
       "number": 12,
@@ -143,7 +145,8 @@
         "file": "CONTENT/Spellbound/Scripts/Three-Minute-Spells/012-the-robot-who-lied.txt",
         "title": "The Robot Who Lied",
         "description": "A care robot built never to lie tells a dying old inventor something gentle and untrue. He was waiting forty years for it to do exactly that."
-      }
+      },
+      "image": "CONTENT/Spellbound/Images/Three-Minute-Spells/012.jpg"
     },
     {
       "number": 13,

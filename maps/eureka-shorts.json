@@ -253,7 +253,8 @@
         "file": "CONTENT/Eureka-Tales/Scripts/Shorts/021-saccharin-sweet-hands.txt",
         "title": "The Sweet Hands: How Saccharin Was Found",
         "description": "In 1879 a chemist sat down to dinner without washing his hands, and his bread tasted sweet. He traced it back to his lab bench."
-      }
+      },
+      "image": "CONTENT/Eureka-Tales/Images/Shorts/021.jpg"
     },
     {
       "number": 22,
@@ -264,7 +265,8 @@
         "file": "CONTENT/Eureka-Tales/Scripts/Shorts/022-lister-and-the-clean-operation.txt",
         "title": "Lister and the Clean Operation",
         "description": "In the 1860s, nearly half of patients who had a limb amputated in some hospitals died afterwards. A surgeon in Glasgow read about germs, and tried something new."
-      }
+      },
+      "image": "CONTENT/Eureka-Tales/Images/Shorts/022.jpg"
     },
     {
       "number": 23,
@@ -275,7 +277,8 @@
         "file": "CONTENT/Eureka-Tales/Scripts/Shorts/023-apollo-13-successful-failure.txt",
         "title": "Apollo 13: The Successful Failure",
         "description": "In April 1970, an explosion crippled a spacecraft on the way to the Moon. Three astronauts and an army of engineers had four days to bring them home."
-      }
+      },
+      "image": "CONTENT/Eureka-Tales/Images/Shorts/023.jpg"
     },
     {
       "number": 24,
