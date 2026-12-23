@@ -105,7 +105,12 @@
           "number": 9,
           "title": "Sultana Daku: The Bandit of the Terai Forests",
           "covers": "In the early 1920s, the bandit Sultana and his gang robbed travellers and wealthy households across the forests and villages of the United Provinces, in today's Uttar Pradesh, and became a folk hero to some. The episode follows his gang, the special force under Frederick Young sent to catch him, the help Young got from the hunter Jim Corbett, Sultana's capture in 1923, his trial and his hanging in 1924. It separates the legend of the gentleman robber from what the court records show.",
-          "source": "Jim Corbett, My India (1952), the chapter Sultana: India's Robin Hood; colonial court and police records; later historical accounts."
+          "source": "Jim Corbett, My India (1952), the chapter Sultana: India's Robin Hood; colonial court and police records; later historical accounts.",
+          "script": {
+            "file": "CONTENT/True-Crime/Scripts/India-True-Crime/09-sultana-daku.txt",
+            "title": "Sultana Daku: The Bandit of the Terai",
+            "description": "In the 1920s a bandit called Sultana robbed the rich across the forests of northern India, and some called him a hero. A police officer and a famous hunter went into the jungle to catch him."
+          }
         },
         {
           "number": 10,

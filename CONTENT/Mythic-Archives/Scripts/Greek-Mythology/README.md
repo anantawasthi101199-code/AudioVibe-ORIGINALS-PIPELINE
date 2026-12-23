@@ -6,6 +6,7 @@
 | Map item | Title | File | Words (spoken) |
 |---|---|---|---|
 | greek-mythology/1 | Before the Gods: The Great Gap | 01-before-the-gods-chaos.txt | 958 |
+| greek-mythology/2 | Gaia and Uranus: The First Divine Family | 02-gaia-and-uranus.txt | 1109 |
 
 ### Facts: check before publishing
 

@@ -27,7 +27,9 @@ Chosen for closed cases only: every accused named was convicted, acquitted, has 
 | Map item | Title | File | Words (spoken) |
 |---|---|---|---|
 | `india-true-crime/6` | Jessica Lal: The Case the Public Reopened | `06-jessica-lal.txt` | 1430 |
+| `india-true-crime/9` | Sultana Daku: The Bandit of the Terai | `09-sultana-daku.txt` | 1194 |
 
 ### Facts: check before publishing
 
 - Jessica Lal: shot around 2am on Friday 30 April 1999 at Tamarind Court, Qutub Colonnade, Mehrauli; aged 34; the thousand-rupee offer; first shot into the ceiling; silver Tata Safari found abandoned; Manu Sharma in custody about a week later (exact date and place not given); charges filed August 1999; Shayan Munshi's 2001 Hindi-statement retraction and two-guns claim; trial court acquitted all nine on 21 February 2006; the "No One Killed Jessica" front page (Times of India, check); India Gate candle vigil (date not given); Tehelka sting September 2006, as alleged; High Court conviction 18 December 2006, life sentence two days later, Vikas Yadav and one other convicted of destroying evidence; Supreme Court upheld 19 April 2010; perjury proceedings; released June 2020 on the sentence review board's recommendation; Sabrina's 2018 forgiveness letter; film 2011.
+- india-true-crime/9: Sultana: Bhantu community and Najibabad settlement, gang size up to ~100, Young's force ~300 men in 1923, Corbett's role per My India, capture 14 Dec 1923 near Najibabad, murder convictions, hanged July 1924 at Haldwani aged ~30, Young paid for son's education in England, Act repealed 1949

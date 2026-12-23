@@ -284,7 +284,12 @@
           "number": 26,
           "title": "Darwin and the Finches",
           "covers": "A young naturalist's five-year voyage on HMS Beagle gave him the clues, and it took him twenty more years to publish what they meant.",
-          "source": "Darwin, The Voyage of the Beagle and On the Origin of Species (1859)"
+          "source": "Darwin, The Voyage of the Beagle and On the Origin of Species (1859)",
+          "script": {
+            "file": "CONTENT/Eureka-Tales/Scripts/Discoveries/26-darwin-and-the-finches.txt",
+            "title": "Darwin and the Finches",
+            "description": "A young man sailed round the world, came home with a box of small brown birds, and did not even label them properly. They helped change how we see all life."
+          }
         },
         {
           "number": 27,

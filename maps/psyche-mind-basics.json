@@ -284,7 +284,12 @@
           "number": 26,
           "title": "Burnout: More Than Being Tired",
           "covers": "What burnout is, the three signs researchers look for, and why rest alone does not always fix it.",
-          "source": "Maslach's burnout research and the WHO description of burnout"
+          "source": "Maslach's burnout research and the WHO description of burnout",
+          "script": {
+            "file": "CONTENT/Psyche-Session/Scripts/How-Your-Mind-Works/26-burnout-more-than-tired.txt",
+            "title": "Burnout: More Than Being Tired",
+            "description": "A long weekend used to fix it. Now you come back as tired as you left. Why burnout is different from tiredness, and why rest alone often is not enough."
+          }
         },
         {
           "number": 27,

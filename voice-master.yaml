@@ -105,6 +105,20 @@ channels:
       friend explaining over coffee, not a presenter selling anything.
     # Names from the Business by Country scripts, series 1 (India), 2026-10-13.
     pronounce:
+      - word: Tobias Lütke
+        sayAs: toh-BEE-us LOOT-kuh
+      - word: Lütke
+        sayAs: LOOT-kuh
+      - word: Tobi
+        sayAs: TOH-bee
+      - word: Weinand
+        sayAs: VY-nunt
+      - word: Koblenz
+        sayAs: KOH-blents
+      - word: Snowdevil
+        sayAs: SNOH-dev-ul
+      - word: Shopify
+        sayAs: SHOP-ih-fy
       - word: Malcomson
         sayAs: MAL-kum-sun
       - word: Dearborn
@@ -926,6 +940,18 @@ channels:
       with names and dates; the wonder is in what happened, not in the voice
       performing it.
     pronounce:
+      - word: Galápagos
+        sayAs: guh-LAP-uh-gus
+      - word: FitzRoy
+        sayAs: FITS-roy
+      - word: Henslow
+        sayAs: HENZ-loh
+      - word: Malthus
+        sayAs: MAL-thus
+      - word: Shrewsbury
+        sayAs: SHROHZ-bree
+      - word: Daphne Major
+        sayAs: DAF-nee MAY-jer
       - word: Woolsthorpe
         sayAs: WOOLS-thorp
       - word: Stukeley
@@ -1933,6 +1959,28 @@ channels:
       name and a life, said with care. No performed dread, no ominous pauses
       the facts have not earned.
     pronounce:
+      - word: Terai
+        sayAs: teh-RYE
+      - word: Sultana
+        sayAs: sool-TAH-nuh
+      - word: Bhantu
+        sayAs: BHUN-too
+      - word: Najibabad
+        sayAs: nuh-JEE-bah-bahd
+      - word: Bijnor
+        sayAs: BIJ-nor
+      - word: Uttar Pradesh
+        sayAs: OOT-ur pruh-DESH
+      - word: Nainital
+        sayAs: NY-nee-tahl
+      - word: Haldwani
+        sayAs: hul-DWAH-nee
+      - word: dacoity
+        sayAs: duh-KOY-tee
+      - word: dacoits
+        sayAs: duh-KOYTS
+      - word: dacoit
+        sayAs: duh-KOYT
       - word: Leppings Lane
         sayAs: LEP-ingz Lane
       - word: Duckenfield
@@ -2464,6 +2512,26 @@ channels:
       after a beat of silence. Tells it from inside the world of the story,
       never amused by the people who told it and never a movie-trailer voice.
     pronounce:
+      - word: Uranus
+        sayAs: YOOR-uh-nus
+      - word: Cronus
+        sayAs: KROH-nus
+      - word: Oceanus
+        sayAs: oh-SEE-uh-nus
+      - word: Hyperion
+        sayAs: hy-PEER-ee-un
+      - word: Themis
+        sayAs: THEE-mis
+      - word: Mnemosyne
+        sayAs: nee-MOS-ih-nee
+      - word: Rhea
+        sayAs: REE-uh
+      - word: Cyclopes
+        sayAs: sy-KLOH-peez
+      - word: Kythera
+        sayAs: KITH-er-uh
+      - word: Aphrodite
+        sayAs: af-roh-DY-tee
       - word: Shakti Peethas
         sayAs: SHUK-tee PEE-tuhz
       - word: shakti peetha
@@ -3747,6 +3815,10 @@ channels:
       hard. Kind without pity: the steadiness of the voice is part of what
       helps.
     pronounce:
+      - word: Freudenberger
+        sayAs: FROY-den-ber-ger
+      - word: Maslach
+        sayAs: MAZ-lack
       - word: Kübler-Ross
         sayAs: KOO-bler ROSS
       - word: Bonanno

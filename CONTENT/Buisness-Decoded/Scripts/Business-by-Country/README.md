@@ -81,6 +81,7 @@ The harder Indian names are in the `business-decoded` `pronounce` list in
 | `business-by-country/12` | Rolls-Royce: Two Men and a Perfect Engine | `12-rolls-royce.txt` | 1092 |
 | `business-by-country/13` | Virgin: The Brand That Kept Moving On | `13-virgin.txt` | 1126 |
 | `business-by-country/19` | Ford: The Line That Changed Making Things | `19-ford-moving-assembly-line.txt` | 1590 |
+| `business-by-country/29` | Shopify: The Snowboard Shop That Grew Up | `29-shopify-snowboard-shop.txt` | 1188 |
 
 ### Facts: check before publishing
 
@@ -88,3 +89,4 @@ The harder Indian names are in the `business-decoded` `pronounce` list in
 - Rolls-Royce: the 20 pound start in 1884; lunch 4 May 1904 at the Midland Hotel; Rolls killed 12 July 1910; bankruptcy 4 February 1971; car split 1973; BMW from 2003 at Goodwood; about 671m pound settlement in 2017; about 9,000 jobs cut in 2020.
 - Virgin: Student at 16; 1971 tax arrest and settlement; Tubular Bells 1973; first Virgin Atlantic flight June 1984, Gatwick to Newark; BA dirty-tricks damages 1993; Virgin Records to EMI for about 560m pounds in 1992; Alsbury 2014; Branson's flight July 2021; Virgin Orbit 2023; Delta's stake.
 - business-by-country/19: Ford: Quadricycle 1896 (wall knocked out), $28,000 from 12 investors 1903, Model T $850 Oct 1908, magneto 20 to 13 min, chassis 12.5 h to 93 min, 1913 hiring of ~50,000 for ~14,000 jobs, $5 day Jan 1914, Model T ~$300 mid-1920s, ~15 million by 1927, Selden patent case won 1911, F-Series 40+ years
+- business-by-country/29: Shopify: Lutke born 1980 Koblenz, left school at 16 for apprenticeship, Ottawa 2002, Snowdevil Nov 2004 after ~2 months of coding, Shopify launch June 2006, Lake left 2008, app store 2009, ~$7M 2010 round, Shopify Payments 2013, IPO May 2015, most valuable Canadian company 2020, ~10% layoffs 2022, ~20% cuts and logistics sale 2023, 170+ countries

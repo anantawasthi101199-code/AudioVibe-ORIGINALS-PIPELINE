@@ -1,0 +1,61 @@
+## opening
+
+[warmly] This is the story of how Charles Darwin came to understand that living things change over time, and how a handful of small brown birds from the Galápagos Islands helped him see it. It happened between 1831, when he set sail on a five year voyage round the world, and 1859, when he finally published his idea in a book called On the Origin of Species.
+
+[steady] Before Darwin, most people in Europe believed that every kind of animal and plant had been created separately, exactly as it is now, and had never changed. A finch was a finch. A tortoise was a tortoise. They were made that way at the beginning, and that was that.
+
+[thoughtful] Darwin showed that living things change, very slowly, over many generations, and that all life on earth is related, like one enormous family tree. And he worked out how it happens, by a process he called natural selection.
+
+[warmly] By the end of this, you'll know what Darwin actually saw on the voyage, why he nearly missed the most important clue, and why he kept his idea secret for twenty years, until a letter arrived that forced his hand.
+
+## before
+
+[steady] There are five people in this story. Charles Darwin, the young naturalist. Robert FitzRoy, the captain of his ship. John Gould, a bird expert in London. Alfred Russel Wallace, a collector on the other side of the world. And Emma, Darwin's wife.
+
+[warmly] Charles Darwin was born on the twelfth of February, 1809, in Shrewsbury, a market town in the west of England. His family was rich. His father was a doctor and wanted Charles to be one too. So at sixteen he was sent to study medicine in Edinburgh. He hated it. He couldn't bear watching operations, which in those days were done without anaesthetic, and he left.
+
+[steady] His father then sent him to Cambridge, to train to be a clergyman. Darwin spent most of his time there collecting beetles. Once, he had a beetle in each hand and saw a third rare one, so he popped one of them into his mouth to free a hand. It squirted something burning onto his tongue, and he lost all three.
+
+[curious] But at Cambridge he became friends with a professor of botany, John Henslow, who saw that this beetle-mad young man was a born naturalist. In 1831, Henslow heard that a navy ship, HMS Beagle, was going to sail round the world mapping coastlines, and its captain wanted a gentleman companion who could study nature along the way. He recommended Darwin.
+
+[steady] The captain was Robert FitzRoy, who was only twenty six. On the twenty seventh of December, 1831, the Beagle sailed from Plymouth. The trip was supposed to take two years. It took five.
+
+[thoughtful] Darwin was seasick for much of it. But when the ship was ashore, he was in heaven. In South America he rode with cowboys, climbed the Andes, and dug fossil bones of huge extinct animals out of cliffs. Some of them looked like giant versions of animals still living nearby. He wondered why.
+
+[curious] Then, in September 1835, the Beagle reached the Galápagos Islands. They are a cluster of volcanic islands in the Pacific Ocean, about a thousand kilometres off the coast of South America. They were bare and black, covered in old lava, with giant tortoises lumbering among the cactuses and iguanas basking on the rocks.
+
+## wrong
+
+[steady] Darwin spent five weeks there. He collected plants, rocks, lizards, insects and birds. Among the birds were a lot of small, dull-coloured ones with different shaped beaks. Some had thick, heavy beaks like nutcrackers. Some had thin, pointed beaks. He thought they were a mix of different kinds of birds, finches, wrens, blackbirds. He packed them away.
+
+[measured] And here is the mistake. Darwin didn't carefully label which island each little bird came from. He didn't think it mattered.
+
+[thoughtful] Then a man told him something that should have made him stop. The vice-governor of the islands, an Englishman named Nicholas Lawson, said he could tell which island any giant tortoise came from just by looking at the shape of its shell. Darwin noted it down. He also noticed that the mockingbirds on different islands looked slightly different, and those he did label. But he didn't yet see what it meant. The Beagle sailed on.
+
+[steady] It sailed on round the world, to Tahiti, New Zealand, Australia and round the tip of Africa. On the second of October, 1836, Darwin landed back in England, nearly five years after he had left, with crates of specimens.
+
+[curious] In January 1837, he handed over his birds to John Gould, the best bird expert in London. A few weeks later, Gould told him something astonishing. All those small brown birds, the nutcracker beaks and the thin beaks, were not a mix of different kinds of birds at all. They were all finches. About a dozen different species of finch, each one new to science, and all found nowhere else on earth.
+
+[thoughtful] Darwin was stunned. Why would one small group of islands have so many different finches, each with its own beak? And now he badly wanted to know which island each one came from, and he had not written it down. He had to borrow the carefully labelled birds that Captain FitzRoy and the ship's crew had collected, to work it out.
+
+## payoff
+
+[steady] Here's what it pointed to. Long ago, a few finches from the mainland must have reached the islands, perhaps blown out to sea by a storm. Over many, many generations, on different islands with different food, their descendants changed. On islands with hard seeds, birds with thicker beaks did better. Where there were insects, thinner beaks did better. Slowly, one kind of finch had become many.
+
+[thoughtful] In a private notebook in 1837, Darwin drew a little branching tree, with lines splitting off from one trunk, and above it he wrote two words. I think. All life, he was starting to believe, was one big tree.
+
+[steady] The question was how. In 1838 he read a book by a writer called Thomas Malthus, about how populations grow faster than their food supply, so that many die. And Darwin saw it. In every generation, far more animals are born than can survive. The ones that happen to be a little better suited, a better beak, a faster leg, are more likely to live and have young, and pass that advantage on. Over thousands of generations, those small differences add up. That was natural selection.
+
+[measured] And then he did nothing with it, in public, for twenty years. He wrote it all down privately in 1844. He told his close friend, a botanist, that admitting it felt like confessing a murder, because he knew how much it would upset religious people, including his own beloved wife, Emma. Instead he spent eight years studying barnacles, building up his reputation, and gathering more and more evidence.
+
+[steady] Then, in June 1858, a letter arrived from the other side of the world. It came from Alfred Russel Wallace, a younger collector working in the islands of what is now Indonesia. In it, Wallace described, almost exactly, the idea of natural selection. He had worked it out on his own, during a bout of fever. Darwin was devastated. His twenty years of work could be overtaken in a month.
+
+[measured] His friends arranged for both men's work to be read together at a scientific society in London on the first of July, 1858. Darwin wasn't there. That same week his baby son, Charles, had died of scarlet fever. He was at home, grieving. Then he sat down and wrote his book as fast as he could. On the Origin of Species was published on the twenty fourth of November, 1859. All the copies were taken by booksellers on the first day.
+
+[curious] And here's a surprising thing. The Galápagos finches, the birds most famous for starting it all, are not mentioned by name anywhere in On the Origin of Species. Darwin's evidence was mostly pigeons, plants, barnacles and fossils. The finches became famous later, when others saw them as the perfect example.
+
+## close
+
+[warmly] Just how perfect, nobody knew until much later. In 1973, two scientists, Peter and Rosemary Grant, began going every year to a tiny Galápagos island called Daphne Major, catching and measuring every finch on it. In 1977 a terrible drought hit. Small, soft seeds ran out, and only large, hard seeds were left. Most finches died. The ones that survived had slightly bigger beaks, and so did their chicks. The Grants watched evolution happen in a single year.
+
+[thoughtful] The little brown birds Darwin forgot to label had been doing it all along, right in front of him.

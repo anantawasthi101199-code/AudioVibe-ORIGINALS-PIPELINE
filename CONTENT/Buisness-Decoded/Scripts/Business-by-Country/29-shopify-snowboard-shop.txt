@@ -1,0 +1,53 @@
+## hook
+
+[steady] In the winter of 2004, in Ottawa, Canada, a young German programmer was trying to sell snowboards on the internet. He hated every piece of software he could find to build the shop. So he wrote his own.
+
+[warmly] The snowboards never sold very well. The software did. Today the company that grew out of that little shop is called Shopify, and millions of businesses around the world use it to sell things online, from one woman making candles in her kitchen to some of the biggest brands on earth.
+
+[thoughtful] This is the story of how a snowboard shop turned into Shopify, how it worked out what it was really selling, why its big bet against Amazon paid off, and how it nearly over-reached when the whole world went online at once.
+
+[warmly] Hey, I'm Adrian, and this is Business Decoded.
+
+## beginnings
+
+[warmly] Three people to know. Tobias Lütke, usually called Tobi, the programmer, who runs Shopify to this day. Scott Lake, his first business partner, who started the snowboard shop with him. And Daniel Weinand, a designer who helped build Shopify into a product.
+
+[steady] So let's go back to the very beginning. Tobi Lütke was born in 1980 in Koblenz, a city on the river Rhine in western Germany. As a boy he got a home computer and started rewriting the code of the games on it to make them better. School bored him. At sixteen he left and took an apprenticeship as a programmer, learning on the job in a real company instead of in a classroom.
+
+[thoughtful] In 2002 he moved to Ottawa, the capital of Canada, to be with his girlfriend, Fiona, whom he later married. He loved snowboarding. Ottawa has long, snowy winters. And at the time, snowboards were not easy to buy online.
+
+[curious] So in 2004 he and his friend Scott Lake decided to start an online snowboard shop. They called it Snowdevil. Tobi looked at the software that existed for building an online store, and found it clumsy, expensive and ugly. It was like being given a pile of bricks and told to build a house without any tools.
+
+[steady] Tobi was an early fan of a new programming toolkit called Ruby on Rails, which made it much faster to build websites. So instead of renting someone else's shop software, he spent about two months writing his own from scratch. In November 2004, Snowdevil opened for business. The first snowboards shipped. The shop was running.
+
+## struggle
+
+[steady] But it didn't stay easy for long. Selling snowboards was hard. It was a seasonal business, the margins were small, and big sports stores sold the same boards. Snowdevil made a little money, but it was never going to make anyone rich.
+
+[thoughtful] Something else kept happening, though. Other small shop owners saw the Snowdevil site and asked how it was built. They wanted the same thing. Tobi and Scott realised the valuable part of their business was not the snowboards. It was the software underneath.
+
+[steady] That's a frightening thing to realise. It meant throwing away the business they had and starting a new one, in a world where almost nobody had heard of them. In June 2006, with Daniel Weinand designing it, they launched the software on its own, under a new name: Shopify. Any small business could sign up, pay a monthly fee, pick a design, and have an online store open the same day.
+
+[measured] The first years were slow and tight. The company had a handful of employees in a small office in Ottawa, a city far from the money and attention of Silicon Valley in California. Investors were not lining up. In 2008, Scott Lake left the company, and Tobi, the programmer who had never wanted to be a manager, became its chief executive. He has said he had to learn to run a company from books, because he had no idea how.
+
+## rise
+
+[steady] And then came the move that changed everything. In 2009, Shopify opened its platform up to other people's ideas. It created an app store, where outside programmers could build extra tools that plugged straight into any Shopify shop. A tool for email marketing. A tool for shipping labels. A tool for reviews.
+
+[thoughtful] Here's why that worked. Think of a phone. A phone that only did what its maker built would be useful. A phone that thousands of other people build apps for becomes useful for almost anything. Shopify did that for shops. It didn't have to build every feature itself. Thousands of developers did it for it, and every new tool made Shopify more attractive to the next shop owner.
+
+[steady] The money followed. In 2010, a big investment firm put in about seven million dollars. In 2013, Shopify launched its own payments system, so shops could take card payments without setting up a separate service, and Shopify earned a small slice of every sale. That changed the business. Now, when its merchants did well, Shopify did well.
+
+[curious] And it had a story to tell. Amazon was growing into a giant, and it wanted every seller on its own marketplace, under its own name, following its own rules. Shopify offered the opposite. Your own shop, your own brand, your own customers. Inside the company, the slogan became arm the rebels. Shopify wasn't trying to be the shop. It wanted to be the tools for everyone who didn't want to be inside someone else's.
+
+[steady] In May 2015, Shopify went public, selling shares on the New York and Toronto stock exchanges. Then, in 2020, the pandemic closed shops around the world, and businesses rushed online. Shopify's sales went up enormously. For a time that year it was the most valuable company in Canada.
+
+[measured] Then came the hard lesson. Tobi bet that the rush online would last, and hired heavily. It didn't. As shops reopened, online shopping slowed back down. In 2022 Shopify laid off about a tenth of its staff, and Tobi wrote openly that he had got the bet wrong. In 2023 it cut about another fifth and sold off its expensive warehouse and delivery business, to concentrate on the software it was best at.
+
+## ending
+
+[warmly] Today, Shopify powers millions of online shops in more than a hundred and seventy countries. Merchants on it sell hundreds of billions of dollars' worth of goods every year. It is one of the biggest technology companies ever to come out of Canada. And Tobi Lütke, the boy who left school at sixteen, is still running it.
+
+[thoughtful] What did it take? Noticing that the thing people wanted was not what you were selling. Being brave enough to drop the snowboards and sell the tools. And betting on the small shop owner, who wanted their own name on the door.
+
+[warmly] It all began with one young man in an Ottawa winter, annoyed with bad software, and a few hundred snowboards. The snowboards are long gone. The software he wrote to sell them grew into a home for millions of other people's dreams.

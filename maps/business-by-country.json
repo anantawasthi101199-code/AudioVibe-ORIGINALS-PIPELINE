@@ -315,7 +315,12 @@
           "title": "Shopify: How an Online Snowboard Shop Became a Global Commerce Platform",
           "covers": "Tobias Lütke and his co-founders' original retail venture, their frustration with existing e-commerce software, the decision to build their own platform and the transformation into a business that helps other merchants sell online.",
           "subject": "Shopify",
-          "source": "Shopify official company history, annual reports and reputable business journalism"
+          "source": "Shopify official company history, annual reports and reputable business journalism",
+          "script": {
+            "file": "CONTENT/Buisness-Decoded/Scripts/Business-by-Country/29-shopify-snowboard-shop.txt",
+            "title": "Shopify: The Snowboard Shop That Grew Up",
+            "description": "In 2004 a young programmer in Ottawa could not find decent software to sell snowboards online, so he wrote his own. Millions of businesses now run on it."
+          }
         },
         {
           "number": 30,

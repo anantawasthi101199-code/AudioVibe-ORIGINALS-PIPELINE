@@ -2,7 +2,8 @@
   "id": "greek-mythology",
   "channelId": "mythic-archives",
   "title": "Greek Mythology",
-  "formatId": "myth-story", "inOrder": true,
+  "formatId": "myth-story",
+  "inOrder": true,
   "series": [
     {
       "number": 1,
@@ -25,7 +26,12 @@
           "number": 2,
           "title": "Gaia and Uranus: The Birth of the First Divine Family",
           "covers": "Earth, Sky, the early divine generations, and the birth of the Titans.",
-          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)",
+          "script": {
+            "file": "CONTENT/Mythic-Archives/Scripts/Greek-Mythology/02-gaia-and-uranus.txt",
+            "title": "Gaia and Uranus: The First Divine Family",
+            "description": "The Earth gave birth to the Sky, and together they made the Titans. But the Sky hated his children, and their mother decided he had to be stopped."
+          }
         },
         {
           "number": 3,
