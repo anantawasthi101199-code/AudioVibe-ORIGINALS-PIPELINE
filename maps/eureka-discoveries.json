@@ -185,7 +185,12 @@
           "number": 15,
           "title": "Michael Faraday and the Spinning Wire",
           "covers": "A bookbinder's apprentice with no formal schooling made a wire spin round a magnet, and discovered how to make electricity from movement.",
-          "source": "Faraday's diary and Experimental Researches in Electricity"
+          "source": "Faraday's diary and Experimental Researches in Electricity",
+          "script": {
+            "file": "CONTENT/Eureka-Tales/Scripts/Discoveries/15-faraday-and-the-spinning-wire.txt",
+            "title": "Faraday and the Spinning Wire",
+            "description": "A bookbinder's boy with almost no schooling made a wire spin round a magnet in 1821. Ten years later he worked out how to make electricity from movement."
+          }
         },
         {
           "number": 16,

@@ -99,7 +99,12 @@
           "number": 8,
           "title": "Magellan: The First Voyage Around the World",
           "covers": "In 1519 five ships and about 270 men left Spain; three years later one ship and eighteen men came back. The mutiny, the strait at the bottom of South America, the hunger in the Pacific, Magellan's death in the Philippines, and Juan Sebastian Elcano bringing the Victoria home.",
-          "source": "Antonio Pigafetta's journal and Laurence Bergreen's Over the Edge of the World"
+          "source": "Antonio Pigafetta's journal and Laurence Bergreen's Over the Edge of the World",
+          "script": {
+            "file": "CONTENT/Hidden-History/Scripts/Hidden-History/08-magellan-first-voyage-around-the-world.txt",
+            "title": "Magellan: The First Voyage Around the World",
+            "description": "In 1519 five ships and about 270 men sailed from Spain to find a western way to the spice islands. Three years later, one ship and eighteen men came home."
+          }
         },
         {
           "number": 9,

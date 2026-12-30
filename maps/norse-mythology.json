@@ -38,7 +38,12 @@
           "number": 3,
           "title": "Audhumla: The Cosmic Cow Who Revealed the First God",
           "covers": "The mysterious cow whose milk nourishes Ymir and whose licking of the ice reveals Buri.",
-          "source": "The Poetic Edda (Henry Adams Bellows translation, 1923) and Snorri Sturluson's Prose Edda (Arthur Gilchrist Brodeur translation, 1916)"
+          "source": "The Poetic Edda (Henry Adams Bellows translation, 1923) and Snorri Sturluson's Prose Edda (Arthur Gilchrist Brodeur translation, 1916)",
+          "script": {
+            "file": "CONTENT/Mythic-Archives/Scripts/Norse-Mythology/03-audhumla-the-cosmic-cow.txt",
+            "title": "Audhumla: The Cow Who Revealed a God",
+            "description": "Before any god, a giant cow stood in the mist, feeding the first giant with rivers of milk. Then she began licking the salty ice, and something was inside it."
+          }
         },
         {
           "number": 4,

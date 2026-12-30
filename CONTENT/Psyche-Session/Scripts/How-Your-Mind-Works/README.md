@@ -39,3 +39,14 @@ Map `psyche-mind-basics`, format `psych-episode`. Attached with `scripts/attach-
 - Dopamine: Berridge's dopamine-depleted rats still showed liking reactions; extra dopamine raised wanting not liking; monkey dopamine cells firing at cues and most under uncertainty (Schultz, Fiorillo).
 - psyche-mind-basics/10: Grief: Tonkin's growing-around-grief model, Harvard heart attack risk first day (Mostofsky 2012), Kubler-Ross 1969 on dying patients, Bonanno resilience majority and ~1 in 10 prolonged, Stroebe and Schut dual process
 - psyche-mind-basics/26: Burnout: Freudenberger 1974, Maslach three dimensions, WHO ICD-11 2019 'occupational phenomenon', Maslach and Leiter six areas, holiday effects fading within weeks
+
+### Added 2026-12-30
+
+| Map item | Title | File | Words |
+|---|---|---|---|
+| psyche-mind-basics/15 | Why Ordinary People Obey | 15-why-ordinary-people-obey.txt | 1311 |
+
+### Facts: check before publishing
+- Milgram 1961 at Yale; 26 of 40 to 450 volts (1963 paper); switch labels.
+- Gina Perry's archive findings (many variations where most stopped, doubts the shocks were real, experimenter off script).
+- Haslam and Reicher: the 'no other choice' prod made people stop; two refusing peers made most refuse.

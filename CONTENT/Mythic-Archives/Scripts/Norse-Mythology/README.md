@@ -20,3 +20,13 @@
 ### Facts: check before publishing
 
 - Norse 2: Elivagar venom drops quickened by heat (Gylfaginning 5); Aurgelmir as the frost giants' name for Ymir; man and woman from the sweat under his left arm, six-headed son from his feet (Vafthrudnismal 33); hrimthursar.
+
+### Added 2026-12-30
+
+| Map item | Title | File | Words |
+|---|---|---|---|
+| norse-mythology/3 | Audhumla: The Cow Who Revealed a God | 03-audhumla-the-cosmic-cow.txt | 920 |
+
+### Facts: check before publishing
+- Follows Gylfaginning 6: four rivers of milk, three days of licking (hair, head, whole man), Buri, Borr, Bestla daughter of Bolthorn, Odin, Vili, Ve.
+- 'Hornless cow rich in milk' is the usual reading of the name, told with 'may mean'.

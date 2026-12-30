@@ -373,7 +373,12 @@
           "title": "Toyota: How a Loom-Making Business Reinvented the Automobile Industry",
           "covers": "Sakichi Toyoda's inventions, Kiichiro Toyoda's automotive ambitions, the post-war recovery, the Toyota Production System, international growth and the company's response to changing vehicle technology.",
           "subject": "Toyota",
-          "source": "Toyota official company history, annual reports and reputable business journalism"
+          "source": "Toyota official company history, annual reports and reputable business journalism",
+          "script": {
+            "file": "CONTENT/Buisness-Decoded/Scripts/Business-by-Country/35-toyota-from-looms-to-cars.txt",
+            "title": "Toyota: From Looms to the World's Carmaker",
+            "description": "A carpenter's son in a Japanese village built a loom that stopped itself when a thread broke. That one idea grew into the biggest carmaker on Earth."
+          }
         },
         {
           "number": 36,

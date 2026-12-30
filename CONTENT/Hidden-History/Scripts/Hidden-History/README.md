@@ -30,3 +30,15 @@
 - Tenochtitlan: population about 200,000; Cortes about 500 men; meeting 8 Nov 1519 and the green-feather canopy; Restall on the surrender speech; Toxcatl massacre May 1520; Moctezuma's death disputed; Night of Sorrows 30 June 1520; smallpox and Cuitlahuac's 80 days; 13 brigantines; fall 13 Aug 1521; Cuauhtemoc hanged 1525; Annals of Tlatelolco line; Coyolxauhqui stone found 1978.
 - hidden-history-series/12: Cleopatra: born 69 BCE, co-ruler 51 BCE aged 18 with ~10-year-old brother, Pompey killed 48 BCE, Plutarch's bedding sack and Apollodorus, Caesar 52 / Cleopatra 21, brother drowned 47 BCE, Caesarion 47 BCE, Tarsus 41 BCE barge, twins 40 BCE, Donations 34 BCE, war declared 32 BCE, Actium 2 Sept 31 BCE ~60 ships, death aged 39, Selene queen of Mauretania
 - hidden-history-series/4: Last Mughal: sowars 11 May 1857, Zafar aged 81, born 1775, emperor 1837 at 62, Ghalib his teacher 1854, Meerut 10 May ~40 miles, assault 14 Sept, surrender at Humayun's Tomb 21 Sept to Hodson, princes shot next day at Khooni Darwaza (two sons and a grandson), trial Jan-March 1858, exile Oct 1858, died 7 Nov 1862 aged 87, 'not allowed pen and paper' (some accounts), grave found 1991
+
+### Added 2026-12-30
+
+| Map item | Title | File | Words |
+|---|---|---|---|
+| hidden-history-series/8 | Magellan: The First Voyage Around the World | 08-magellan-first-voyage-around-the-world.txt | 1349 |
+
+### Facts: check before publishing
+- Sailed 20 Sep 1519, 5 ships, about 270 men; Easter mutiny 1 Apr 1520 at San Julian; Cartagena marooned with a priest.
+- Strait Oct-Nov 1520, San Antonio deserted; Pacific 28 Nov 1520; 98 days; Pigafetta's food list.
+- Mactan 27 Apr 1521, about 50 men; Cebu feast killings; Concepcion burned; Tidore Nov 1521; Trinidad captured.
+- Cape Verde lost day; home 6 Sep 1522 with 18 men; Elcano's motto; Elcano died 1526.

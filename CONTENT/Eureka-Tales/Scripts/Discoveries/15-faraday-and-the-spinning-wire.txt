@@ -1,0 +1,61 @@
+## opening
+
+[warmly] This is the story of Michael Faraday, a poor boy from London who left school at thirteen, and who, in the 1820s and 1830s, worked out how to turn electricity into movement, and movement into electricity.
+
+[steady] Every electric motor you have ever used, in a fan, a washing machine or an electric car, works because of what he found. And nearly every power station on Earth makes its electricity using the second thing he found.
+
+[measured] He did it in a basement laboratory in London, with wires, magnets, a bowl of mercury, and a coil wrapped around an iron ring. There were no university degrees behind him and no money. And along the way, the man who had given him his chance nearly turned against him.
+
+[curious] By the end of this episode, you'll know exactly what Faraday saw in that laboratory, how one small spinning wire became the world's electricity, and what it cost him. So let's go back to the beginning.
+
+## before
+
+[steady] Michael Faraday was born in 1791 in south London. His father was a blacksmith who was often too ill to work, and the family was poor. Michael learned to read and write and do simple sums, and that was the end of his schooling.
+
+[thoughtful] At fourteen he was apprenticed to a bookbinder called George Riebau, a kind man with a shop near Oxford Street. Faraday's job was to sew and glue books together. But he also read them. He read an encyclopedia article on electricity while he was binding it. He read a popular book on chemistry by a writer called Jane Marcet. And Riebau let him try the experiments in the back of the shop, with jars and wires and anything he could afford.
+
+[warmly] In 1812, a customer gave him tickets to hear the most famous scientist in Britain, Humphry Davy, lecture at the Royal Institution, a grand science building in London where the public came to watch experiments. Faraday sat high up and wrote down everything. Then he copied his notes out neatly, drew the equipment, and bound them into a book. He sent that book to Davy and asked for a job.
+
+[measured] A few months later, in 1813, a job came up. One of Davy's assistants had been sacked after a fight. Faraday was hired to wash bottles and set up experiments. He was twenty-one years old.
+
+[steady] He was very good at it. Within a few years he was doing his own chemistry. And then, in 1820, news came from Denmark that changed his life. A professor called Hans Christian Oersted had noticed that when electricity flowed through a wire, a compass needle beside it twitched. Electricity, it seemed, made magnetism. Nobody understood how.
+
+[curious] In 1821, a friend asked Faraday to write a summary of everything known about this new effect. So Faraday repeated every experiment himself. And he noticed something. The compass needle did not just jump towards the wire or away from it. It wanted to go around it.
+
+[thoughtful] On the third of September 1821, he set up a bowl of mercury, a liquid metal that carries electricity. He stood a bar magnet upright in the middle. He hung a wire from above so that its tip dipped into the mercury. Then he connected a battery. [pause] The wire began to swing round and round the magnet, in a circle, for as long as the current flowed.
+
+[warmly] His brother-in-law was there, and later remembered Faraday dancing round the table. It was the first electric motor. Electricity, turned into steady movement.
+
+## wrong
+
+[steady] Faraday published his result quickly, in a few weeks. And then things went wrong.
+
+[measured] Another scientist, William Wollaston, a respected member of the Royal Society, Britain's leading club of scientists, had been trying something similar months before. He had talked about it with Davy, in Davy's laboratory. People started saying that Faraday, the bookbinder's boy, had heard about Wollaston's idea and taken it without credit.
+
+[thoughtful] Faraday was horrified. He wrote to Wollaston and went to see him. Wollaston was fairly calm about it; he had been trying to make the wire spin on its own axis, which was a different thing. But the rumour stuck to Faraday for years.
+
+[steady] It got worse in 1823 and 1824, when Faraday's friends put him forward to join the Royal Society. Humphry Davy, the man who had hired him, his mentor, was now President of the Royal Society. And Davy opposed it. He told Faraday to take his name off the list. Faraday refused. In 1824 the members voted, and he was elected, with only one vote against him.
+
+[measured] After that, Faraday kept busy with chemistry, with glass, and with lectures. For years, he came back to electricity only now and then. One question bothered him the whole time. If electricity flowing in a wire can make magnetism, then surely, somehow, magnetism should be able to make electricity. He tried, again and again, and every time he got nothing.
+
+## payoff
+
+[steady] On the twenty-ninth of August 1831, Faraday tried something new. He took a thick ring of soft iron, about the size of a hand. He wrapped one side of it in a long coil of wire, and the other side in a second coil, the two coils not touching. He connected the second coil to a galvanometer, a meter with a needle that moves when current flows. Then he connected the first coil to a battery.
+
+[curious] The needle flicked, once, and settled back to zero. [pause] When he disconnected the battery, it flicked again, the other way.
+
+[thoughtful] That was the answer he had been looking for for ten years. A steady magnet does nothing. But a changing magnet makes electricity. When the current switched on, the iron ring became a magnet, suddenly, and that change pushed a moment of current through the second coil. Switch off, and the change pushed it back the other way.
+
+[measured] In October he tried it more simply. He pushed a bar magnet into a coil of wire, and the needle moved. He pulled it out, and the needle moved the other way. Moving the magnet made the electricity. Think of the magnet as a hand stirring water: still water does nothing, but every stroke of the hand sends a ripple along.
+
+[warmly] Then he built a copper disc that spun between the two ends of a big magnet, turned by a handle. As long as it turned, a steady current flowed. Movement in, electricity out. It was the first generator.
+
+[steady] So the promise is kept. The spinning wire of 1821 turned electricity into movement. The ring and the disc of 1831 turned movement into electricity. Faraday called the second effect electromagnetic induction, and he described it in his Experimental Researches in Electricity, without a single equation, because he had never learned the mathematics. Years later, a Scottish scientist, James Clerk Maxwell, put Faraday's ideas into equations, and those equations explained light itself.
+
+## close
+
+[thoughtful] Faraday stayed at the Royal Institution for the rest of his working life. He started Christmas lectures for children there in 1825, and they still run every year. He turned down the chance to become President of the Royal Society, the post Davy once held. He died in 1867, in a house Queen Victoria had given him.
+
+[warmly] Go back to that bowl of mercury in 1821, the wire swinging round and round, and the young man dancing round the table. Today a wind turbine on a hill, a dam in a river and a power station by the sea all do the same thing as his copper disc. Something turns, and a magnet and a coil of wire turn that movement into electricity.
+
+[steady] The light in the room you're in right now almost certainly began with a coil of wire spinning past a magnet, just as the bookbinder's boy worked out it would.

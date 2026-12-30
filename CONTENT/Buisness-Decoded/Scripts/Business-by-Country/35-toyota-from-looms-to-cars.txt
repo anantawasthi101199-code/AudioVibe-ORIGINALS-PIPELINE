@@ -1,0 +1,55 @@
+## hook
+
+[warmly] In 1924, in a small workshop in central Japan, a carpenter's son finished a weaving machine that could stop itself the moment a single thread snapped. Today the company that grew out of that workshop makes around ten million vehicles a year, more than any other carmaker in the world.
+
+[steady] Its name is Toyota. And the strange thing is that the idea inside that loom, a machine that stops when something goes wrong, is still the idea inside every Toyota factory on the planet.
+
+[curious] We'll go from a village loom to a car company that nearly went bust, to the factory system the whole world copied, and then to the hard years of recalls and the arguments about electric cars. Hey, I'm Adrian, and this is Business Decoded.
+
+## beginnings
+
+[measured] First, the family, because this story runs through three generations of the Toyoda family, spelled with a D. Sakichi Toyoda is the grandfather, the inventor of looms. His son Kiichiro Toyoda is the one who dreamed of cars. Kiichiro's cousin Eiji Toyoda later ran the company through its great expansion. And Kiichiro's grandson, Akio Toyoda, led it through its worst crisis, much later. So let's go back to the very beginning.
+
+[steady] Sakichi Toyoda was born in 1867 in a farming village near Nagoya, a city in the middle of Japan. His father was a carpenter. Japan at that time was opening up to the world after more than two hundred years of being closed, and it was racing to build factories of its own.
+
+[thoughtful] In Sakichi's village, the women wove cloth by hand on wooden looms, a slow, tiring job. Sakichi watched his mother at work and decided he would build a better loom. He had no engineering training. He taught himself, by taking machines apart and putting them back together.
+
+[steady] In 1891 he patented his first wooden hand loom. Over the next thirty years he kept improving it, powering it, speeding it up. And in 1924 he finished the Type G, an automatic loom with a clever trick. If a thread broke, the loom stopped by itself. One worker no longer had to stand over one machine waiting for a mistake. One worker could look after many looms at once, and only step in when a machine had stopped and called for help.
+
+[measured] The Type G made the family company, Toyoda Automatic Loom Works, a real success. And in 1929 a famous British loom maker, Platt Brothers, paid for the rights to make it in Britain. The story the company tells is that Sakichi handed that money to his son Kiichiro and told him to use it to build something new. Kiichiro wanted to build cars.
+
+## struggle
+
+[steady] But it didn't stay easy for long. Japan in the early 1930s had almost no car industry. The cars on its roads were mostly American, built by Ford and General Motors. Kiichiro started a small car department inside the loom company in 1933, and the board was nervous. Looms made money. Cars were a gamble.
+
+[measured] Kiichiro's team took American cars apart, studied every piece, and in 1935 finished their first prototype car and their first truck. In 1937 the car business became its own company. They changed the name from Toyoda to Toyota, which in Japanese writing takes eight strokes, a lucky number, and which simply sounded cleaner.
+
+[thoughtful] Then came the war. During the Second World War, the factory was told to build trucks for the army, with whatever materials could be found. Some trucks had only one headlight to save metal. When the war ended in 1945, Japan was in ruins, and so was much of its industry.
+
+[steady] By 1949 Toyota was close to collapse. It could not sell enough cars, it could not pay its bills, and the banks forced a hard plan on it: cut costs and lay off workers. In 1950 the workers went on strike. The company shed about sixteen hundred jobs, and Kiichiro Toyoda, the man who had started it all, resigned to take responsibility. He died two years later, in 1952, before he could see what his company would become.
+
+## rise
+
+[warmly] And then came the move that changed everything. It started in the weeks after Kiichiro stepped down. In 1950 war broke out in Korea, and the American army needed trucks, quickly, and nearby. Toyota got big orders. The money kept it alive.
+
+[steady] That same year, Eiji Toyoda, Kiichiro's cousin, travelled to America and spent weeks inside Ford's giant factory in Michigan. It was enormous and impressive. But Eiji came home convinced Toyota could not copy it. Ford made huge numbers of the same car and kept mountains of spare parts piled up, just in case. Toyota had no money for mountains of anything.
+
+[curious] So a production engineer called Taiichi Ohno began to build a different system, over many years. People now call it the Toyota Production System. It rests on two ideas, and they are simpler than they sound.
+
+[measured] The first is called just in time. Make only what is needed, only when it is needed. Ohno said he took part of the idea from American supermarkets, where shelves are refilled only as customers take things off them. In a Toyota factory, a small card called a kanban travels back down the line to say, I've used these parts, send me exactly this many more. Think of a fridge that orders more milk only when you pour the last of it.
+
+[thoughtful] The second idea came straight from Sakichi's loom. If something goes wrong, stop. Every worker on the line can pull a cord and halt the whole line when they see a problem. That sounds like it would slow everything down. In fact it meant problems were fixed the moment they appeared, instead of being built into a thousand cars.
+
+[steady] Why did it work? Because it made Toyota cheap and careful at the same time. Less money tied up in spare parts, fewer faults reaching the customer. And when the oil crises of the 1970s hit and petrol prices shot up, drivers in America suddenly wanted small, reliable cars that sipped fuel. Toyota's Corolla, launched in 1966, was exactly that.
+
+[warmly] The growth came in waves. Toyota built its first American factories in the 1980s. In 1989 it launched Lexus, its luxury brand. In 1997 it launched the Prius, the first hybrid car, part petrol and part electric, made in big numbers. And in 2008 Toyota passed General Motors to become the world's biggest carmaker by sales.
+
+## ending
+
+[measured] It was not a smooth ride to the top. Between 2009 and 2010, Toyota recalled millions of cars in America over claims that they could speed up on their own, which the company traced to floor mats that could trap the pedal and to sticky accelerator pedals. Akio Toyoda, Kiichiro's grandson, had to testify before the American Congress and apologise. Critics said the company had grown too fast and stopped listening. Since then it has also been criticised for moving slowly on fully electric cars, while Toyota says it is betting on several kinds of engine at once: hybrids, hydrogen and electric.
+
+[steady] Today it is still the world's best-selling carmaker, year after year, and factories everywhere, making far more than cars, use its methods.
+
+[thoughtful] What did it take? A carpenter's son who would not accept that weaving had to be slow. A son who spent his father's money on a gamble and lost his job for it. And a company too poor to copy Ford, which had to invent something better instead.
+
+[warmly] All of it goes back to that loom in 1924, a machine that stopped the moment a thread broke and waited for someone to fix it.

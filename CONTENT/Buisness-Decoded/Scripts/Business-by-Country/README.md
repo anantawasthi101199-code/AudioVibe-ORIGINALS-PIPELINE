@@ -90,3 +90,16 @@ The harder Indian names are in the `business-decoded` `pronounce` list in
 - Virgin: Student at 16; 1971 tax arrest and settlement; Tubular Bells 1973; first Virgin Atlantic flight June 1984, Gatwick to Newark; BA dirty-tricks damages 1993; Virgin Records to EMI for about 560m pounds in 1992; Alsbury 2014; Branson's flight July 2021; Virgin Orbit 2023; Delta's stake.
 - business-by-country/19: Ford: Quadricycle 1896 (wall knocked out), $28,000 from 12 investors 1903, Model T $850 Oct 1908, magneto 20 to 13 min, chassis 12.5 h to 93 min, 1913 hiring of ~50,000 for ~14,000 jobs, $5 day Jan 1914, Model T ~$300 mid-1920s, ~15 million by 1927, Selden patent case won 1911, F-Series 40+ years
 - business-by-country/29: Shopify: Lutke born 1980 Koblenz, left school at 16 for apprenticeship, Ottawa 2002, Snowdevil Nov 2004 after ~2 months of coding, Shopify launch June 2006, Lake left 2008, app store 2009, ~$7M 2010 round, Shopify Payments 2013, IPO May 2015, most valuable Canadian company 2020, ~10% layoffs 2022, ~20% cuts and logistics sale 2023, 170+ countries
+
+### Added 2026-12-30
+
+| Map item | Title | File | Words |
+|---|---|---|---|
+| business-by-country/35 | Toyota: From Looms to the World's Carmaker | 35-toyota-from-looms-to-cars.txt | 1302 |
+
+### Facts: check before publishing
+- Type G loom 1924; Platt Brothers rights 1929 and the story that Sakichi gave the money to Kiichiro (told as the company's story).
+- About 1,600 jobs cut in 1950; Kiichiro resigned 1950, died 1952.
+- Eiji Toyoda's Ford visit 1950; Ohno's supermarket inspiration; Corolla 1966; Lexus 1989; Prius 1997; passed GM in sales 2008.
+- 2009-2010 recalls (floor mats, sticky pedals); Akio Toyoda testified to Congress 2010.
+- 'Around ten million vehicles a year' and 'world's best-selling carmaker'.

@@ -61,7 +61,12 @@
           "number": 5,
           "title": "The Witch's Portrait",
           "covers": "BIG TWIST (paywall point). WHAT HAPPENS: Mira climbs the east tower (P5) and unlocks the room. Inside, dust, dead roses, and a life-size portrait of the moon witch who cursed the pack a hundred years ago. The witch has Mira's face, and on her wrist is the same silver crescent mark (P1 paid off). Mira cries, and white roses push up through the stone floor around her feet (P2 paid off): magic she has hidden all her life. REVERSAL: the story she was told, that her real mother was a florist who died young, was a lie Vivian kept to hide her. ENDS ON: footsteps on the stairs. Kael stands in the doorway, sees the portrait, sees the mark on her bare wrist, and his eyes go cold. 'You're one of them.' CHARACTER: everything Mira believed about herself breaks, and she has to decide alone who she is. Keep the cliffhanger as written; let the listener feel Kael's hurt as well as his anger.",
-          "source": "Original fiction: the season plan in this map"
+          "source": "Original fiction: the season plan in this map",
+          "script": {
+            "file": "CONTENT/Spellbound/Scripts/Spellbound-Serials/05-the-witchs-portrait.txt",
+            "title": "The Witch's Portrait",
+            "description": "Mira climbs the forbidden tower with an iron key left in her flower basket. Inside is a painting of the witch who cursed the wolves, and it has her face."
+          }
         },
         {
           "number": 6,

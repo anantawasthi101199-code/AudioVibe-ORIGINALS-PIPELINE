@@ -185,7 +185,12 @@
           "number": 15,
           "title": "Why Ordinary People Obey",
           "covers": "Stanley Milgram's shock experiment, what it really showed, what later researchers found in the files, and why it still matters.",
-          "source": "Milgram (1963), Perry's archive work and modern replications"
+          "source": "Milgram (1963), Perry's archive work and modern replications",
+          "script": {
+            "file": "CONTENT/Psyche-Session/Scripts/How-Your-Mind-Works/15-why-ordinary-people-obey.txt",
+            "title": "Why Ordinary People Obey",
+            "description": "You go along with something that feels wrong, because someone in charge seems sure. Here is what the famous shock experiment really showed, and what helps you say no."
+          }
         },
         {
           "number": 16,

@@ -105,6 +105,40 @@ channels:
       friend explaining over coffee, not a presenter selling anything.
     # Names from the Business by Country scripts, series 1 (India), 2026-10-13.
     pronounce:
+      - word: Sakichi Toyoda
+        sayAs: SAH-kee-chee toy-OH-dah
+      - word: Kiichiro Toyoda
+        sayAs: KEE-chee-roh toy-OH-dah
+      - word: Eiji Toyoda
+        sayAs: AY-jee toy-OH-dah
+      - word: Akio Toyoda
+        sayAs: AH-kee-oh toy-OH-dah
+      - word: Toyoda
+        sayAs: toy-OH-dah
+      - word: Toyota
+        sayAs: toy-OH-tah
+      - word: Sakichi
+        sayAs: SAH-kee-chee
+      - word: Kiichiro
+        sayAs: KEE-chee-roh
+      - word: Eiji
+        sayAs: AY-jee
+      - word: Akio
+        sayAs: AH-kee-oh
+      - word: Nagoya
+        sayAs: nah-GOY-ah
+      - word: Taiichi Ohno
+        sayAs: TIE-ee-chee OH-noh
+      - word: Taiichi
+        sayAs: TIE-ee-chee
+      - word: Ohno
+        sayAs: OH-noh
+      - word: kanban
+        sayAs: KAHN-bahn
+      - word: Prius
+        sayAs: PREE-us
+      - word: Lexus
+        sayAs: LEK-sus
       - word: Tobias Lütke
         sayAs: toh-BEE-us LOOT-kuh
       - word: Lütke
@@ -940,6 +974,20 @@ channels:
       with names and dates; the wonder is in what happened, not in the voice
       performing it.
     pronounce:
+      - word: Riebau
+        sayAs: REE-boh
+      - word: Marcet
+        sayAs: mar-SAY
+      - word: Hans Christian Oersted
+        sayAs: HAHNS KRIS-tyan UR-sted
+      - word: Oersted
+        sayAs: UR-sted
+      - word: Wollaston
+        sayAs: WOOL-uh-stun
+      - word: galvanometer
+        sayAs: gal-vuh-NOM-ih-ter
+      - word: Maxwell
+        sayAs: MAKS-wel
       - word: Constantin Fahlberg
         sayAs: KON-stun-teen FAHL-berg
       - word: Fahlberg
@@ -2578,6 +2626,18 @@ channels:
       after a beat of silence. Tells it from inside the world of the story,
       never amused by the people who told it and never a movie-trailer voice.
     pronounce:
+      - word: Buri
+        sayAs: BOO-ree
+      - word: Borr
+        sayAs: BORR
+      - word: Bestla
+        sayAs: BEST-lah
+      - word: Bolthorn
+        sayAs: BOHL-thorn
+      - word: Vili
+        sayAs: VIL-ee
+      - word: Ve
+        sayAs: VAY
       - word: Uranus
         sayAs: YOOR-uh-nus
       - word: Cronus
@@ -3881,6 +3941,8 @@ channels:
       hard. Kind without pity: the steadiness of the voice is part of what
       helps.
     pronounce:
+      - word: Milgram
+        sayAs: MIL-gram
       - word: Bowlby
         sayAs: BOHL-bee
       - word: Ainsworth
@@ -4122,6 +4184,58 @@ channels:
       moment land with a beat before it and speeds up only when the story
       does.
     pronounce:
+      - word: Juan Sebastian Elcano
+        sayAs: HWAHN seh-bahs-tee-AHN el-KAH-noh
+      - word: Elcano
+        sayAs: el-KAH-noh
+      - word: Antonio Pigafetta
+        sayAs: an-TOH-nee-oh pee-gah-FET-tah
+      - word: Pigafetta
+        sayAs: pee-gah-FET-tah
+      - word: Moluccas
+        sayAs: moh-LUK-uz
+      - word: Enrique
+        sayAs: en-REE-keh
+      - word: Concepcion
+        sayAs: kon-sep-see-OHN
+      - word: Santiago
+        sayAs: san-tee-AH-goh
+      - word: San Antonio
+        sayAs: san an-TOH-nee-oh
+      - word: Juan de Cartagena
+        sayAs: HWAHN deh kar-tah-HAY-nah
+      - word: Cartagena
+        sayAs: kar-tah-HAY-nah
+      - word: Gaspar de Quesada
+        sayAs: gahs-PAR deh keh-SAH-dah
+      - word: Quesada
+        sayAs: keh-SAH-dah
+      - word: Luis de Mendoza
+        sayAs: loo-EES deh men-DOH-thah
+      - word: Mendoza
+        sayAs: men-DOH-thah
+      - word: San Julian
+        sayAs: san hoo-lee-AHN
+      - word: Patagonia
+        sayAs: pat-uh-GOH-nee-uh
+      - word: Cebu
+        sayAs: seh-BOO
+      - word: Rajah Humabon
+        sayAs: RAH-jah hoo-MAH-bon
+      - word: Humabon
+        sayAs: hoo-MAH-bon
+      - word: Mactan
+        sayAs: mahk-TAHN
+      - word: Lapulapu
+        sayAs: lah-POO-lah-poo
+      - word: Cape Verde
+        sayAs: kayp VURD
+      - word: Primus circumdedisti me
+        sayAs: PREE-mus cheer-koom-deh-DEES-tee MAY
+      - word: Guam
+        sayAs: GWAHM
+      - word: Trinidad
+        sayAs: TRIN-ih-dad
       - word: Glyndwr
         sayAs: GLIN-doo-er
       - word: Cholmondeley

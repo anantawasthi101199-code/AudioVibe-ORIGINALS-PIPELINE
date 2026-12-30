@@ -16,3 +16,12 @@
 | spellbound-serials/13 | The Mayor's Smile | 13-the-mayors-smile.txt | 1084 |
 | spellbound-serials/4 | The Stepsister's Trap | 04-the-stepsisters-trap.txt | 1300 |
 | spellbound-serials/14 | Glowing Lies | 14-glowing-lies.txt | 1152 |
+
+### Added 2026-12-30
+
+| Map item | Title | File | Words |
+|---|---|---|---|
+| spellbound-serials/5 | The Witch's Portrait | 05-the-witchs-portrait.txt | 925 |
+
+### Facts: check before publishing
+- Fiction. New plant: a fresh boot print pointing down on the top step (who left the key); pay off with Lucian later.
