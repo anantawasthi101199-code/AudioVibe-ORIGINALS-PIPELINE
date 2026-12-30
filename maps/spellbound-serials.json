@@ -66,7 +66,8 @@
             "file": "CONTENT/Spellbound/Scripts/Spellbound-Serials/05-the-witchs-portrait.txt",
             "title": "The Witch's Portrait",
             "description": "Mira climbs the forbidden tower with an iron key left in her flower basket. Inside is a painting of the witch who cursed the wolves, and it has her face."
-          }
+          },
+          "image": "CONTENT/Spellbound/Images/Spellbound-Serials/05.jpg"
         },
         {
           "number": 6,
@@ -163,7 +164,8 @@
             "file": "CONTENT/Spellbound/Scripts/Spellbound-Serials/15-grans-lucky-stone.txt",
             "title": "Gran's Lucky Stone",
             "description": "The ship's core is gone, the clock on Orion's wrist is running out, and the woods hold only a burned shell. Then Gran's old blue stone by the till starts to hum."
-          }
+          },
+          "image": "CONTENT/Spellbound/Images/Spellbound-Serials/15.jpg"
         },
         {
           "number": 16,

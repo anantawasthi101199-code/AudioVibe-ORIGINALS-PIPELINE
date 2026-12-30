@@ -190,7 +190,8 @@
             "file": "CONTENT/Eureka-Tales/Scripts/Discoveries/15-faraday-and-the-spinning-wire.txt",
             "title": "Faraday and the Spinning Wire",
             "description": "A bookbinder's boy with almost no schooling made a wire spin round a magnet in 1821. Ten years later he worked out how to make electricity from movement."
-          }
+          },
+          "image": "CONTENT/Eureka-Tales/Images/Discoveries/15.jpg"
         },
         {
           "number": 16,
@@ -251,7 +252,8 @@
             "file": "CONTENT/Eureka-Tales/Scripts/Discoveries/21-lise-meitner-splits-the-atom.txt",
             "title": "Lise Meitner Splits the Atom",
             "description": "At Christmas 1938, a refugee scientist sat on a tree trunk in the Swedish snow with her nephew and worked out that the atom had split in two."
-          }
+          },
+          "image": "CONTENT/Eureka-Tales/Images/Discoveries/21.jpg"
         },
         {
           "number": 22,

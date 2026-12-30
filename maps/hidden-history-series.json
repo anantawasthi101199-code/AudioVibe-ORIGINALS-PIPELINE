@@ -104,7 +104,8 @@
             "file": "CONTENT/Hidden-History/Scripts/Hidden-History/08-magellan-first-voyage-around-the-world.txt",
             "title": "Magellan: The First Voyage Around the World",
             "description": "In 1519 five ships and about 270 men sailed from Spain to find a western way to the spice islands. Three years later, one ship and eighteen men came home."
-          }
+          },
+          "image": "CONTENT/Hidden-History/Images/Hidden-History/08.jpg"
         },
         {
           "number": 9,
@@ -159,7 +160,8 @@
             "file": "CONTENT/Hidden-History/Scripts/Hidden-History/13-genghis-khan-outcast-to-conqueror.txt",
             "title": "Genghis Khan: From Outcast to Conqueror",
             "description": "A boy abandoned on the Mongolian grasslands, living on roots and fish, grew up to unite the Mongol tribes in 1206 and build the largest land empire the world had seen."
-          }
+          },
+          "image": "CONTENT/Hidden-History/Images/Hidden-History/13.jpg"
         },
         {
           "number": 14,
