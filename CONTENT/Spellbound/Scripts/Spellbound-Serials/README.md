@@ -25,3 +25,6 @@
 
 ### Facts: check before publishing
 - Fiction. New plant: a fresh boot print pointing down on the top step (who left the key); pay off with Lucian later.
+| spellbound-serials/15 | Gran's Lucky Stone | 15-grans-lucky-stone.txt | 930 |
+
+Facts to check (spellbound-serials/15): Fiction. New plants: polished city-shoe prints at the wreck (the mayor); the clock went back up to thirteen once the stone was near.

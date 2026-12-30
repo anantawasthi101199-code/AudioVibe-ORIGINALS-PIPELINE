@@ -76,3 +76,9 @@ and Hanuman; Markandeya on the end of the Kali Yuga and Kalki).
 - 10: Shvetaketu and Uddalaka, salt in water (Chandogya 6.13, 'you are that'); Vyasa and Ganesha's two conditions; the broken tusk as pen is a popular tradition outside the critical text.
 - 11: Daruvana as told in several Puranas; the tiger, snakes, deer and dwarf sent by the sages is the southern telling (Kurma Purana, Koil Puranam) more than the Shiva Purana's own version.
 - 12: Daksha's insult at the gathering (Bhagavata 4.2); Sati's death by inner yogic fire (Bhagavata 4.4); Virabhadra from the lock of hair; the goat's head. Stops before the body and the Shakti Peethas (item 13).
+
+### Added 2026-12-30 (Mythic Hindu)
+
+| hindu-mythology/14 | How Parvati Won Shiva's Love | 14-how-parvati-won-shiva.txt | 1073 |
+
+Facts to check (hindu-mythology/14): Kumarasambhava cantos 1-5 order: Narada's prophecy, service, Kama burned by the third eye, tapas with five fires and Aparna, the disguised student, Shiva's line that he is hers, bought by her devotion (paraphrase, no quote marks).

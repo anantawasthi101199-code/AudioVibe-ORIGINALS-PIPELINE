@@ -50,3 +50,6 @@ Map `psyche-mind-basics`, format `psych-episode`. Attached with `scripts/attach-
 - Milgram 1961 at Yale; 26 of 40 to 450 volts (1963 paper); switch labels.
 - Gina Perry's archive findings (many variations where most stopped, doubts the shocks were real, experimenter off script).
 - Haslam and Reicher: the 'no other choice' prod made people stop; two refusing peers made most refuse.
+| psyche-mind-basics/21 | Is Willpower a Muscle? | 21-is-willpower-a-muscle.txt | 1085 |
+
+Facts to check (psyche-mind-basics/21): Baumeister 1998 radish and cookie study; 2016 multi-lab replication (23 labs, about 2,000 people); Job, Dweck and Walton 2010 beliefs about willpower; if-then plans.

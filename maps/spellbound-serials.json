@@ -158,7 +158,12 @@
           "number": 15,
           "title": "Gran's Lucky Stone",
           "covers": "BIG TWIST (paywall point). WHAT HAPPENS: They search the woods for the core and find only the burned shell of the ship. Back at the bakery, defeated, Zoe picks up Gran's blue lucky stone, and it lights up in her hand, humming (P1 and P6 paid off). It is a ship's core, and it has been sitting by the till for forty years. REVERSAL: Orion's ship is not the first from Velara to crash in Harbor Bay. ENDS ON: inside the light, a recording plays: a young woman in an old-fashioned flight suit speaks in Orion's language, then turns to the camera and speaks in English. It is Gran, aged twenty. 'Zoe, if you are hearing this, someone from home has finally come for you.' CHARACTER: Zoe hears Gran's voice again for the first time since the funeral; give that moment room, the grief under the wonder.",
-          "source": "Original fiction: the season plan in this map"
+          "source": "Original fiction: the season plan in this map",
+          "script": {
+            "file": "CONTENT/Spellbound/Scripts/Spellbound-Serials/15-grans-lucky-stone.txt",
+            "title": "Gran's Lucky Stone",
+            "description": "The ship's core is gone, the clock on Orion's wrist is running out, and the woods hold only a burned shell. Then Gran's old blue stone by the till starts to hum."
+          }
         },
         {
           "number": 16,

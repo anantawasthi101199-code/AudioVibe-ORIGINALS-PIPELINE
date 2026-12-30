@@ -177,7 +177,12 @@
           "number": 14,
           "title": "How Parvati Won Shiva's Love",
           "covers": "Parvati's determination, austerities, and the return of Shiva to worldly life.",
-          "source": "Kalidasa's Kumarasambhava (Griffith translation); Shiva Purana, Rudra Samhita, Parvati Khanda"
+          "source": "Kalidasa's Kumarasambhava (Griffith translation); Shiva Purana, Rudra Samhita, Parvati Khanda",
+          "script": {
+            "file": "CONTENT/Mythic-Archives/Scripts/Hindu-Mythology/14-how-parvati-won-shiva.txt",
+            "title": "How Parvati Won Shiva's Love",
+            "description": "Shiva sat frozen in grief on his mountain. Then a mountain king's daughter, the goddess reborn, set out to wake him, and the god of love paid for trying to help."
+          }
         },
         {
           "number": 15,

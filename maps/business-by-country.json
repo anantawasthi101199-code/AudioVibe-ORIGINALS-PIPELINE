@@ -427,7 +427,12 @@
           "title": "Alibaba: How Jack Ma Built an Online Marketplace for Chinese Businesses",
           "covers": "Jack Ma's early career, the creation of Alibaba, the problem of connecting businesses online, the growth of Taobao, Alipay's development and the company's expansion into a wider digital ecosystem.",
           "subject": "Alibaba",
-          "source": "Alibaba official company history, annual reports and reputable business journalism"
+          "source": "Alibaba official company history, annual reports and reputable business journalism",
+          "script": {
+            "file": "CONTENT/Buisness-Decoded/Scripts/Business-by-Country/41-alibaba-jack-ma-marketplace.txt",
+            "title": "Alibaba: Jack Ma's Marketplace for China",
+            "description": "An English teacher who was turned down for job after job started a website in his flat in 1999. It became one of the biggest shopping businesses on Earth."
+          }
         },
         {
           "number": 42,

@@ -154,7 +154,12 @@
           "number": 13,
           "title": "Genghis Khan: From Outcast to World Conqueror",
           "covers": "A boy named Temujin, abandoned with his family on the Mongolian steppe, united the Mongol tribes and in 1206 became Genghis Khan. How he built an army and an empire, the terrible cost to the cities that resisted, and what he left behind.",
-          "source": "The Secret History of the Mongols and standard histories (e.g. Jack Weatherford, Timothy May)"
+          "source": "The Secret History of the Mongols and standard histories (e.g. Jack Weatherford, Timothy May)",
+          "script": {
+            "file": "CONTENT/Hidden-History/Scripts/Hidden-History/13-genghis-khan-outcast-to-conqueror.txt",
+            "title": "Genghis Khan: From Outcast to Conqueror",
+            "description": "A boy abandoned on the Mongolian grasslands, living on roots and fish, grew up to unite the Mongol tribes in 1206 and build the largest land empire the world had seen."
+          }
         },
         {
           "number": 14,

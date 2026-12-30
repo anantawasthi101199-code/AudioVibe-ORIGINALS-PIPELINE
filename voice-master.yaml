@@ -105,6 +105,32 @@ channels:
       friend explaining over coffee, not a presenter selling anything.
     # Names from the Business by Country scripts, series 1 (India), 2026-10-13.
     pronounce:
+      - word: Hangzhou
+        sayAs: hahng-JOH
+      - word: Alibaba
+        sayAs: AL-ee-BAH-bah
+      - word: Jack Ma
+        sayAs: JAK MAH
+      - word: Ma Yun
+        sayAs: MAH YOON
+      - word: Ali Baba
+        sayAs: AL-ee BAH-bah
+      - word: Masayoshi Son
+        sayAs: mah-sah-YOH-shee SOHN
+      - word: Masayoshi
+        sayAs: mah-sah-YOH-shee
+      - word: SoftBank
+        sayAs: SOFT-bank
+      - word: SARS
+        sayAs: SARZ
+      - word: Taobao
+        sayAs: TOW-bow
+      - word: Alipay
+        sayAs: AL-ee-pay
+      - word: Tmall
+        sayAs: TEE-mawl
+      - word: Shanghai
+        sayAs: shang-HYE
       - word: Sakichi Toyoda
         sayAs: SAH-kee-chee toy-OH-dah
       - word: Kiichiro Toyoda
@@ -974,6 +1000,36 @@ channels:
       with names and dates; the wonder is in what happened, not in the voice
       performing it.
     pronounce:
+      - word: Lise Meitner
+        sayAs: LEE-zuh MITE-ner
+      - word: Meitner
+        sayAs: MITE-ner
+      - word: Lise
+        sayAs: LEE-zuh
+      - word: Otto Hahn
+        sayAs: OT-oh HAHN
+      - word: Hahn
+        sayAs: HAHN
+      - word: Enrico Fermi
+        sayAs: en-REE-koh FAIR-mee
+      - word: Fermi
+        sayAs: FAIR-mee
+      - word: Fritz Strassmann
+        sayAs: FRITS SHTRAHS-mahn
+      - word: Strassmann
+        sayAs: SHTRAHS-mahn
+      - word: Dirk Coster
+        sayAs: DIRK KOS-ter
+      - word: Kungalv
+        sayAs: KUNG-elv
+      - word: Otto Frisch
+        sayAs: OT-oh FRISH
+      - word: Frisch
+        sayAs: FRISH
+      - word: Meitnerium
+        sayAs: mite-NEER-ee-um
+      - word: Niels Bohr
+        sayAs: NEELS BOR
       - word: Riebau
         sayAs: REE-boh
       - word: Marcet
@@ -2626,6 +2682,22 @@ channels:
       after a beat of silence. Tells it from inside the world of the story,
       never amused by the people who told it and never a movie-trailer voice.
     pronounce:
+      - word: Kumarasambhava
+        sayAs: koo-mah-rah-SUM-bhuh-vuh
+      - word: Kama
+        sayAs: KAH-mah
+      - word: Himavat
+        sayAs: HIM-uh-vut
+      - word: Himalaya
+        sayAs: him-AH-luh-yuh
+      - word: Mena
+        sayAs: MAY-nah
+      - word: Taraka
+        sayAs: TAH-ruh-kuh
+      - word: Rati
+        sayAs: RUH-tee
+      - word: Aparna
+        sayAs: uh-PAR-nah
       - word: Buri
         sayAs: BOO-ree
       - word: Borr
@@ -3941,6 +4013,12 @@ channels:
       hard. Kind without pity: the steadiness of the voice is part of what
       helps.
     pronounce:
+      - word: Baumeister
+        sayAs: BOW-my-ster
+      - word: Veronika Job
+        sayAs: veh-RON-ih-kah JOHB
+      - word: Dweck
+        sayAs: DWEK
       - word: Milgram
         sayAs: MIL-gram
       - word: Bowlby
@@ -4184,6 +4262,56 @@ channels:
       moment land with a beat before it and speeds up only when the story
       does.
     pronounce:
+      - word: Temujin
+        sayAs: TEM-oo-jin
+      - word: Genghis Khan
+        sayAs: JENG-gis KAHN
+      - word: Genghis
+        sayAs: JENG-gis
+      - word: Onon
+        sayAs: OH-non
+      - word: Yesugei
+        sayAs: YEH-soo-gay
+      - word: Hoelun
+        sayAs: HUR-loon
+      - word: Merkits
+        sayAs: MER-kits
+      - word: Merkit
+        sayAs: MER-kit
+      - word: Keraits
+        sayAs: keh-RITES
+      - word: Naimans
+        sayAs: NYE-mahnz
+      - word: Borte
+        sayAs: BUR-teh
+      - word: Begter
+        sayAs: BEK-ter
+      - word: Toghrul
+        sayAs: TOH-rool
+      - word: Jamukha
+        sayAs: jah-MOO-khah
+      - word: Uyghurs
+        sayAs: WEE-gurz
+      - word: Xi Xia
+        sayAs: SHEE SHYAH
+      - word: Jin
+        sayAs: JIN
+      - word: Khwarazmian
+        sayAs: khwah-RAZ-mee-un
+      - word: Otrar
+        sayAs: oh-TRAR
+      - word: Bukhara
+        sayAs: boo-KHAR-ah
+      - word: Samarkand
+        sayAs: SAM-ar-kand
+      - word: Urgench
+        sayAs: oor-GENCH
+      - word: Merv
+        sayAs: MERV
+      - word: Nishapur
+        sayAs: NEE-shah-poor
+      - word: cangue
+        sayAs: KANG
       - word: Juan Sebastian Elcano
         sayAs: HWAHN seh-bahs-tee-AHN el-KAH-noh
       - word: Elcano

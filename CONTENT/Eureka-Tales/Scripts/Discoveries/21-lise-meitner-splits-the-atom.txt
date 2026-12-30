@@ -1,0 +1,55 @@
+## opening
+
+[warmly] This is the story of Lise Meitner, an Austrian physicist who, at Christmas in 1938, sitting on a fallen tree in the snow in Sweden, worked out that the uranium atom had split in two.
+
+[steady] She had escaped from Nazi Germany only five months before, with ten marks in her purse and a small bag. The experiment that showed the split had been done by her old partner in Berlin, who could not explain it. She explained it, on scraps of paper, with her nephew beside her.
+
+[measured] That idea, nuclear fission, led within seven years to nuclear power stations and the atomic bomb. And when the Nobel Prize was given for the discovery, her name was left out.
+
+[curious] By the end of this episode, you'll know how she worked it out, what it meant, and why she was not given the prize. So let's go back to the beginning.
+
+## before
+
+[steady] Lise Meitner was born in Vienna in 1878, the third of eight children of a lawyer. In those days girls in Austria were not allowed into the schools that prepared boys for university. So she studied privately, passed the entrance exam, and in 1906 became one of the first women in the world to earn a doctorate in physics.
+
+[thoughtful] In 1907 she moved to Berlin, then the centre of physics, and began working with a young chemist called Otto Hahn. She was the physicist, he was the chemist, and they made a brilliant pair for the next thirty years. But at first women were not allowed into the chemistry institute where Hahn worked. So Meitner had to work in an old carpentry workshop in the basement, with its own outside door, and if she needed the toilet, she had to go to a restaurant down the street.
+
+[measured] Slowly, that changed. She became a professor, and the head of her own physics department. She was famous among scientists. Albert Einstein is said to have called her our Marie Curie.
+
+[steady] In the 1930s, physicists had a new tool: the neutron, a tiny particle with no electric charge, found in the centre of every atom, in the part called the nucleus. Because it has no charge, a neutron can slip right into another nucleus. In Rome, Enrico Fermi had started firing neutrons at uranium, the heaviest element known, to see what new elements he could make. Meitner, Hahn and a younger chemist called Fritz Strassmann took up the same work in Berlin.
+
+[thoughtful] Meanwhile, Germany was changing. In 1933 Hitler came to power. Meitner's family were Jewish by background, though she had been baptised a Protestant. As an Austrian citizen, she was at first protected from the new laws. And she stayed, because her work was there.
+
+## wrong
+
+[steady] In March 1938 Germany took over Austria, and overnight Meitner became a German citizen, subject to every Nazi law. She lost her job. She was forbidden to leave the country. Friends warned her she had to go, now.
+
+[measured] On the thirteenth of July 1938 a Dutch physicist, Dirk Coster, came to Berlin and quietly took her over the border into the Netherlands by train. She had packed only two small suitcases. Hahn had given her a diamond ring that had belonged to his mother, in case she needed to bribe a guard. Weeks later, she reached Stockholm, in Sweden, where she was given a desk at a research institute, but almost no equipment and little help.
+
+[thoughtful] In Berlin, Hahn and Strassmann kept working. They fired neutrons into uranium, and in December 1938 they found something that made no sense. Among the products was barium. Barium is a much lighter element, about half the weight of uranium. Everyone believed a neutron could only knock a tiny chip off a nucleus, never break it into big pieces.
+
+[steady] On the nineteenth of December, Hahn wrote to Meitner in Sweden. He told her what they had found and asked her what it could mean. He said that perhaps she could suggest some fantastic explanation.
+
+## payoff
+
+[warmly] That Christmas, Meitner went to stay with friends in a small town on the west coast of Sweden called Kungalv. Her nephew, Otto Frisch, also a physicist, came from Copenhagen to visit. She showed him Hahn's letter. Frisch did not believe it at first. They went outside, into the snow, to talk, Frisch on skis and Meitner walking beside him.
+
+[thoughtful] They sat down on a tree trunk, and Meitner took out a pencil and scraps of paper. They used an idea from the Danish physicist Niels Bohr: that a nucleus behaves less like a hard little ball and more like a drop of water. A drop of water, if you give it a push, wobbles. It stretches. It can pinch in at the middle, like a peanut, and break into two smaller drops.
+
+[measured] Perhaps that was it. The neutron goes into the uranium nucleus, the nucleus starts to wobble, stretches into a peanut shape, and splits into two. One of the pieces is barium.
+
+[steady] Then the next question. When a nucleus split, where would the energy go? The two pieces would push each other apart with great force. Meitner worked out how much energy that would be. And she remembered how much the pieces should weigh. Together they weighed a little less than the uranium they came from, by about a fifth of the weight of a proton. Using Einstein's famous rule, that a small amount of mass can turn into a huge amount of energy, that missing mass came out at just the energy needed. [pause] The numbers matched.
+
+[warmly] So the promise is kept. On a tree trunk in the snow, Lise Meitner showed that the uranium atom had split in two, and why it released so much energy. Frisch went back to Copenhagen, measured the energy in his laboratory in January 1939 and saw it. He borrowed a word from biology for what happens when a cell divides: fission. Meitner and Frisch published their explanation in February 1939.
+
+[thoughtful] Hahn and Strassmann had published their chemistry first, in January. For reasons historians still argue about, Hahn's account did not give Meitner the credit she deserved. Some say he was afraid to name a Jewish refugee in Nazi Germany. Some say he came to believe that the chemistry was the real discovery. In 1945, Hahn alone was given the Nobel Prize in Chemistry for the discovery of fission.
+
+## close
+
+[steady] Meitner was invited to join the American project to build an atomic bomb. She refused. She said she would have nothing to do with a bomb. She kept working in Stockholm, and later in England, and lived until 1968, just short of her ninetieth birthday. She was nominated for a Nobel Prize many times and never received one.
+
+[warmly] In 1997, one of the heaviest elements ever made was named after her. Meitnerium, element one hundred and nine.
+
+[thoughtful] Her nephew Otto Frisch chose the words on her gravestone in England. Lise Meitner, a physicist who never lost her humanity.
+
+[steady] It all comes back to that tree trunk at Christmas, a woman with ten marks and two suitcases, and a pencil, working out what nobody in Berlin could see.

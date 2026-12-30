@@ -246,7 +246,12 @@
           "number": 21,
           "title": "Is Willpower a Muscle?",
           "covers": "The idea that willpower runs out like fuel became famous, then failed to replicate. What we know now about self-control.",
-          "source": "Baumeister's ego depletion research and the replication studies that followed"
+          "source": "Baumeister's ego depletion research and the replication studies that followed",
+          "script": {
+            "file": "CONTENT/Psyche-Session/Scripts/How-Your-Mind-Works/21-is-willpower-a-muscle.txt",
+            "title": "Is Willpower a Muscle?",
+            "description": "You were good all day, and at nine at night the biscuits won. The famous idea that willpower runs out like fuel, why it fell apart, and what really helps."
+          }
         },
         {
           "number": 22,

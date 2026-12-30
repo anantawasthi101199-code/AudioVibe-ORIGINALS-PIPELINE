@@ -103,3 +103,6 @@ The harder Indian names are in the `business-decoded` `pronounce` list in
 - Eiji Toyoda's Ford visit 1950; Ohno's supermarket inspiration; Corolla 1966; Lexus 1989; Prius 1997; passed GM in sales 2008.
 - 2009-2010 recalls (floor mats, sticky pedals); Akio Toyoda testified to Congress 2010.
 - 'Around ten million vehicles a year' and 'world's best-selling carmaker'.
+| business-by-country/41 | Alibaba: Jack Ma's Marketplace for China | 41-alibaba-jack-ma-marketplace.txt | 1099 |
+
+Facts to check (business-by-country/41): 18 founders 1999; IPO Sept 2014 about 25 billion dollars; failed exam twice; 1995 Seattle beer search; SoftBank about 20 million (2000); eBay 2003 and out by 2006; Alipay escrow 2004; Yahoo about 1 billion (2005); Singles' Day from 2009; Ant IPO halted Nov 2020; fine about 2.8 billion dollars (2021); stepped down as chairman 2019.

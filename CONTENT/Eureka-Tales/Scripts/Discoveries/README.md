@@ -52,3 +52,6 @@ Map `eureka-discoveries`, format `told-story`. Attached with `scripts/attach-scr
 - Rotation 3 Sep 1821, brother-in-law's memory of him dancing; Wollaston dispute; Davy opposing his election; elected 1824 with one vote against.
 - Iron ring 29 Aug 1831; magnet into coil and the copper disc, Oct 1831.
 - Christmas lectures from 1825; declined the Royal Society presidency; died 1867 in a house the Queen gave him.
+| eureka-discoveries/21 | Lise Meitner Splits the Atom | 21-lise-meitner-splits-the-atom.txt | 1222 |
+
+Facts to check (eureka-discoveries/21): Doctorate 1906; carpentry workshop; Einstein 'our Marie Curie' (said to); escape 13 Jul 1938 with Coster, Hahn's mother's ring, ten marks; Hahn letter 19 Dec 1938; Kungalv walk; about a fifth of a proton mass; Nature Feb 1939; Hahn Nobel 1944 (awarded 1945); refused the bomb project; died 1968; meitnerium 1997; gravestone words.

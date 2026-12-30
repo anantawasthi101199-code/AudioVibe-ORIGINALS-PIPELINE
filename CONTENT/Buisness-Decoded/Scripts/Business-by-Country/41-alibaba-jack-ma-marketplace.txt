@@ -1,0 +1,49 @@
+## hook
+
+[warmly] In 1999, eighteen people sat in a small flat in the Chinese city of Hangzhou and listened to an English teacher tell them they were going to build a company to rival the biggest in Silicon Valley. Fifteen years later, that company sold its shares in New York and raised about twenty-five billion dollars, the biggest share sale the world had ever seen.
+
+[steady] The company is Alibaba. The teacher was Jack Ma. And the problem they set out to solve sounds tiny: how does a small factory in China find a buyer on the other side of the world?
+
+[curious] We'll go from a boy guiding tourists for free English lessons, to a website nobody trusted, to a payment system that changed how a whole country shops, and then to the day the government stepped in. Hey, I'm Adrian, and this is Business Decoded.
+
+## beginnings
+
+[steady] So let's go back to the very beginning. Jack Ma was born Ma Yun in 1964 in Hangzhou, a city on the east coast of China, about a hundred miles from Shanghai. China was a closed and poor country then. Foreigners were rare.
+
+[thoughtful] When he was about twelve, China began to open up, and tourists started coming to Hangzhou's famous lake. Ma would ride his bicycle to a hotel early in the morning and offer to show visitors round for free, so he could practise his English. He did that for years.
+
+[measured] School was harder. He failed China's university entrance exam twice and passed on his third try, in 1984, getting into a teacher training college in his home town. He became an English teacher. By his own telling, he applied for job after job and was rejected again and again; he likes to say that when a fast food chain came to his city and hired twenty-three of twenty-four applicants, he was the one they turned down.
+
+[steady] In 1995 he visited America as an interpreter. A friend in Seattle showed him the internet. Ma typed in the word beer and found beers from all over the world. Then he typed beer and China, and found nothing at all. Chinese businesses simply were not online.
+
+[curious] He went home and started a website listing Chinese companies, called China Pages. It struggled, and he left it. Then, in 1999, he gathered seventeen friends and colleagues in his flat, they pooled their savings, and they started again. The new site would connect small Chinese manufacturers with buyers all over the world. He called it Alibaba, after the story of Ali Baba, whose words "open sesame" open a cave full of treasure, because, he said, it would open doors for small businesses, and because the name was easy to say in any language.
+
+## struggle
+
+[steady] But it didn't stay easy for long. Alibaba made almost no money at first. It let businesses list their products for free, to get them in. Ma raised money from investors, including about twenty million dollars from Masayoshi Son of the Japanese investor SoftBank in 2000. Then, in 2001, the dotcom bubble burst. Internet companies around the world collapsed. Alibaba had to cut staff and nearly ran out of cash.
+
+[measured] Then, in 2003, came a bigger threat. The American company eBay, then the giant of online auctions, bought a Chinese site and came to China. If eBay owned online shopping for ordinary people, it might come for Alibaba's business customers next.
+
+[thoughtful] That same spring, a dangerous disease called SARS spread through China. One Alibaba worker was suspected of having it, and the whole office was sent home to quarantine. And from their flats, in secret, a small team finished a new website: Taobao, which means something like hunting for treasure. A place where anyone, not just businesses, could sell to anyone.
+
+[steady] Taobao had a huge problem, though, the same problem every online market in China had. Trust. A buyer in one city did not want to send money to a stranger in another city and hope a parcel arrived. And the stranger did not want to send the parcel first.
+
+## rise
+
+[warmly] And then came the move that changed everything. In 2004 Alibaba launched Alipay. When you bought something on Taobao, you paid Alipay, not the seller. Alipay held the money and told the seller it was safe. The seller posted the parcel. When it arrived and you said you were happy, Alipay let the money go. Think of a friend holding the cash while two people swap something, and handing it over only when both are satisfied.
+
+[steady] Why did it work? Because it fixed trust without anyone having to trust anyone. And Taobao made listings free, while eBay charged sellers fees. Chinese sellers poured onto Taobao. By 2006, eBay had largely given up in China.
+
+[measured] Money came in to grow. In 2005 the American internet company Yahoo invested about a billion dollars in Alibaba for a large share. In 2009, Alibaba turned the eleventh of November, a day students jokingly celebrated as Singles' Day, into a giant online shopping festival. It grew into the biggest shopping day in the world.
+
+[thoughtful] Alibaba kept adding pieces: Tmall, for big brands selling directly to shoppers, a cloud computing business that rents out computer power, and delivery partnerships. And in September 2014 it listed its shares in New York in that record sale. The boy who guided tourists for free had become one of the richest people in China.
+
+## ending
+
+[measured] The hardest moment came later. In October 2020, Jack Ma gave a speech in Shanghai criticising China's financial regulators. Days later, the government halted the planned share sale of Ant Group, the company that had grown out of Alipay. In 2021 regulators fined Alibaba about two point eight billion dollars for abusing its power over sellers. Ma, who had stepped down as chairman in 2019, largely disappeared from public view for a long time. Alibaba has also been criticised for years over fake goods sold on its sites, which the company says it works hard to remove.
+
+[steady] Today Alibaba is still one of the biggest online shopping businesses in the world, and Alipay is used by hundreds of millions of people to pay for everything from groceries to train tickets.
+
+[thoughtful] What did it take? A teacher who kept going after being rejected again and again. A free website, built in quarantine, to fight a giant. And one simple fix for trust that let strangers trade.
+
+[warmly] All from eighteen people in a flat in Hangzhou, and one search for beer that came back empty.

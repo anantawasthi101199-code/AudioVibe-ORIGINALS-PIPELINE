@@ -246,7 +246,12 @@
           "number": 21,
           "title": "Lise Meitner Splits the Atom",
           "covers": "In 1938, a refugee from Nazi Germany walked in the snow with her nephew and worked out that the uranium atom had split in two, and was left out of the Nobel prize.",
-          "source": "Meitner and Frisch's 1939 paper and histories of nuclear fission"
+          "source": "Meitner and Frisch's 1939 paper and histories of nuclear fission",
+          "script": {
+            "file": "CONTENT/Eureka-Tales/Scripts/Discoveries/21-lise-meitner-splits-the-atom.txt",
+            "title": "Lise Meitner Splits the Atom",
+            "description": "At Christmas 1938, a refugee scientist sat on a tree trunk in the Swedish snow with her nephew and worked out that the atom had split in two."
+          }
         },
         {
           "number": 22,

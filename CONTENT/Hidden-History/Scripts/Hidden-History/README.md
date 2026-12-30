@@ -42,3 +42,6 @@
 - Strait Oct-Nov 1520, San Antonio deserted; Pacific 28 Nov 1520; 98 days; Pigafetta's food list.
 - Mactan 27 Apr 1521, about 50 men; Cebu feast killings; Concepcion burned; Tidore Nov 1521; Trinidad captured.
 - Cape Verde lost day; home 6 Sep 1522 with 18 men; Elcano's motto; Elcano died 1526.
+| hidden-history-series/13 | Genghis Khan: From Outcast to Conqueror | 13-genghis-khan-outcast-to-conqueror.txt | 1300 |
+
+Facts to check (hidden-history-series/13): Born about 1162; abandonment about 1171; Begter killed; the cangue and the wool cart; Borte's rescue with Toghrul and Jamukha; Jamukha's death about 1205; 1206 title; Beijing 1215; Otrar 1218; Khwarazm 1219-1221; died 1227 (cause disputed).
