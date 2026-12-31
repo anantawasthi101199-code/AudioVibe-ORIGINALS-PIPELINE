@@ -146,7 +146,8 @@
             "file": "CONTENT/Eureka-Tales/Scripts/Discoveries/11-henrietta-leavitt-measures-the-stars.txt",
             "title": "Henrietta Leavitt Measures the Stars",
             "description": "She was paid to look at glass plates of stars. In the flickering of twenty-five of them, she found a way to measure the universe."
-          }
+          },
+          "image": "CONTENT/Eureka-Tales/Images/Discoveries/11.jpg"
         },
         {
           "number": 12,
@@ -319,7 +320,8 @@
             "file": "CONTENT/Eureka-Tales/Scripts/Discoveries/27-wegener-and-the-drifting-continents.txt",
             "title": "Wegener and the Drifting Continents",
             "description": "A weather scientist said the continents move. Geologists laughed for forty years. He died on the ice before anyone proved him right."
-          }
+          },
+          "image": "CONTENT/Eureka-Tales/Images/Discoveries/27.jpg"
         },
         {
           "number": 28,

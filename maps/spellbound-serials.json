@@ -78,7 +78,8 @@
             "file": "CONTENT/Spellbound/Scripts/Spellbound-Serials/06-enemys-blood.txt",
             "title": "Enemy's Blood",
             "description": "The pack knows who Mira is now. The nobles want her gone, or worse. And the one voice she is waiting for says nothing."
-          }
+          },
+          "image": "CONTENT/Spellbound/Images/Spellbound-Serials/06.jpg"
         },
         {
           "number": 7,
@@ -181,7 +182,8 @@
             "file": "CONTENT/Spellbound/Scripts/Spellbound-Serials/16-the-hunter-unmasked.txt",
             "title": "The Hunter Unmasked",
             "description": "Gran had a secret, the mayor has never been seen to eat, and Zoe Park has baked him his favourite pie."
-          }
+          },
+          "image": "CONTENT/Spellbound/Images/Spellbound-Serials/16.jpg"
         },
         {
           "number": 17,

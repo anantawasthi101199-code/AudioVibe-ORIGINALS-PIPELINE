@@ -146,7 +146,8 @@
             "file": "CONTENT/Psyche-Session/Scripts/How-Your-Mind-Works/11-why-happiness-wears-off.txt",
             "title": "Why Happiness Wears Off",
             "description": "The new job, the new phone, even the lottery win. Why the glow fades so quickly, and what makes it last a little longer."
-          }
+          },
+          "image": "CONTENT/Psyche-Session/Images/How-Your-Mind-Works/11.jpg"
         },
         {
           "number": 12,
@@ -319,7 +320,8 @@
             "file": "CONTENT/Psyche-Session/Scripts/How-Your-Mind-Works/27-worry-versus-anxiety-disorders.txt",
             "title": "Worry or an Anxiety Disorder?",
             "description": "Everybody worries. So how do you know when it has become something more, and when is it time to ask for help?"
-          }
+          },
+          "image": "CONTENT/Psyche-Session/Images/How-Your-Mind-Works/27.jpg"
         },
         {
           "number": 28,
