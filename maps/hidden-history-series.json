@@ -61,7 +61,12 @@
           "number": 5,
           "title": "The Last Days of the Romanovs",
           "covers": "From the abdication of Tsar Nicholas II in March 1917 to the night of 16 to 17 July 1918 in the basement of the Ipatiev House in Yekaterinburg. The family's captivity, the decisions of the Bolsheviks, and the DNA work that finally identified the remains.",
-          "source": "Standard histories (Robert Massie, Helen Rappaport) and the published forensic findings"
+          "source": "Standard histories (Robert Massie, Helen Rappaport) and the published forensic findings",
+          "script": {
+            "file": "CONTENT/Hidden-History/Scripts/Hidden-History/05-the-last-days-of-the-romanovs.txt",
+            "title": "The Last Days of the Romanovs",
+            "description": "A tsar, his wife, five children and a cellar in Yekaterinburg. What happened in July 1918, and how the family was finally found."
+          }
         }
       ],
       "cover": "CONTENT/Hidden-History/Images/Hidden-History/series-01.jpg"
@@ -111,7 +116,12 @@
           "number": 9,
           "title": "Burke and Wills: Crossing Australia",
           "covers": "In 1860 a lavishly funded expedition set out from Melbourne to cross Australia from south to north. How poor decisions, bad timing and a missed meeting by nine hours led to tragedy, and how the Aboriginal Yandruwandha people kept the one survivor alive.",
-          "source": "State Library of Victoria's Burke and Wills archive and published histories of the expedition"
+          "source": "State Library of Victoria's Burke and Wills archive and published histories of the expedition",
+          "script": {
+            "file": "CONTENT/Hidden-History/Scripts/Hidden-History/09-burke-and-wills-crossing-australia.txt",
+            "title": "Burke and Wills: Missed by Nine Hours",
+            "description": "They crossed Australia and staggered back to camp. The fires were still warm. Everyone had left that morning."
+          }
         },
         {
           "number": 10,

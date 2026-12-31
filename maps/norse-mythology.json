@@ -50,7 +50,12 @@
           "number": 4,
           "title": "Odin and His Brothers: The Murder That Created the World",
           "covers": "Odin, Vili, and Ve defeat Ymir and transform his body into the landscape of the cosmos.",
-          "source": "The Poetic Edda (Henry Adams Bellows translation, 1923) and Snorri Sturluson's Prose Edda (Arthur Gilchrist Brodeur translation, 1916)"
+          "source": "The Poetic Edda (Henry Adams Bellows translation, 1923) and Snorri Sturluson's Prose Edda (Arthur Gilchrist Brodeur translation, 1916)",
+          "script": {
+            "file": "CONTENT/Mythic-Archives/Scripts/Norse-Mythology/04-odin-and-his-brothers.txt",
+            "title": "Odin and the Murder That Made the World",
+            "description": "Three brothers kill the first giant. Then they look at what is left, and build everything out of it: the sea, the mountains, the sky."
+          }
         },
         {
           "number": 5,

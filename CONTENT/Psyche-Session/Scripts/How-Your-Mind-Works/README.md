@@ -53,3 +53,11 @@ Map `psyche-mind-basics`, format `psych-episode`. Attached with `scripts/attach-
 | psyche-mind-basics/21 | Is Willpower a Muscle? | 21-is-willpower-a-muscle.txt | 1085 |
 
 Facts to check (psyche-mind-basics/21): Baumeister 1998 radish and cookie study; 2016 multi-lab replication (23 labs, about 2,000 people); Job, Dweck and Walton 2010 beliefs about willpower; if-then plans.
+
+| psyche-mind-basics/11 | Why Happiness Wears Off | 11-why-happiness-wears-off.txt | 1309 |
+
+Facts to check (psyche-mind-basics/11): Brickman 1978 ratings (4.0 against 3.8 on a 0 to 5 scale), Swedish lottery follow-up 2020.
+
+| psyche-mind-basics/27 | Worry or an Anxiety Disorder? | 27-worry-versus-anxiety-disorders.txt | 1348 |
+
+Facts to check (psyche-mind-basics/27): NHS wording on GAD (most of the time, about 6 months), self-referral in England.

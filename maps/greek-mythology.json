@@ -38,7 +38,12 @@
           "number": 3,
           "title": "The Birth of the Titans: The Children Who Challenged Their Father",
           "covers": "The Titans, Cyclopes, and Hundred-Handed Ones, and Uranus's fear of his children.",
-          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)"
+          "source": "Hesiod's Theogony and Works and Days (Hugh G. Evelyn-White translation, 1914) and Apollodorus's Library (James George Frazer translation, 1921)",
+          "script": {
+            "file": "CONTENT/Mythic-Archives/Scripts/Greek-Mythology/03-the-birth-of-the-titans.txt",
+            "title": "The Birth of the Titans",
+            "description": "Eighteen children, and a father who will not let a single one of them see the light. The story of the Titans in the dark."
+          }
         },
         {
           "number": 4,

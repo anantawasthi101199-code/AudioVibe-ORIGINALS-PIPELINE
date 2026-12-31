@@ -141,7 +141,12 @@
           "number": 11,
           "title": "Why Happiness Wears Off",
           "covers": "Hedonic adaptation: why a new job, a new phone or a lottery win stops making us happier, and what keeps its effect longer.",
-          "source": "Brickman et al. (1978) and reviews of hedonic adaptation"
+          "source": "Brickman et al. (1978) and reviews of hedonic adaptation",
+          "script": {
+            "file": "CONTENT/Psyche-Session/Scripts/How-Your-Mind-Works/11-why-happiness-wears-off.txt",
+            "title": "Why Happiness Wears Off",
+            "description": "The new job, the new phone, even the lottery win. Why the glow fades so quickly, and what makes it last a little longer."
+          }
         },
         {
           "number": 12,
@@ -309,7 +314,12 @@
           "number": 27,
           "title": "Worry Versus Anxiety Disorders",
           "covers": "Everyone worries. When does worry become an anxiety disorder, and what are the signs it is time to get help?",
-          "source": "NHS guidance on generalised anxiety disorder and NICE guidance"
+          "source": "NHS guidance on generalised anxiety disorder and NICE guidance",
+          "script": {
+            "file": "CONTENT/Psyche-Session/Scripts/How-Your-Mind-Works/27-worry-versus-anxiety-disorders.txt",
+            "title": "Worry or an Anxiety Disorder?",
+            "description": "Everybody worries. So how do you know when it has become something more, and when is it time to ask for help?"
+          }
         },
         {
           "number": 28,

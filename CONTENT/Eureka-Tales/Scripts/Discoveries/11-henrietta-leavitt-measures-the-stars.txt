@@ -1,0 +1,61 @@
+## opening
+
+[warmly] This is the story of Henrietta Leavitt, an American astronomer who, in 1912, found the first way to measure how far away the distant stars really are.
+
+[steady] She worked at the Harvard College Observatory, near Boston. She was not allowed to run the telescopes. Her job was to sit at a desk and study photographs, and for that she was paid about thirty cents an hour.
+
+[measured] At the time, astronomers could measure the distance to only the very nearest stars. Nobody knew how big our own galaxy was. Nobody knew whether there was anything beyond it. Some of the most famous scientists alive were arguing about it, and neither side could prove a thing.
+
+[curious] By the end of this episode you'll know what she saw in those photographs, how a flickering star can tell you its own distance, and why another man's name is on the discovery that came next. So let's start with the people in that room.
+
+## before
+
+[steady] There were more than a dozen women working at the observatory, and people called them computers, because they computed. The director who hired them was Edward Pickering. One of them, Williamina Fleming, had been his housemaid before she became an astronomer. Another, Annie Jump Cannon, sorted hundreds of thousands of stars by their light. And there was Henrietta Leavitt, a minister's daughter, quiet and serious, and very exact.
+
+[measured] Leavitt was born in 1868 in Massachusetts. She went to the college that later became Radcliffe, and in her last year she took a class in astronomy and loved it. In 1895 she came to the observatory as a volunteer, with no pay at all. Then she fell ill, and travelled, and was away for years. An illness took most of her hearing.
+
+[thoughtful] In 1902 she wrote to Pickering, asking if she could come back to her stars. He offered her a job at thirty cents an hour. That was a little more than the usual rate, and he told her it was because of the quality of her work.
+
+[steady] The photographs she studied were on sheets of glass. They were negatives, so the sky was pale and every star was a tiny black dot. Many came from a telescope Harvard had set up in Peru, high in the mountains, because some of the best things in the sky can only be seen from the south.
+
+[curious] Pickering gave her one task. Find the variables. A variable is a star whose light changes, brighter, then dimmer, then brighter again. To find one, you take two plates of the same patch of sky, taken on different nights, and lay one on top of the other. Then you go through the dots one at a time, looking for any that have grown or shrunk.
+
+[measured] She was astonishingly good at it. She looked at two hazy patches in the southern sky called the Magellanic Clouds, which are really crowds of millions of faint stars. In 1908 she published a list of the variables she had found there. There were one thousand seven hundred and seventy-seven of them. One astronomer wrote to Pickering that he couldn't keep up with the roll of her new discoveries.
+
+## wrong
+
+[steady] But a list of flickering stars didn't solve the real problem, and the problem was a bad one.
+
+[thoughtful] Imagine you are standing in a dark field at night and you see a light. Is it a small torch close by, or a huge lamp many miles away? You can't tell. They look the same. Astronomers had exactly that trouble with every star in the sky. A star might look faint because it was weak, or because it was far away, and there was no way to know which.
+
+[measured] For the nearest stars there was a trick. As the Earth goes round the Sun, a close star seems to shift very slightly against the ones behind it, just as your finger seems to jump when you look at it with one eye and then the other. But for almost every star, the shift was far too small to see. Beyond a short distance, the map of the universe was blank.
+
+[steady] Leavitt had noticed something, though. In that long paper of 1908, near the end, she had picked out sixteen of her stars, the ones she had been able to follow all the way through their cycle. And she wrote one careful sentence about them. It is worthy of notice, she said, that the brighter variables have the longer periods.
+
+[curious] The period is simply the time a star takes to go from bright to dim and back to bright. So the bright ones were slow and the faint ones were quick. Was that a real rule, or just luck, with only sixteen stars?
+
+[measured] She couldn't chase it straight away. She was ill again, and her father died, and for long stretches she worked from her family's home, with plates sent to her in the post. Pickering also had other jobs for her. It was four years before she came back to it in print.
+
+[steady] In March 1912 the observatory published three short pages. They were signed by Pickering, and the first line said that the work had been prepared by Miss Leavitt. She now had twenty-five stars. She drew them on a graph, with brightness going up the side and time going along the bottom. [pause] They fell along a line.
+
+## payoff
+
+[thoughtful] Here is why that mattered so much. All twenty-five of those stars were in the same cloud, the Small Magellanic Cloud. So they were all roughly the same distance from us, just as all the street lamps in a faraway town are roughly the same distance from you. That meant a star that looked brighter really was brighter. Distance had been taken out of the puzzle.
+
+[measured] So her rule was real. The slower one of these stars beats, the more light it truly gives out. We call them Cepheids, after the first one that was studied, in the constellation Cepheus. And now go back to that dark field. Imagine that every light flickers, and that how fast it flickers tells you exactly how powerful the bulb is. You time the flicker, and you know the bulb. Then you see how bright it looks from where you stand, and you can work out how far away it is.
+
+[steady] Leavitt saw this. She wrote that she hoped somebody would measure the distance to a few stars of this kind, to set the scale. Within about a year a Danish astronomer, Ejnar Hertzsprung, did just that, and made the first estimate of the distance to the cloud. His answer was much too small, but the method worked.
+
+[measured] An American, Harlow Shapley, used her stars to show that our galaxy was far larger than people had thought, and that our Sun was nowhere near the middle of it.
+
+[thoughtful] And then, in October 1923, on a mountain in California, Edwin Hubble took a photograph of a misty spiral called Andromeda. Some people thought it was a cloud of gas inside our own galaxy. On the plate he found a star that changed. He crossed out the letter N he had written beside it and wrote V A R, for variable, with an exclamation mark. It was one of Leavitt's stars. It took thirty-one days to go round its cycle, so he could read off its true brightness, and work out the distance. [pause] It was far outside our galaxy. Andromeda was a galaxy of its own.
+
+[steady] That is what the thirty-cents-an-hour job gave us. The universe went from one galaxy to more than anyone could count, and the ruler that measured it was Henrietta Leavitt's.
+
+[measured] She never saw it. She died of cancer on the twelfth of December 1921, at fifty-three, nearly two years before Hubble's photograph. By then she had found about two thousand four hundred variable stars, roughly half of all the ones known. In 1925 a Swedish mathematician, Gosta Mittag-Leffler, wrote to Harvard, wanting to put her forward for a Nobel Prize. The letter that came back told him she had been dead for more than three years. The prize is not given to the dead.
+
+## close
+
+[warmly] There is a crater on the Moon named after her now, and astronomers often call her rule the Leavitt Law. They still use it. When a space telescope looks at a distant galaxy today, one of the first things people search for is a star that brightens and fades, in step with a line she drew in 1912.
+
+[thoughtful] The glass plates are still there too, about half a million of them, on shelves at Harvard. Some of them still carry the notes the women made in ink, straight onto the glass. Small letters and numbers beside tiny black dots, each one a sun.

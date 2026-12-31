@@ -55,3 +55,11 @@ Map `eureka-discoveries`, format `told-story`. Attached with `scripts/attach-scr
 | eureka-discoveries/21 | Lise Meitner Splits the Atom | 21-lise-meitner-splits-the-atom.txt | 1222 |
 
 Facts to check (eureka-discoveries/21): Doctorate 1906; carpentry workshop; Einstein 'our Marie Curie' (said to); escape 13 Jul 1938 with Coster, Hahn's mother's ring, ten marks; Hahn letter 19 Dec 1938; Kungalv walk; about a fifth of a proton mass; Nature Feb 1939; Hahn Nobel 1944 (awarded 1945); refused the bomb project; died 1968; meitnerium 1997; gravestone words.
+
+| eureka-discoveries/11 | Henrietta Leavitt Measures the Stars | 11-henrietta-leavitt-measures-the-stars.txt | 1499 |
+
+Facts to check (eureka-discoveries/11): Pay 30 cents an hour, 1,777 variables (1908), 16 then 25 stars, Mittag-Leffler letter 1925, Hubble plate October 1923.
+
+| eureka-discoveries/27 | Wegener and the Drifting Continents | 27-wegener-and-the-drifting-continents.txt | 1610 |
+
+Facts to check (eureka-discoveries/27): Journey dates 1930, 15 sleds and 13 Greenlanders, body found May 1931, 1926 New York meeting, Tharp 1952.

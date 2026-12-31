@@ -483,7 +483,12 @@
           "title": "Samsung: How a Trading Company Became an Electronics Giant",
           "covers": "Lee Byung-chull's early trading venture, diversification, the development of Samsung Electronics, the investment in semiconductors and smartphones, and the risks of competing in capital-intensive technology markets.",
           "subject": "Samsung",
-          "source": "Samsung official company history, annual reports and reputable business journalism"
+          "source": "Samsung official company history, annual reports and reputable business journalism",
+          "script": {
+            "file": "CONTENT/Buisness-Decoded/Scripts/Business-by-Country/47-samsung-from-noodles-to-chips.txt",
+            "title": "Samsung: From Dried Fish to Microchips",
+            "description": "In 1938 it sold dried fish and noodles. Then its founder, at seventy-three, bet the company on a chip it had never made."
+          }
         },
         {
           "number": 48,
@@ -532,7 +537,12 @@
           "title": "Volkswagen: How the People's Car Became a Global Automotive Giant",
           "covers": "The company's political and industrial origins, post-war reconstruction, the Beetle's success, international expansion, the development of a multi-brand group and the emissions scandal.",
           "subject": "Volkswagen",
-          "source": "Volkswagen official company history, annual reports and reputable business journalism"
+          "source": "Volkswagen official company history, annual reports and reputable business journalism",
+          "script": {
+            "file": "CONTENT/Buisness-Decoded/Scripts/Business-by-Country/53-volkswagen-the-peoples-car.txt",
+            "title": "Volkswagen: The People's Car",
+            "description": "Three hundred thousand people saved for this car and never got one. A British officer rescued the ruined factory, and the Beetle conquered the world."
+          }
         },
         {
           "number": 54,

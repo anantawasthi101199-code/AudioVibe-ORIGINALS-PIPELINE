@@ -28,3 +28,11 @@
 | spellbound-serials/15 | Gran's Lucky Stone | 15-grans-lucky-stone.txt | 930 |
 
 Facts to check (spellbound-serials/15): Fiction. New plants: polished city-shoe prints at the wreck (the mayor); the clock went back up to thirteen once the stone was near.
+
+| spellbound-serials/6 | Enemy's Blood | 06-enemys-blood.txt | 1669 |
+
+Facts to check (spellbound-serials/6): Fiction. New plants: Elin, the witch's younger daughter; an elder daughter sent away (Mira's line); Lady Corvina's silver rose; Lucian's man called Kael away before the council.
+
+| spellbound-serials/16 | The Hunter Unmasked | 16-the-hunter-unmasked.txt | 1567 |
+
+Facts to check (spellbound-serials/16): Fiction. New plants: Tess's notebook and hat left on the step; Brenda speaks up for Zoe.

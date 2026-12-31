@@ -11,3 +11,7 @@
 ### Facts: check before publishing
 
 - Greek ep 1: Hesiod's order (Chaos, Gaia, Tartarus, Eros; Erebus and Nyx; Aether and Hemera; Ouranos, Mountains, Pontus); the nine-day bronze anvil; Night and Day sharing one house at a bronze threshold.
+
+| greek-mythology/3 | The Birth of the Titans | 03-the-birth-of-the-titans.txt | 1325 |
+
+Facts to check (greek-mythology/3): Hesiod's Theogony. Stops when Cronus takes the sickle: episode 2 already told the attack, episode 4 owns it.

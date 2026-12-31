@@ -106,3 +106,11 @@ The harder Indian names are in the `business-decoded` `pronounce` list in
 | business-by-country/41 | Alibaba: Jack Ma's Marketplace for China | 41-alibaba-jack-ma-marketplace.txt | 1099 |
 
 Facts to check (business-by-country/41): 18 founders 1999; IPO Sept 2014 about 25 billion dollars; failed exam twice; 1995 Seattle beer search; SoftBank about 20 million (2000); eBay 2003 and out by 2006; Alipay escrow 2004; Yahoo about 1 billion (2005); Singles' Day from 2009; Ant IPO halted Nov 2020; fine about 2.8 billion dollars (2021); stepped down as chairman 2019.
+
+| business-by-country/47 | Samsung: From Dried Fish to Microchips | 47-samsung-from-noodles-to-chips.txt | 1358 |
+
+Facts to check (business-by-country/47): 2025 figures (revenue 333.6 trillion won, SK Hynix ahead on profit, record Q4), Gumi bonfire size, Lee Jae-yong pardon 2022 and 2025 acquittal upheld, Note 7 recall about 2.5 million.
+
+| business-by-country/53 | Volkswagen: The People's Car | 53-volkswagen-the-peoples-car.txt | 1377 |
+
+Facts to check (business-by-country/53): 2025 deliveries just under 9 million, 50,000 German jobs by 2030 (March 2026), scandal cost over 30 billion euros, about 20,000 forced workers, 1998 fund, the Ford offer is told as a story.

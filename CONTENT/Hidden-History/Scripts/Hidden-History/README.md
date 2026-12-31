@@ -45,3 +45,11 @@
 | hidden-history-series/13 | Genghis Khan: From Outcast to Conqueror | 13-genghis-khan-outcast-to-conqueror.txt | 1300 |
 
 Facts to check (hidden-history-series/13): Born about 1162; abandonment about 1171; Begter killed; the cangue and the wool cart; Borte's rescue with Toghrul and Jamukha; Jamukha's death about 1205; 1206 title; Beijing 1215; Otrar 1218; Khwarazm 1219-1221; died 1227 (cause disputed).
+
+| hidden-history-series/5 | The Last Days of the Romanovs | 05-the-last-days-of-the-romanovs.txt | 1582 |
+
+Facts to check (hidden-history-series/5): Dates in the modern calendar, Trotsky diary on Lenin, King George and the asylum offer, burial 17 July 1998, second grave 2007.
+
+| hidden-history-series/9 | Burke and Wills: Missed by Nine Hours | 09-burke-and-wills-crossing-australia.txt | 1594 |
+
+Facts to check (hidden-history-series/9): Nine hours, 22 km, 19 men and 26 camels at the start, seven deaths, Carrawaw, thiaminase in nardoo.

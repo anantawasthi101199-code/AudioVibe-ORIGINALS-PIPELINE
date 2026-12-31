@@ -30,3 +30,7 @@
 ### Facts: check before publishing
 - Follows Gylfaginning 6: four rivers of milk, three days of licking (hair, head, whole man), Buri, Borr, Bestla daughter of Bolthorn, Odin, Vili, Ve.
 - 'Hornless cow rich in milk' is the usual reading of the name, told with 'may mean'.
+
+| norse-mythology/4 | Odin and the Murder That Made the World | 04-odin-and-his-brothers.txt | 1272 |
+
+Facts to check (norse-mythology/4): Snorri, Gylfaginning 7 to 9.

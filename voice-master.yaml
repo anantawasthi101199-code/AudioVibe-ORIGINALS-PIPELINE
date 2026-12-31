@@ -948,6 +948,54 @@ channels:
       - word: Volkswagen
         sayAs: VOLKS-wah-gen
         ipa: /ˈfɔlksvaːɡn̩/
+      - word: Lee Byung-chul
+        sayAs: EE byung-CHUL
+      - word: Lee Kun-hee
+        sayAs: EE gun-HEE
+      - word: Lee Jae-yong
+        sayAs: EE jay-YONG
+      - word: Byung-chul
+        sayAs: byung-CHUL
+      - word: Kun-hee
+        sayAs: gun-HEE
+      - word: Jae-yong
+        sayAs: jay-YONG
+      - word: Daegu
+        sayAs: DAY-goo
+      - word: Busan
+        sayAs: BOO-sahn
+      - word: Gumi
+        sayAs: GOO-mee
+      - word: chaebol
+        sayAs: CHAY-bol
+      - word: SK Hynix
+        sayAs: S K HIGH-nix
+      - word: saccharin
+        sayAs: SAK-uh-rin
+      - word: Ferdinand Porsche
+        sayAs: FAIR-dee-nahnt POR-shuh
+      - word: Ferdinand Piech
+        sayAs: FAIR-dee-nahnt PEE-ekh
+      - word: Heinrich Nordhoff
+        sayAs: HINE-rikh NORT-hoff
+      - word: Porsche
+        sayAs: POR-shuh
+      - word: Piech
+        sayAs: PEE-ekh
+      - word: Nordhoff
+        sayAs: NORT-hoff
+      - word: Skoda
+        sayAs: SHKOH-dah
+      - word: Wolfsburg
+        sayAs: VOLFS-boork
+      - word: Winterkorn
+        sayAs: VIN-ter-korn
+      - word: Opel
+        sayAs: OH-pul
+      - word: Bugatti
+        sayAs: boo-GAH-tee
+      - word: Lamborghini
+        sayAs: lam-bor-GEE-nee
     outros:
       # Owner, 2026-10-07: every outro says who is talking and on which channel.
       # Exactly three of each (owner, 2026-10-09): the run page offers them in a
@@ -1510,6 +1558,54 @@ channels:
       - word: eureka
         sayAs: yoo-REE-kuh
         ipa: /ˈhew.rɛː.ka/
+      - word: Leavitt
+        sayAs: LEV-it
+      - word: Williamina
+        sayAs: wil-yuh-MEE-nah
+      - word: Magellanic
+        sayAs: maj-uh-LAN-ik
+      - word: Cepheids
+        sayAs: SEF-ee-idz
+      - word: Cepheus
+        sayAs: SEE-fee-us
+      - word: Ejnar Hertzsprung
+        sayAs: EYE-nar HERTS-sproong
+      - word: Ejnar
+        sayAs: EYE-nar
+      - word: Hertzsprung
+        sayAs: HERTS-sproong
+      - word: Shapley
+        sayAs: SHAP-lee
+      - word: Andromeda
+        sayAs: an-DROM-ih-duh
+      - word: Gosta Mittag-Leffler
+        sayAs: YUR-stah MIT-ahg LEF-ler
+      - word: Mittag-Leffler
+        sayAs: MIT-ahg LEF-ler
+      - word: Alfred Wegener
+        sayAs: AL-fred VAY-guh-ner
+      - word: Wegener
+        sayAs: VAY-guh-ner
+      - word: Johannes Georgi
+        sayAs: yo-HAH-nes gay-OR-ghee
+      - word: Georgi
+        sayAs: gay-OR-ghee
+      - word: Rasmus Villumsen
+        sayAs: RAS-mus VIL-um-sen
+      - word: Villumsen
+        sayAs: VIL-um-sen
+      - word: Mesosaurus
+        sayAs: mez-oh-SOR-us
+      - word: Pangaea
+        sayAs: pan-JEE-uh
+      - word: Eismitte
+        sayAs: ICE-mit-uh
+      - word: Loewe
+        sayAs: LUR-vuh
+      - word: Tharp
+        sayAs: THARP
+      - word: Heezen
+        sayAs: HAY-zen
     outros:
       # Owner, 2026-10-07: every outro says who is talking and on which channel.
       # Exactly three of each (owner, 2026-10-09): the run page offers them in a
@@ -3964,6 +4060,44 @@ channels:
       - word: Bengali
         sayAs: ben-GAH-lee
         ipa: /bɛŋˈɡɔːli/
+      - word: Tethys
+        sayAs: TEE-this
+      - word: Theia
+        sayAs: THAY-uh
+      - word: Coeus
+        sayAs: SEE-us
+      - word: Phoebe
+        sayAs: FEE-bee
+      - word: Crius
+        sayAs: KRY-us
+      - word: Iapetus
+        sayAs: eye-AP-ih-tus
+      - word: Prometheus
+        sayAs: pruh-MEE-thee-us
+      - word: Brontes
+        sayAs: BRON-teez
+      - word: Steropes
+        sayAs: STEH-roh-peez
+      - word: Arges
+        sayAs: AR-jeez
+      - word: Cottus
+        sayAs: KOT-us
+      - word: Briareos
+        sayAs: bry-AIR-ee-us
+      - word: Gyges
+        sayAs: JY-jeez
+      - word: Bergelmir
+        sayAs: BEHR-gel-meer
+      - word: Austri
+        sayAs: OW-stree
+      - word: Vestri
+        sayAs: VEST-ree
+      - word: Nordri
+        sayAs: NOR-dree
+      - word: Sudri
+        sayAs: SOO-dree
+      - word: ludr
+        sayAs: LOO-dur
     outros:
       # Owner, 2026-10-07: every outro says who is talking and on which channel.
       # Exactly three of each (owner, 2026-10-09): the run page offers them in a
@@ -4131,6 +4265,10 @@ channels:
       - word: Lally
         sayAs: LAL-ee
         ipa: /ˈlæli/
+      - word: Brickman
+        sayAs: BRIK-mun
+      - word: hedonic
+        sayAs: hee-DON-ik
     outros:
       # Owner, 2026-10-07: every outro says who is talking and on which channel.
       # Exactly three of each (owner, 2026-10-09): the run page offers them in a
@@ -4219,6 +4357,12 @@ channels:
       - word: Centauri
         sayAs: sen-TOR-ee
         ipa: /sɛnˈtɔːri/
+      - word: Lucian
+        sayAs: LOO-shun
+      - word: Aldric
+        sayAs: ALL-drik
+      - word: Elin
+        sayAs: EL-in
     outros:
       episode:
         - "And that's where we stop tonight. This is Ruby on Spellbound. Follow, because you are not going to believe what happens next."
@@ -4843,6 +4987,68 @@ channels:
       - word: Jell
         sayAs: JEL
         ipa: /dʒɛl/
+      - word: Yekaterinburg
+        sayAs: yeh-KAT-er-in-burg
+      - word: Romanovs
+        sayAs: ROH-muh-nofs
+      - word: Petrograd
+        sayAs: PET-roh-grad
+      - word: Rasputin
+        sayAs: rass-PYOO-tin
+      - word: Tatiana
+        sayAs: tat-YAH-nah
+      - word: Alexei Trupp
+        sayAs: uh-LEK-say TROOP
+      - word: Alexei
+        sayAs: uh-LEK-say
+      - word: Tobolsk
+        sayAs: tuh-BOLSK
+      - word: Bolsheviks
+        sayAs: BOL-shuh-viks
+      - word: Bolshevik
+        sayAs: BOL-shuh-vik
+      - word: Ipatiev
+        sayAs: ih-PAH-tyef
+      - word: Yevgeny Botkin
+        sayAs: yev-GAY-nee BOT-kin
+      - word: Botkin
+        sayAs: BOT-kin
+      - word: Demidova
+        sayAs: deh-MEE-doh-vah
+      - word: Kharitonov
+        sayAs: hah-ree-TOH-nof
+      - word: Trupp
+        sayAs: TROOP
+      - word: Yakov Yurovsky
+        sayAs: YAH-kof yoo-ROF-skee
+      - word: Yurovsky
+        sayAs: yoo-ROF-skee
+      - word: Trotsky
+        sayAs: TROT-skee
+      - word: Avdonin
+        sayAs: av-DOH-nin
+      - word: Geli Ryabov
+        sayAs: GEH-lee RYAH-bof
+      - word: Ryabov
+        sayAs: RYAH-bof
+      - word: haemophilia
+        sayAs: hee-muh-FIL-ee-uh
+      - word: Yandruwandha
+        sayAs: YAN-droo-wan-duh
+      - word: McDouall
+        sayAs: mak-DOO-ul
+      - word: Menindee
+        sayAs: muh-NIN-dee
+      - word: Brahe
+        sayAs: BRAH
+      - word: nardoo
+        sayAs: nar-DOO
+      - word: coolibah
+        sayAs: KOO-lih-bah
+      - word: Carrawaw
+        sayAs: KAH-ruh-waw
+      - word: Howitt
+        sayAs: HOW-it
     outros:
       episode:
         - "And that's the story. This is Marcus on Hidden History. Follow for the next one, and I'll see you there."
